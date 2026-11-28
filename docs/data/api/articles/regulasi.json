@@ -1,5 +1,5 @@
 {
- "total": 22,
+ "total": 21,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -40,7 +40,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/australia-passes-bill-that-would-let-people-sue-ai-chatbot-providers",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/11/chatbot-safety-duty-file.webp",
-   "a": "18 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-27T15:40:45"
@@ -82,7 +82,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/gugatan-balik-openai-reaksi-saham-apple",
    "img": "https://assets.beincrypto.com/img/yTY4mEYkPEFXifueQ3JEkxvMuL0=/smart/2e81d9302def4264ac4fc06a24987a86",
-   "a": "13 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-11-27T20:30:02"
@@ -138,10 +138,24 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/383985/elon-musk-x-court-judgment-bitcoin-bot-farm-operators",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/07/twitter-x-logo-decrypt-style-01.png-gID_7.png",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-25T17:16:02"
+  },
+  {
+   "id": 10596,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Kegagalan Bank Terbesar di AS sejak 2024 Akan Membebani FDIC Sebesar US$1,83 Miliar",
+   "x": "Regulator menutup United Fidelity dalam kegagalan bank terbesar di AS sejak 2024. Lihat mengapa FDIC memperkirakan kerugian sebesar USD1,83 miliar.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/kegagalan-united-fidelity-bank-biaya-fdic",
+   "img": "https://assets.beincrypto.com/img/itZ5EGqkrc4fmmyJZP_5i3pkj7A=/smart/c65cf3d3119b48b5a7bc53ddec1e0eff",
+   "a": "6 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-11-28T11:37:34"
   },
   {
    "id": 10479,
@@ -166,7 +180,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/switzerland-is-bringing-bitcoin-self-custody-into-a-global-crypto-tax-reporting-network",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/11/swiss-crypto-tax-exchange.webp",
-   "a": "23 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-27T10:00:49"
@@ -194,24 +208,24 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/384027/uk-regulator-cites-binance-hack-as-it-plans-tougher-defi-rules-than-us-and-eu-report",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/09/uk-fca-financial-conduct-authority-decrypt-style-gID_7.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-26T11:50:23"
   },
   {
-   "id": 10292,
+   "id": 10478,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Ukraina sahkan RUU legalisasi kripto dan pajak keuntungan 23%",
-   "x": "Parlemen Ukraina menyetujui undang-undang yang mengatur aset kripto setelah tiga tahun pembahasan. Aturan baru ini akan berlaku mulai Juli 2027, menandai langkah besar dalam regulasi kripto di negara tersebut.",
+   "t": "ESMA Akan Perombak Registrasi Kripto MiCA Uni Eropa pada 2027",
+   "x": "Otoritas Sekuritas dan Pasar Eropa (ESMA) akan memperbarui registrasi aset kripto berdasarkan regulasi MiCA Uni Eropa pada 2027. Pembaruan ini akan mengotomatisasi pemeriksaan data dan menyertakan riwayat versi whitepaper.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ukraine-passes-bill-crypto-regulation-tax",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8992X91RDVP095WKH0ZV4TH/u11111.png",
-   "a": "2 hari lalu",
+   "url": "https://cointelegraph.com/news/esma-overhaul-eu-mica-crypto-register-2027",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-11-25T13:02:09"
+   "published_at": "2026-11-27T08:04:39"
   },
   {
    "id": 10502,
@@ -236,38 +250,10 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/383962/ukraine-passes-law-to-legalize-and-tax-its-crypto-market-from-july-2027",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-25T16:07:35"
-  },
-  {
-   "id": 10478,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "ESMA Akan Perombak Registrasi Kripto MiCA Uni Eropa pada 2027",
-   "x": "Otoritas Sekuritas dan Pasar Eropa (ESMA) akan memperbarui registrasi aset kripto berdasarkan regulasi MiCA Uni Eropa pada 2027. Pembaruan ini akan mengotomatisasi pemeriksaan data dan menyertakan riwayat versi whitepaper.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/esma-overhaul-eu-mica-crypto-register-2027",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-11-27T08:04:39"
-  },
-  {
-   "id": 10461,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Spanyol Izinkan Unit Intelijen Keuangan Bekukan Akun Kripto Tanpa Perintah Pengadilan",
-   "x": "Unit intelijen keuangan Spanyol kini dapat membekukan akun kripto, bank, dan pembayaran hingga lima hari kerja tanpa perlu perintah pengadilan. Hal ini meningkatkan kewenangan regulator dalam mengawasi aset digital di negara tersebut.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/384063/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-11-26T16:43:02"
   },
   {
    "id": 10449,
@@ -284,18 +270,18 @@
    "published_at": "2026-11-26T21:13:53"
   },
   {
-   "id": 10301,
+   "id": 10461,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Rancangan UU Kripto Korea Selatan bisa dorong perlombaan stablecoin di luar penerbitan token",
-   "x": "Rancangan undang-undang aset kripto di Korea Selatan berpotensi mendorong inovasi stablecoin yang tidak hanya terbatas pada penerbitan token. Aturan ini juga akan membuka peluang bagi perusahaan teknologi untuk terlibat dalam penerbitan stablecoin.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/south-korea-crypto-bill-stablecoin-race-beyond-issuance",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M88MV8SJQRM9ZKY589WVJW4G/digital-bank-south-korea-1.jpg",
-   "a": "3 hari lalu",
+   "t": "Spanyol Izinkan Unit Intelijen Keuangan Bekukan Akun Kripto Tanpa Perintah Pengadilan",
+   "x": "Unit intelijen keuangan Spanyol kini dapat membekukan akun kripto, bank, dan pembayaran hingga lima hari kerja tanpa perlu perintah pengadilan. Hal ini meningkatkan kewenangan regulator dalam mengawasi aset digital di negara tersebut.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/384063/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-11-25T06:54:59"
+   "published_at": "2026-11-26T16:43:02"
   },
   {
    "id": 10405,
