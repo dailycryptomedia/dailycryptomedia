@@ -1,21 +1,21 @@
 {
- "total": 5,
+ "total": 6,
  "limit": 60,
  "offset": 0,
  "articles": [
   {
-   "id": 10385,
+   "id": 10613,
    "k": "bisnis",
    "cat": "Bisnis",
-   "t": "CEO Coinbase tentang IPO Anthropic dan SpaceX: Siapa Sebenarnya yang Dapat Untung?",
-   "x": "Anthropic dan SpaceX diperdagangkan di bawah harga IPO mereka. CEO Coinbase Brian Armstrong mengatakan para pendukung privat yang mengambil keuntungan.",
+   "t": "Claude AI Bisa Saja Melakukan Sensor dan Merusak Pekerjaan Anda",
+   "x": "Pendiri Cardano, Charles Hoskinson, sepakat dengan banyaknya keluhan yang berkembang tentang Claude AI yang melakukan sensor pada output pengguna dengan mengubah secara sepihak dan menerapkan aturan ideologis yang tidak…",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/coinbase-ceo-anthropic-spacex-ipo-uang",
-   "img": "https://assets.beincrypto.com/img/308bJ1Ky_lnOyoN8UUyhwTeI7F8=/smart/b4fb9b1676fb4feaa750abefd0991070",
-   "a": "2 hari lalu",
+   "url": "https://id.beincrypto.com/charles-hoskinson-claude-ai-klaim-sensor",
+   "img": "https://assets.beincrypto.com/img/gpn3SO1XLoPP8g6LHJo0DytalQo=/smart/b707d08c207e49a88f8a76ea797fcf05",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-11-26T02:10:04"
+   "published_at": "2026-11-28T21:19:39"
   },
   {
    "id": 10366,
@@ -26,7 +26,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/ripples-latest-banking-partnership-opens-another-route-to-xrp-adoption-in-turkey",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/11/yapi-kredi-vault-gate.webp",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-25T20:10:29"
@@ -54,7 +54,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/11/neiry-pigeon-decrypt-style-gID_7.jpg",
-   "a": "3 jam lalu",
+   "a": "9 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-28T14:01:02"
@@ -68,10 +68,24 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/binance-siap-bawa-ipo-ke-blockchain-loker-ini-jadi-petunjuknya",
    "img": null,
-   "a": "11 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-28T06:00:00"
+  },
+  {
+   "id": 10385,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "CEO Coinbase tentang IPO Anthropic dan SpaceX: Siapa Sebenarnya yang Dapat Untung?",
+   "x": "Anthropic dan SpaceX diperdagangkan di bawah harga IPO mereka. CEO Coinbase Brian Armstrong mengatakan para pendukung privat yang mengambil keuntungan.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/coinbase-ceo-anthropic-spacex-ipo-uang",
+   "img": "https://assets.beincrypto.com/img/308bJ1Ky_lnOyoN8UUyhwTeI7F8=/smart/b4fb9b1676fb4feaa750abefd0991070",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-11-26T02:10:04"
   }
  ]
 }
