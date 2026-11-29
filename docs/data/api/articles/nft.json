@@ -1,5 +1,5 @@
 {
- "total": 1,
+ "total": 2,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -16,6 +16,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-26T22:01:02"
+  },
+  {
+   "id": 10628,
+   "k": "nft",
+   "cat": "NFT & Gaming",
+   "t": "IBS Token di BNB Chain Turun Hampir ke Nol setelah Eksploitasi Mint US$5,7 Juta",
+   "x": "Seorang penyerang menggunakan akun governance POTS Money untuk membuat 1 miliar IBS dan menguras dana sebesar $5,71 juta dalam USDT dari pool-nya.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/pots-money-ibs-mint-exploit",
+   "img": "https://assets.beincrypto.com/img/5dL2A4eOWjr_Lf8a_j3f5VPyMXY=/smart/0adaefb8d27c46fcb5d2a92f81ef8fda",
+   "a": "6 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-11-29T05:58:20"
   }
  ]
 }
