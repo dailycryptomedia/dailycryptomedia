@@ -1,8 +1,22 @@
 {
- "total": 7,
+ "total": 8,
  "limit": 60,
  "offset": 0,
  "articles": [
+  {
+   "id": 10677,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Dasar-Dasar DeFi",
+   "x": "Penjelasan mengenai apa itu DeFi dan bagaimana keuangan terdesentralisasi menggantikan perantara dengan kontrak pintar. Pembahasan mencakup DEX, AMM, pinjaman, agunan, oracle, pinjaman kilat, tata kelola, imbal hasil, likuiditas lintas rantai, dan risiko utama bagi pemula.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/learn/defi/defi-basics-444901",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/cover-16x9-8.png",
+   "a": "baru saja",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-11-30T12:48:17"
+  },
   {
    "id": 10642,
    "k": "defi",
@@ -12,7 +26,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/xrp-ledger-could-switch-on-lending-as-early-as-dec-11-which-loans-would-use-xrp",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/11/xrp-vault-loan-tracks.webp",
-   "a": "7 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-29T19:10:22"
@@ -26,7 +40,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20CE9T36VRN8990HWRW8AJS/hi-ledger-is-in-deep-trouble-that-may-only-just-be-starting.jpg",
-   "a": "16 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-29T10:38:00"
@@ -40,10 +54,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/okx-ceo-bantah-rumor-peretasan-2-miliar",
    "img": "https://assets.beincrypto.com/img/5dL2A4eOWjr_Lf8a_j3f5VPyMXY=/smart/0adaefb8d27c46fcb5d2a92f81ef8fda",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-11-28T05:31:31"
+  },
+  {
+   "id": 10702,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "CZ prediksi serangan hacker makin brutal pasca peretasan Binance",
+   "x": "Pendiri Binance memprediksi lonjakan serangan hacker dalam 6-12 bulan ke depan, mengaitkannya dengan perkembangan AI. Prediksi ini muncul setelah insiden peretasan yang dialami bursa kripto tersebut.",
+   "w": "Blockchainmedia.id",
+   "url": "https://blockchainmedia.id/belum-usai-trauma-peretasan-binance-cz-ramal-serangan-hacker-bakal-makin-brutal",
+   "img": null,
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-11-30T07:00:50"
   },
   {
    "id": 10606,
@@ -68,24 +96,10 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/11/01-cash-now-ether-later.webp",
-   "a": "18 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-29T08:30:14"
-  },
-  {
-   "id": 10497,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "USDT pimpin pinjaman di enam protokol DeFi yang diawasi regulator Eropa",
-   "x": "Regulator perbankan Eropa menyoroti dominasi USDT dalam pinjaman di protokol DeFi dan menyerukan penilaian ulang perlindungan bagi perusahaan kripto. Hal ini relevan bagi investor yang menggunakan layanan DeFi.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/usdt-leads-borrowing-on-four-of-six-defi-protocols-examined-by-europes-banking-watchdog",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/11/tether-lending-snapshot-film.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-11-27T04:20:14"
   },
   {
    "id": 10561,
