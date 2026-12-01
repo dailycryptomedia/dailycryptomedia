@@ -1,5 +1,5 @@
 {
- "total": 8,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/learn/defi/defi-basics-444901",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/cover-16x9-8.png",
-   "a": "baru saja",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-30T12:48:17"
@@ -26,7 +26,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/xrp-ledger-could-switch-on-lending-as-early-as-dec-11-which-loans-would-use-xrp",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/11/xrp-vault-loan-tracks.webp",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-29T19:10:22"
@@ -68,7 +68,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/belum-usai-trauma-peretasan-binance-cz-ramal-serangan-hacker-bakal-makin-brutal",
    "img": null,
-   "a": "5 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-30T07:00:50"
@@ -82,7 +82,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2229940199.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-28T20:33:47"
@@ -102,18 +102,60 @@
    "published_at": "2026-11-29T08:30:14"
   },
   {
-   "id": 10561,
+   "id": 10716,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Pemegang XRP hadapi pilihan: imbal hasil lebih atau tarik token",
-   "x": "Pemegang token XRP kini dihadapkan pada dua pilihan: tetap mendapatkan imbal hasil lebih tinggi melalui platform Spectra di Flare, atau menarik kembali token XRP asli mereka melalui proses penebusan terpisah.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-back",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/11/xrp-redemption-pool-valve.webp",
-   "a": "2 hari lalu",
+   "t": "USD1 pulihkan patokan, tapi nasabah Gate bisa ambil token tepat waktu?",
+   "x": "Gate menyatakan nasabah bisa menarik kembali USD1 sehari setelah permintaan, namun pool pinjaman produk imbal hasilnya hampir tidak memiliki token tersisa.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg",
+   "a": "4 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-11-27T20:30:25"
+   "published_at": "2026-11-30T22:42:35"
+  },
+  {
+   "id": 10768,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Pemulihan USD1 Donald Trump Tutupi Krisis Likuiditas $105 Juta",
+   "x": "Meskipun ada pemulihan, data menunjukkan bahwa dua debitur terbesar USD1 akan kekurangan dana untuk melunasi pinjaman mereka. Hal ini menimbulkan pertanyaan tentang stabilitas likuiditas stablecoin tersebut.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/donald-trump-backed-usd1s-recovery-masks-a-105-million-liquidity-crisis-on-dolomite",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/11/usd1-dolomite-ledger-offset.webp",
+   "a": "11 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-11-30T16:10:26"
+  },
+  {
+   "id": 10718,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Investor pimpin Galaxy beli token SKY senilai $103 juta",
+   "x": "Investor yang dipimpin Galaxy membeli token SKY senilai $103 juta untuk mengatasi krisis likuiditas. Pembelian ini membantu melunasi hampir 93% utang perusahaan Sky kepada pool pinjaman stUSDS.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q58CZW90BJH28CWC6AKTDG/hi-how-to-use-galaxy-for-broad-market-exposure-1.jpg",
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-11-30T22:16:24"
+  },
+  {
+   "id": 10715,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Validator Cosmos Hub hentikan blockchain untuk perbaiki celah keamanan",
+   "x": "Validator Cosmos Hub menghentikan sementara operasional blockchain untuk memperbaiki celah keamanan. Penghentian ini bersifat pencegahan dan dilakukan kurang dari tiga bulan setelah insiden serupa.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-11-30T23:54:05"
   }
  ]
 }

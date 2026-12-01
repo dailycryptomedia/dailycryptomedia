@@ -1,5 +1,5 @@
 {
- "total": 9,
+ "total": 8,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,7 +26,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/desember-2026-segera-tiba-ini-7-hal-yang-wajib-diwaspadai-investor-kripto",
    "img": null,
-   "a": "10 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-30T02:00:20"
@@ -40,10 +40,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/mengapa-token-lighter-lit-naik",
    "img": "https://assets.beincrypto.com/img/Msw0T5dLCw2nHiqJgT-dOmAHzcA=/smart/47d963e962a246e2aa12a5e931b6abe0",
-   "a": "4 jam lalu",
+   "a": "19 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-11-30T08:11:33"
+  },
+  {
+   "id": 10733,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Demokrat AS Usulkan Larangan Pasar Prediksi untuk Pejabat",
+   "x": "Anggota parlemen Amerika Serikat mengusulkan undang-undang yang melarang pejabat publik dan anggota parlemen bertaruh pada hasil politik. Rencana ini bertujuan untuk mencegah potensi konflik kepentingan.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-01-gID_7.png",
+   "a": "10 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-11-30T17:11:58"
   },
   {
    "id": 10641,
@@ -54,38 +68,10 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/11/stablecoin-recovery-missing-span.webp",
-   "a": "16 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-29T20:10:47"
-  },
-  {
-   "id": 10566,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "OpenAI Tuding Apple Curi Rahasia, dan Wall Street Hampir Tak Bereaksi",
-   "x": "OpenAI telah mengajukan gugatan balik yang menuduh Apple mencuri rahasia dagang dan menekan pemasok perangkat keras yang bekerja sama. Pembuat ChatGPT ini melayangkan gugatan tersebut di pengadilan federal California…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/gugatan-balik-openai-reaksi-saham-apple",
-   "img": "https://assets.beincrypto.com/img/yTY4mEYkPEFXifueQ3JEkxvMuL0=/smart/2e81d9302def4264ac4fc06a24987a86",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-11-27T20:30:02"
-  },
-  {
-   "id": 10548,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Australia Sahkan UU yang Izinkan Gugatan Terhadap Penyedia Chatbot AI",
-   "x": "Australia mengesahkan undang-undang yang memungkinkan pengguna menggugat penyedia chatbot AI jika terjadi kerugian akibat pelanggaran. Langkah ini bertujuan meningkatkan akuntabilitas pengembang AI.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/australia-passes-bill-that-would-let-people-sue-ai-chatbot-providers",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/11/chatbot-safety-duty-file.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-11-27T15:40:45"
   },
   {
    "id": 10596,
@@ -110,24 +96,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/ukraine-passes-crypto-tax-bill-leaving-a-question-for-stablecoin-recipients",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/11/ukraine-crypto-tax-stencil.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-28T23:30:29"
   },
   {
-   "id": 10554,
+   "id": 10765,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Swiss masukkan penyimpanan mandiri Bitcoin ke jaringan pelaporan pajak kripto global",
-   "x": "Swiss mengintegrasikan penyimpanan mandiri Bitcoin ke dalam jaringan pelaporan pajak kripto global. Langkah ini akan mewajibkan penyedia layanan melaporkan transaksi aset digital.",
+   "t": "Pajak USDT 22% di Rusia ancam pasar kripto teregulasi",
+   "x": "Rusia memberlakukan pajak 22% untuk transaksi USDT yang berpotensi mengganggu pasar aset digital domestik yang baru diatur. Pembeli kliring akan membayar pajak dalam rubel saat penyelesaian.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/switzerland-is-bringing-bitcoin-self-custody-into-a-global-crypto-tax-reporting-network",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/11/swiss-crypto-tax-exchange.webp",
-   "a": "3 hari lalu",
+   "url": "https://cryptoslate.com/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/11/usdt-ruble-settlement-counterweight.webp",
+   "a": "8 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-11-27T10:00:49"
+   "published_at": "2026-11-30T18:30:04"
   }
  ]
 }
