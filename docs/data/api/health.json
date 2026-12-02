@@ -1,9 +1,11 @@
 {
  "status": "ok",
- "artikel_total": 10843,
- "artikel_tayang": 10102,
+ "artikel_total": 10897,
+ "artikel_tayang": 10154,
  "menit_sejak_pengambilan_terakhir": 0,
- "sumber_bermasalah": [],
- "diekspor_pada": "2026-12-01T21:49:33.296465+00:00",
+ "sumber_bermasalah": [
+  "blockchainmedia"
+ ],
+ "diekspor_pada": "2026-12-02T17:11:59.103209+00:00",
  "mode": "statis"
 }
