@@ -1,36 +1,8 @@
 {
- "total": 10,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
-  {
-   "id": 10677,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Dasar-Dasar DeFi",
-   "x": "Penjelasan mengenai apa itu DeFi dan bagaimana keuangan terdesentralisasi menggantikan perantara dengan kontrak pintar. Pembahasan mencakup DEX, AMM, pinjaman, agunan, oracle, pinjaman kilat, tata kelola, imbal hasil, likuiditas lintas rantai, dan risiko utama bagi pemula.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/learn/defi/defi-basics-444901",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/cover-16x9-8.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-11-30T12:48:17"
-  },
-  {
-   "id": 10642,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "XRP Ledger bisa aktifkan pinjaman mulai 11 Desember",
-   "x": "XRP Ledger akan segera meluncurkan fitur pinjaman terdesentralisasi yang memungkinkan pengguna meminjam dan meminjamkan aset kripto. Ini bisa meningkatkan utilitas XRP dan mendorong adopsi DeFi di ekosistemnya.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/xrp-ledger-could-switch-on-lending-as-early-as-dec-11-which-loans-would-use-xrp",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/11/xrp-vault-loan-tracks.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-11-29T19:10:22"
-  },
   {
    "id": 10816,
    "k": "defi",
@@ -40,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/penarikan-binance-turun-lagi-masalah-teknis",
    "img": "https://assets.beincrypto.com/img/OG6wLGmgTFfRIW9V7FmmRmiTlFk=/smart/232a9885335c44c8b20263ab8ac81b0e",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-01T15:06:03"
@@ -54,38 +26,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-30T22:42:35"
   },
   {
-   "id": 10702,
+   "id": 10941,
    "k": "defi",
    "cat": "DeFi",
-   "t": "CZ prediksi serangan hacker makin brutal pasca peretasan Binance",
-   "x": "Pendiri Binance memprediksi lonjakan serangan hacker dalam 6-12 bulan ke depan, mengaitkannya dengan perkembangan AI. Prediksi ini muncul setelah insiden peretasan yang dialami bursa kripto tersebut.",
-   "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/belum-usai-trauma-peretasan-binance-cz-ramal-serangan-hacker-bakal-makin-brutal",
-   "img": null,
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-11-30T07:00:50"
-  },
-  {
-   "id": 10799,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Symbiotic luncurkan Merkle Adapter untuk strategi DeFi institusional",
-   "x": "Symbiotic merilis Merkle Adapter, sebuah sistem yang memungkinkan manajer investasi menjalankan strategi multi-pasar dalam satu vault. Ini mempermudah pengelolaan aset digital yang kompleks bagi investor institusi.",
+   "t": "StarkWare usulkan 'vault' tahan kuantum pengganti Ethereum",
+   "x": "StarkWare mengusulkan solusi 'vault' yang tahan kuantum untuk menggantikan Ethereum sebagai lapisan penyelesaian Starknet. Inovasi ini bertujuan meningkatkan keamanan jaringan terhadap ancaman komputasi kuantum.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Misha-Putiatin-Algys-Ievlev--scaled-e1796015390296.png",
-   "a": "kemarin",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1039977276-scaled.jpg",
+   "a": "2 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-01T13:05:02"
+   "published_at": "2026-12-03T16:30:00"
   },
   {
    "id": 10839,
@@ -96,10 +54,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/sky-depositors-withdraw-54-million-usds-as-debt-repayments-add-liquidity",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/11/sky-stusds-four-repayments.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-01T15:50:30"
+  },
+  {
+   "id": 10970,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "ApeCoin anjlok ke rekor terendah usai eksploitasi ApeChain cairkan 268 juta APE",
+   "x": "Penyerang menggandakan saldo 1 APE sebanyak 28 kali dalam satu transaksi, mencairkan 138 juta token sebelum ApeChain dihentikan.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/12/apecoin-decrypt-style-gID_7.jpg",
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-03T13:52:44"
   },
   {
    "id": 10718,
@@ -110,10 +82,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q58CZW90BJH28CWC6AKTDG/hi-how-to-use-galaxy-for-broad-market-exposure-1.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-30T22:16:24"
+  },
+  {
+   "id": 10948,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Lido ekspansi ke pinjaman dengan cek aset kripto curian sebagai agunan",
+   "x": "Lido meluncurkan platform pinjaman untuk mencegah pengguna meminjam dengan agunan aset kripto curian dan mengatasi risiko likuiditas.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1503371245-e1796305819902.jpg",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-03T14:00:00"
   },
   {
    "id": 10768,
@@ -124,7 +110,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/donald-trump-backed-usd1s-recovery-masks-a-105-million-liquidity-crisis-on-dolomite",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/11/usd1-dolomite-ledger-offset.webp",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-30T16:10:26"
@@ -138,10 +124,38 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-11-30T23:54:05"
+  },
+  {
+   "id": 10799,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Symbiotic luncurkan Merkle Adapter untuk strategi DeFi institusional",
+   "x": "Symbiotic merilis Merkle Adapter, sebuah sistem yang memungkinkan manajer investasi menjalankan strategi multi-pasar dalam satu vault. Ini mempermudah pengelolaan aset digital yang kompleks bagi investor institusi.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Misha-Putiatin-Algys-Ievlev--scaled-e1796015390296.png",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-01T13:05:02"
+  },
+  {
+   "id": 10902,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Pendiri Sky mengundurkan diri dari direktur yayasan setelah krisis likuiditas",
+   "x": "Pendiri Sky, Rune Christensen, mengundurkan diri dari peran direktur yayasan setelah mengakui masalah likuiditas. Ia akan beralih ke peran penasihat.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-03T14:19:39"
   }
  ]
 }
