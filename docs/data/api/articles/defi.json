@@ -1,5 +1,5 @@
 {
- "total": 9,
+ "total": 10,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,10 +12,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/penarikan-binance-turun-lagi-masalah-teknis",
    "img": "https://assets.beincrypto.com/img/OG6wLGmgTFfRIW9V7FmmRmiTlFk=/smart/232a9885335c44c8b20263ab8ac81b0e",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-01T15:06:03"
+  },
+  {
+   "id": 11033,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Proposal teknis pasca-kuantum Hyperliquid diharapkan Q1 2027",
+   "x": "Hyperliquid mempercepat pergeseran keamanan pasca-kuantum setelah peringatan dari badan keamanan AS mengenai ancaman AI terhadap sistem enkripsi. Langkah ini menunjukkan kesadaran industri terhadap risiko komputasi kuantum.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto.jpg",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-04T13:49:00"
   },
   {
    "id": 10941,
@@ -26,7 +40,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1039977276-scaled.jpg",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T16:30:00"
@@ -40,24 +54,10 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/sky-depositors-withdraw-54-million-usds-as-debt-repayments-add-liquidity",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/11/sky-stusds-four-repayments.webp",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-01T15:50:30"
-  },
-  {
-   "id": 10902,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Pendiri Sky mengundurkan diri dari direktur yayasan setelah krisis likuiditas",
-   "x": "Pendiri Sky, Rune Christensen, mengundurkan diri dari peran direktur yayasan setelah mengakui masalah likuiditas. Ia akan beralih ke peran penasihat.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg",
-   "a": "19 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T14:19:39"
   },
   {
    "id": 10970,
@@ -68,10 +68,24 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/12/apecoin-decrypt-style-gID_7.jpg",
-   "a": "20 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T13:52:44"
+  },
+  {
+   "id": 10902,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Pendiri Sky mengundurkan diri dari direktur yayasan setelah krisis likuiditas",
+   "x": "Pendiri Sky, Rune Christensen, mengundurkan diri dari peran direktur yayasan setelah mengakui masalah likuiditas. Ia akan beralih ke peran penasihat.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-03T14:19:39"
   },
   {
    "id": 10948,
@@ -82,7 +96,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1503371245-e1796305819902.jpg",
-   "a": "19 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T14:00:00"
@@ -96,7 +110,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/apecoin-exchange-transfer-trays.webp",
-   "a": "8 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-04T01:20:00"
@@ -110,7 +124,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg",
-   "a": "12 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T21:09:19"
@@ -124,7 +138,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Misha-Putiatin-Algys-Ievlev--scaled-e1796015390296.png",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-01T13:05:02"

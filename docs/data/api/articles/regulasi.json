@@ -1,5 +1,5 @@
 {
- "total": 16,
+ "total": 18,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,10 +12,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/wall-street-could-pocket-millions-from-an-sec-rule-change-without-giving-investors-a-better-deal",
    "img": null,
-   "a": "2 menit lalu",
+   "a": "8 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-04T09:50:27"
+  },
+  {
+   "id": 11029,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "CFTC tetapkan uji kepentingan publik untuk pasar prediksi",
+   "x": "CFTC menetapkan aturan uji kepentingan publik untuk pasar prediksi seiring dengan kemajuan nominasi Senat AS. Aturan ini bertujuan memastikan pasar prediksi beroperasi sesuai dengan kepentingan publik.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png",
+   "a": "48 menit lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-04T17:48:49"
   },
   {
    "id": 10940,
@@ -26,7 +40,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2284893729-594x594-1.jpg",
-   "a": "16 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T17:50:49"
@@ -40,7 +54,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-02T10:53:15"
@@ -60,6 +74,20 @@
    "published_at": "2026-12-03T02:00:51"
   },
   {
+   "id": 10888,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Perang teknologi AS-Tiongkok meluas dari chip AI ke mesin cerdas",
+   "x": "",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/the-us-china-technology-battle-is-expanding-from-ai-chips-to-intelligent-machines",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/china-robot-simulation-export.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-02T16:30:06"
+  },
+  {
    "id": 10852,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -72,20 +100,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-02T04:57:34"
-  },
-  {
-   "id": 10888,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Perang teknologi AS-Tiongkok meluas dari chip AI ke mesin cerdas",
-   "x": "",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/the-us-china-technology-battle-is-expanding-from-ai-chips-to-intelligent-machines",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/china-robot-simulation-export.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-02T16:30:06"
   },
   {
    "id": 10787,
@@ -102,6 +116,20 @@
    "published_at": "2026-12-01T20:32:43"
   },
   {
+   "id": 11017,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Korea Selatan tunda pajak kripto 22% hingga 2029, pelaporan transaksi mulai 2027",
+   "x": "Pemerintah Korea Selatan menunda penerapan pajak aset digital sebesar 22% hingga 2029, namun mewajibkan pelaporan transaksi mulai 2027. Kebijakan ini memberikan waktu tambahan bagi investor untuk beradaptasi sebelum aturan pajak berlaku penuh.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/korea-crypto-reporting-datestamp.webp",
+   "a": "16 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-04T02:10:59"
+  },
+  {
    "id": 10908,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -116,18 +144,32 @@
    "published_at": "2026-12-03T05:46:06"
   },
   {
-   "id": 11017,
+   "id": 11049,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Korea Selatan tunda pajak kripto 22% hingga 2029, pelaporan transaksi mulai 2027",
-   "x": "Pemerintah Korea Selatan menunda penerapan pajak aset digital sebesar 22% hingga 2029, namun mewajibkan pelaporan transaksi mulai 2027. Kebijakan ini memberikan waktu tambahan bagi investor untuk beradaptasi sebelum aturan pajak berlaku penuh.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/korea-crypto-reporting-datestamp.webp",
-   "a": "7 jam lalu",
+   "t": "Hyperliquid Policy Center dukung CFTC dalam sengketa futures CME",
+   "x": "Hyperliquid Policy Center mengajukan argumen hukum yang menyatakan bahwa perpetual futures adalah jenis futures, bukan swaps. Ini mendukung gugatan Komisi Perdagangan Berjangka Komoditas AS (CFTC) terhadap CME Group terkait klasifikasi produk derivatif.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1303173963-scaled.jpg",
+   "a": "2 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-04T02:10:59"
+   "published_at": "2026-12-04T15:41:36"
+  },
+  {
+   "id": 10987,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Pendiri Upbit Ajukan Pengunduran Diri karena Hambatan Regulasi",
+   "x": "Salah satu pendiri perusahaan induk Upbit, Dunamu, mengundurkan diri karena regulasi yang berlebihan dan penundaan merger. Hal ini menunjukkan tantangan yang dihadapi perusahaan kripto di pasar yang semakin diawasi.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png",
+   "a": "20 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-03T22:10:02"
   },
   {
    "id": 10789,
@@ -144,34 +186,6 @@
    "published_at": "2026-12-01T18:50:01"
   },
   {
-   "id": 10987,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Pendiri Upbit Ajukan Pengunduran Diri karena Hambatan Regulasi",
-   "x": "Salah satu pendiri perusahaan induk Upbit, Dunamu, mengundurkan diri karena regulasi yang berlebihan dan penundaan merger. Hal ini menunjukkan tantangan yang dihadapi perusahaan kripto di pasar yang semakin diawasi.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png",
-   "a": "11 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T22:10:02"
-  },
-  {
-   "id": 10877,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Pengadilan New York adopsi proposal Kalshi batasi pasar prediksi olahraga",
-   "x": "Pengadilan New York mengadopsi proposal Kalshi untuk membatasi pasar prediksi olahraga bagi pengguna berusia 21 tahun ke atas. Ini merupakan langkah awal dalam penyelesaian sengketa regulasi platform tersebut.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/amit-lahav-6I-HWjwn-hk-unsplash-scaled-e1796206043358.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-02T10:21:18"
-  },
-  {
    "id": 10856,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -186,6 +200,34 @@
    "published_at": "2026-12-01T22:13:01"
   },
   {
+   "id": 10877,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Pengadilan New York adopsi proposal Kalshi batasi pasar prediksi olahraga",
+   "x": "Pengadilan New York mengadopsi proposal Kalshi untuk membatasi pasar prediksi olahraga bagi pengguna berusia 21 tahun ke atas. Ini merupakan langkah awal dalam penyelesaian sengketa regulasi platform tersebut.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/amit-lahav-6I-HWjwn-hk-unsplash-scaled-e1796206043358.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-02T10:21:18"
+  },
+  {
+   "id": 10990,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "CEO Nvidia Yakin Chipnya Diselundupkan ke China",
+   "x": "CEO Nvidia menyatakan keyakinannya bahwa chip perusahaan diselundupkan ke China, sambil membela kepatuhan ekspor. Hal ini menyoroti isu keamanan rantai pasok teknologi semikonduktor.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png",
+   "a": "22 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-03T20:19:09"
+  },
+  {
    "id": 10878,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -198,20 +240,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-02T08:51:11"
-  },
-  {
-   "id": 10990,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "CEO Nvidia Yakin Chipnya Diselundupkan ke China",
-   "x": "CEO Nvidia menyatakan keyakinannya bahwa chip perusahaan diselundupkan ke China, sambil membela kepatuhan ekspor. Hal ini menyoroti isu keamanan rantai pasok teknologi semikonduktor.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png",
-   "a": "13 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T20:19:09"
   },
   {
    "id": 10916,

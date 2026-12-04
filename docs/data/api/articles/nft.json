@@ -1,21 +1,21 @@
 {
- "total": 3,
+ "total": 4,
  "limit": 60,
  "offset": 0,
  "articles": [
   {
-   "id": 10873,
+   "id": 11045,
    "k": "nft",
    "cat": "NFT & Gaming",
-   "t": "NFT dan Gaming Dijelaskan",
-   "x": "Penjelasan mendalam mengenai NFT dan penerapannya dalam industri game. Artikel ini mengupas teknologi di balik NFT, standar token, hingga bagaimana aset digital ini membentuk ekonomi game Web3.",
+   "t": "CFTC perkuat pengawasan taruhan olahraga",
+   "x": "Komisi Perdagangan Berjangka Komoditas AS (CFTC) menyetujui aturan baru untuk memperkuat pengawasan pasar taruhan olahraga. Aturan ini membatasi kontrak terkait terorisme, pembunuhan, perang, dan perjudian.",
    "w": "The Block",
-   "url": "https://www.theblock.co/learn/campus/nfts-and-gaming-explained-445490",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/cover-16x9-9.png",
-   "a": "kemarin",
+   "url": "https://www.theblock.co/news/regulation/2026-12-04-cftc-moves-to-cement-sports-betting-oversight-with-public-interest-rule-450651",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2227983764-170667a.jpg",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-02T14:43:45"
+   "published_at": "2026-12-04T16:49:11"
   },
   {
    "id": 10936,
@@ -26,10 +26,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/four-years-after-ftx-collapsed-alamedas-former-ceo-has-a-new-game-to-sell",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/trabucco-board-game-reaction.webp",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T12:10:31"
+  },
+  {
+   "id": 10873,
+   "k": "nft",
+   "cat": "NFT & Gaming",
+   "t": "NFT dan Gaming Dijelaskan",
+   "x": "Penjelasan mendalam mengenai NFT dan penerapannya dalam industri game. Artikel ini mengupas teknologi di balik NFT, standar token, hingga bagaimana aset digital ini membentuk ekonomi game Web3.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/learn/campus/nfts-and-gaming-explained-445490",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/cover-16x9-9.png",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-02T14:43:45"
   },
   {
    "id": 10803,
