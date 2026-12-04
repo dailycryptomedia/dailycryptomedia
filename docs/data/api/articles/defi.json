@@ -1,5 +1,5 @@
 {
- "total": 11,
+ "total": 9,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -18,20 +18,6 @@
    "published_at": "2026-12-01T15:06:03"
   },
   {
-   "id": 10716,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "USD1 pulihkan patokan, tapi nasabah Gate bisa ambil token tepat waktu?",
-   "x": "Gate menyatakan nasabah bisa menarik kembali USD1 sehari setelah permintaan, namun pool pinjaman produk imbal hasilnya hampir tidak memiliki token tersisa.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-11-30T22:42:35"
-  },
-  {
    "id": 10941,
    "k": "defi",
    "cat": "DeFi",
@@ -40,7 +26,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1039977276-scaled.jpg",
-   "a": "2 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T16:30:00"
@@ -60,6 +46,20 @@
    "published_at": "2026-12-01T15:50:30"
   },
   {
+   "id": 10902,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Pendiri Sky mengundurkan diri dari direktur yayasan setelah krisis likuiditas",
+   "x": "Pendiri Sky, Rune Christensen, mengundurkan diri dari peran direktur yayasan setelah mengakui masalah likuiditas. Ia akan beralih ke peran penasihat.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg",
+   "a": "19 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-03T14:19:39"
+  },
+  {
    "id": 10970,
    "k": "defi",
    "cat": "DeFi",
@@ -68,24 +68,10 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/12/apecoin-decrypt-style-gID_7.jpg",
-   "a": "5 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T13:52:44"
-  },
-  {
-   "id": 10718,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Investor pimpin Galaxy beli token SKY senilai $103 juta",
-   "x": "Investor yang dipimpin Galaxy membeli token SKY senilai $103 juta untuk mengatasi krisis likuiditas. Pembelian ini membantu melunasi hampir 93% utang perusahaan Sky kepada pool pinjaman stUSDS.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q58CZW90BJH28CWC6AKTDG/hi-how-to-use-galaxy-for-broad-market-exposure-1.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-11-30T22:16:24"
   },
   {
    "id": 10948,
@@ -96,38 +82,38 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1503371245-e1796305819902.jpg",
-   "a": "4 jam lalu",
+   "a": "19 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T14:00:00"
   },
   {
-   "id": 10768,
+   "id": 11018,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Pemulihan USD1 Donald Trump Tutupi Krisis Likuiditas $105 Juta",
-   "x": "Meskipun ada pemulihan, data menunjukkan bahwa dua debitur terbesar USD1 akan kekurangan dana untuk melunasi pinjaman mereka. Hal ini menimbulkan pertanyaan tentang stabilitas likuiditas stablecoin tersebut.",
+   "t": "ApeChain terhenti pasca eksploitasi, KuCoin suspensi transfer ApeCoin",
+   "x": "Jaringan ApeChain masih belum beroperasi setelah peretasan, menyebabkan KuCoin menangguhkan semua transfer ApeCoin. Insiden ini berdampak pada likuiditas dan akses aset bagi pengguna.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/donald-trump-backed-usd1s-recovery-masks-a-105-million-liquidity-crisis-on-dolomite",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/11/usd1-dolomite-ledger-offset.webp",
-   "a": "3 hari lalu",
+   "url": "https://cryptoslate.com/apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/apecoin-exchange-transfer-trays.webp",
+   "a": "8 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-11-30T16:10:26"
+   "published_at": "2026-12-04T01:20:00"
   },
   {
-   "id": 10715,
+   "id": 10989,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Validator Cosmos Hub hentikan blockchain untuk perbaiki celah keamanan",
-   "x": "Validator Cosmos Hub menghentikan sementara operasional blockchain untuk memperbaiki celah keamanan. Penghentian ini bersifat pencegahan dan dilakukan kurang dari tiga bulan setelah insiden serupa.",
+   "t": "Coinbase Nyatakan 'Code Red' karena Kekhawatiran Kuantum Bisa Ubah Investasi Kripto",
+   "x": "Coinbase mempercepat peningkatan keamanan kuantum di tengah peringatan risiko yang bisa mengubah lanskap pinjaman kripto institusional. Ini menyoroti potensi dampak teknologi kuantum pada pasar.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg",
-   "a": "2 hari lalu",
+   "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-11-30T23:54:05"
+   "published_at": "2026-12-03T21:09:19"
   },
   {
    "id": 10799,
@@ -142,20 +128,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-01T13:05:02"
-  },
-  {
-   "id": 10902,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Pendiri Sky mengundurkan diri dari direktur yayasan setelah krisis likuiditas",
-   "x": "Pendiri Sky, Rune Christensen, mengundurkan diri dari peran direktur yayasan setelah mengakui masalah likuiditas. Ia akan beralih ke peran penasihat.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg",
-   "a": "4 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T14:19:39"
   }
  ]
 }
