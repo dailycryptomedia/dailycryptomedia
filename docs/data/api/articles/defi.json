@@ -1,22 +1,8 @@
 {
- "total": 10,
+ "total": 7,
  "limit": 60,
  "offset": 0,
  "articles": [
-  {
-   "id": 10816,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Penarikan Binance Turun Lagi, Pengguna Tidak Bisa Akses Dana Mereka",
-   "x": "Penarikan Binance mengalami gangguan akibat masalah teknis, beberapa hari setelah pembekuan akibat peretasan senilai $6,3 miliar berakhir. Berikut yang dihadapi para pengguna.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/penarikan-binance-turun-lagi-masalah-teknis",
-   "img": "https://assets.beincrypto.com/img/OG6wLGmgTFfRIW9V7FmmRmiTlFk=/smart/232a9885335c44c8b20263ab8ac81b0e",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-01T15:06:03"
-  },
   {
    "id": 11033,
    "k": "defi",
@@ -26,7 +12,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto.jpg",
-   "a": "4 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-04T13:49:00"
@@ -46,20 +32,6 @@
    "published_at": "2026-12-03T16:30:00"
   },
   {
-   "id": 10839,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Nasabah Sky tarik USDS 54 juta seiring pembayaran utang tambah likuiditas",
-   "x": "Pembayaran utang memotong USDS 69,4 juta, sementara selisih antara simpanan vault dan pinjaman mencapai USDS 22 juta. Ini menunjukkan perbaikan likuiditas platform.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/sky-depositors-withdraw-54-million-usds-as-debt-repayments-add-liquidity",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/11/sky-stusds-four-repayments.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-01T15:50:30"
-  },
-  {
    "id": 10970,
    "k": "defi",
    "cat": "DeFi",
@@ -72,6 +44,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T13:52:44"
+  },
+  {
+   "id": 11018,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "ApeChain terhenti pasca eksploitasi, KuCoin suspensi transfer ApeCoin",
+   "x": "Jaringan ApeChain masih belum beroperasi setelah peretasan, menyebabkan KuCoin menangguhkan semua transfer ApeCoin. Insiden ini berdampak pada likuiditas dan akses aset bagi pengguna.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/apecoin-exchange-transfer-trays.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-04T01:20:00"
   },
   {
    "id": 10902,
@@ -102,20 +88,6 @@
    "published_at": "2026-12-03T14:00:00"
   },
   {
-   "id": 11018,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "ApeChain terhenti pasca eksploitasi, KuCoin suspensi transfer ApeCoin",
-   "x": "Jaringan ApeChain masih belum beroperasi setelah peretasan, menyebabkan KuCoin menangguhkan semua transfer ApeCoin. Insiden ini berdampak pada likuiditas dan akses aset bagi pengguna.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/apecoin-exchange-transfer-trays.webp",
-   "a": "17 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-04T01:20:00"
-  },
-  {
    "id": 10989,
    "k": "defi",
    "cat": "DeFi",
@@ -124,24 +96,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T21:09:19"
-  },
-  {
-   "id": 10799,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Symbiotic luncurkan Merkle Adapter untuk strategi DeFi institusional",
-   "x": "Symbiotic merilis Merkle Adapter, sebuah sistem yang memungkinkan manajer investasi menjalankan strategi multi-pasar dalam satu vault. Ini mempermudah pengelolaan aset digital yang kompleks bagi investor institusi.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Misha-Putiatin-Algys-Ievlev--scaled-e1796015390296.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-01T13:05:02"
   }
  ]
 }
