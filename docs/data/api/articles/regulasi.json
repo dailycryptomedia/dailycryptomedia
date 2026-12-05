@@ -1,5 +1,5 @@
 {
- "total": 18,
+ "total": 13,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,10 +12,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/wall-street-could-pocket-millions-from-an-sec-rule-change-without-giving-investors-a-better-deal",
    "img": null,
-   "a": "23 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-04T09:50:27"
+  },
+  {
+   "id": 11117,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Induk Kraken, Payward, dapat persetujuan bersyarat OCC untuk bank kustodian",
+   "x": "Payward, perusahaan induk bursa kripto Kraken, mendapat persetujuan awal dari regulator AS untuk mendirikan bank kustodian nasional. Langkah ini berpotensi meningkatkan kepercayaan institusi terhadap layanan aset digital.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2291185106.jpg",
+   "a": "1 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-05T16:46:36"
   },
   {
    "id": 11029,
@@ -26,38 +40,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png",
-   "a": "15 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-04T17:48:49"
-  },
-  {
-   "id": 10940,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Ketua SEC sinyal aturan tokenisasi sekuritas lebih luas",
-   "x": "Ketua SEC mengisyaratkan badan pengawas akan segera mengeluarkan aturan yang lebih luas untuk sekuritas yang ditokenisasi. Ini menandakan potensi peningkatan regulasi aset digital yang mewakili sekuritas tradisional.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2284893729-594x594-1.jpg",
    "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-03T17:50:49"
-  },
-  {
-   "id": 10886,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "OCC Akan Selidiki Stablecoin World Liberty yang Depeg",
-   "x": "Regulator Amerika Serikat akan menyelidiki penurunan nilai stablecoin World Liberty (USD1) ke $0,94. Anggota parlemen juga mempertanyakan izin bank stablecoin tersebut.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-02T10:53:15"
+   "published_at": "2026-12-04T17:48:49"
   },
   {
    "id": 10963,
@@ -74,48 +60,6 @@
    "published_at": "2026-12-03T02:00:51"
   },
   {
-   "id": 10888,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Perang teknologi AS-Tiongkok meluas dari chip AI ke mesin cerdas",
-   "x": "",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/the-us-china-technology-battle-is-expanding-from-ai-chips-to-intelligent-machines",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/china-robot-simulation-export.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-02T16:30:06"
-  },
-  {
-   "id": 10852,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Hakim New York larang Kalshi tawarkan kontrak olahraga untuk usia di bawah 21",
-   "x": "Pengadilan New York melarang platform derivatif Kalshi menawarkan kontrak terkait olahraga kepada pengguna di bawah usia 21 tahun. Larangan ini berlaku sementara dan menyoroti perhatian regulator terhadap perlindungan investor muda.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RCTBM6ATW5K6885082AJQ4/kalshi.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-02T04:57:34"
-  },
-  {
-   "id": 11049,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Hyperliquid Policy Center dukung CFTC dalam sengketa futures CME",
-   "x": "Hyperliquid Policy Center mengajukan argumen hukum yang menyatakan bahwa perpetual futures adalah jenis futures, bukan swaps. Ini mendukung gugatan Komisi Perdagangan Berjangka Komoditas AS (CFTC) terhadap CME Group terkait klasifikasi produk derivatif.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1303173963-scaled.jpg",
-   "a": "17 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-04T15:41:36"
-  },
-  {
    "id": 11017,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -128,6 +72,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-04T02:10:59"
+  },
+  {
+   "id": 10940,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Ketua SEC sinyal aturan tokenisasi sekuritas lebih luas",
+   "x": "Ketua SEC mengisyaratkan badan pengawas akan segera mengeluarkan aturan yang lebih luas untuk sekuritas yang ditokenisasi. Ini menandakan potensi peningkatan regulasi aset digital yang mewakili sekuritas tradisional.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2284893729-594x594-1.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-03T17:50:49"
   },
   {
    "id": 10908,
@@ -144,18 +102,18 @@
    "published_at": "2026-12-03T05:46:06"
   },
   {
-   "id": 11076,
+   "id": 11049,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Raksasa Wall Street Fidelity ajukan ETF NEAR dan Hyperliquid",
-   "x": "Fidelity, manajer aset raksasa asal Wall Street, mengajukan dua dana yang diperdagangkan di bursa (ETF) baru ke Komisi Sekuritas dan Bursa AS (SEC). ETF tersebut akan melacak kinerja NEAR dan Hyperliquid.",
+   "t": "Hyperliquid Policy Center dukung CFTC dalam sengketa futures CME",
+   "x": "Hyperliquid Policy Center mengajukan argumen hukum yang menyatakan bahwa perpetual futures adalah jenis futures, bukan swaps. Ini mendukung gugatan Komisi Perdagangan Berjangka Komoditas AS (CFTC) terhadap CME Group terkait klasifikasi produk derivatif.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1341548354-170667a.jpg",
-   "a": "11 jam lalu",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1303173963-scaled.jpg",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-04T21:46:45"
+   "published_at": "2026-12-04T15:41:36"
   },
   {
    "id": 10987,
@@ -172,46 +130,18 @@
    "published_at": "2026-12-03T22:10:02"
   },
   {
-   "id": 11077,
+   "id": 11076,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Demokrat dorong blokir izin bank World Liberty Financial pasca gejolak kripto",
-   "x": "Sejumlah anggota parlemen Demokrat mendesak regulator perbankan utama AS untuk mempertimbangkan pencabutan izin bank World Liberty Financial. Langkah ini diambil menyusul gejolak yang terjadi di pasar aset kripto.",
+   "t": "Raksasa Wall Street Fidelity ajukan ETF NEAR dan Hyperliquid",
+   "x": "Fidelity, manajer aset raksasa asal Wall Street, mengajukan dua dana yang diperdagangkan di bursa (ETF) baru ke Komisi Sekuritas dan Bursa AS (SEC). ETF tersebut akan melacak kinerja NEAR dan Hyperliquid.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2294598329-594x594-1.jpg",
-   "a": "13 jam lalu",
+   "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1341548354-170667a.jpg",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-04T20:37:43"
-  },
-  {
-   "id": 10856,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Binance akui tunda pecat eksekutif terkait transfer mencurigakan",
-   "x": "Bursa kripto Binance mengakui adanya penundaan dalam memecat seorang eksekutif terkait transfer dana yang mencurigakan. Perusahaan menyatakan telah melakukan investigasi, membatasi akun eksekutif, dan bekerja sama dengan penegak hukum.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-stocks-1.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-01T22:13:01"
-  },
-  {
-   "id": 10877,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Pengadilan New York adopsi proposal Kalshi batasi pasar prediksi olahraga",
-   "x": "Pengadilan New York mengadopsi proposal Kalshi untuk membatasi pasar prediksi olahraga bagi pengguna berusia 21 tahun ke atas. Ini merupakan langkah awal dalam penyelesaian sengketa regulasi platform tersebut.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/amit-lahav-6I-HWjwn-hk-unsplash-scaled-e1796206043358.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-02T10:21:18"
+   "published_at": "2026-12-04T21:46:45"
   },
   {
    "id": 10990,
@@ -228,18 +158,18 @@
    "published_at": "2026-12-03T20:19:09"
   },
   {
-   "id": 10878,
+   "id": 11077,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "CEO AMC Adam Aron ancam Robinhood soal saham tokenisasi",
-   "x": "CEO AMC Theatres, Adam Aron, kembali melayangkan surat ke SEC terkait saham tokenisasi perusahaannya yang terdaftar di Robinhood. Aron sebelumnya mengkritik Robinhood karena mencantumkan saham tokenisasi AMC dan meminta penghentian perdagangan.",
+   "t": "Demokrat dorong blokir izin bank World Liberty Financial pasca gejolak kripto",
+   "x": "Sejumlah anggota parlemen Demokrat mendesak regulator perbankan utama AS untuk mempertimbangkan pencabutan izin bank World Liberty Financial. Langkah ini diambil menyusul gejolak yang terjadi di pasar aset kripto.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/adam-aron-e1796200245583.jpg",
-   "a": "3 hari lalu",
+   "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2294598329-594x594-1.jpg",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-02T08:51:11"
+   "published_at": "2026-12-04T20:37:43"
   },
   {
    "id": 10916,
