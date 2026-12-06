@@ -1,5 +1,5 @@
 {
- "total": 9,
+ "total": 5,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/firelight-drew-nearly-45-million-in-requests-to-renew-defi-protection-as-xrp-fell",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-cover-safety-net.webp",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-05T23:30:00"
@@ -26,38 +26,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg",
-   "a": "3 jam lalu",
+   "a": "9 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T14:00:00"
-  },
-  {
-   "id": 10941,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "StarkWare usulkan 'vault' tahan kuantum pengganti Ethereum",
-   "x": "StarkWare mengusulkan solusi 'vault' yang tahan kuantum untuk menggantikan Ethereum sebagai lapisan penyelesaian Starknet. Inovasi ini bertujuan meningkatkan keamanan jaringan terhadap ancaman komputasi kuantum.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1039977276-scaled.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T16:30:00"
-  },
-  {
-   "id": 10970,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "ApeCoin anjlok ke rekor terendah usai eksploitasi ApeChain cairkan 268 juta APE",
-   "x": "Penyerang menggandakan saldo 1 APE sebanyak 28 kali dalam satu transaksi, mencairkan 138 juta token sebelum ApeChain dihentikan.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/12/apecoin-decrypt-style-gID_7.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T13:52:44"
   },
   {
    "id": 11018,
@@ -88,34 +60,6 @@
    "published_at": "2026-12-04T13:49:00"
   },
   {
-   "id": 10948,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Lido ekspansi ke pinjaman dengan cek aset kripto curian sebagai agunan",
-   "x": "Lido meluncurkan platform pinjaman untuk mencegah pengguna meminjam dengan agunan aset kripto curian dan mengatasi risiko likuiditas.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1503371245-e1796305819902.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T14:00:00"
-  },
-  {
-   "id": 10902,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Pendiri Sky mengundurkan diri dari direktur yayasan setelah krisis likuiditas",
-   "x": "Pendiri Sky, Rune Christensen, mengundurkan diri dari peran direktur yayasan setelah mengakui masalah likuiditas. Ia akan beralih ke peran penasihat.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T14:19:39"
-  },
-  {
    "id": 10989,
    "k": "defi",
    "cat": "DeFi",
@@ -124,7 +68,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T21:09:19"
