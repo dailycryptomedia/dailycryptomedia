@@ -1,8 +1,22 @@
 {
- "total": 7,
+ "total": 8,
  "limit": 60,
  "offset": 0,
  "articles": [
+  {
+   "id": 11130,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Firelight catat permintaan pembaruan perlindungan DeFi hampir $45 juta saat XRP turun",
+   "x": "Firelight mencatat permintaan pembaruan perlindungan DeFi senilai $44,7 juta. Ini menunjukkan minat berkelanjutan pada keamanan aset digital meskipun ada fluktuasi pasar.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/firelight-drew-nearly-45-million-in-requests-to-renew-defi-protection-as-xrp-fell",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-cover-safety-net.webp",
+   "a": "1 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-05T23:30:00"
+  },
   {
    "id": 11033,
    "k": "defi",
@@ -96,7 +110,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-03T21:09:19"
