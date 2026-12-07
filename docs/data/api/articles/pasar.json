@@ -1,8 +1,22 @@
 {
- "total": 75,
+ "total": 81,
  "limit": 60,
  "offset": 0,
  "articles": [
+  {
+   "id": 11180,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Raksasa Wall Street Baru Saja Menuliskan XRP Ledger ke Dalam Klaim Paten Formal",
+   "x": "Bank of America memegang paten AS yang menyebut XRP Ledger dalam tiga klaim terpisah. Dokumen ini muncul di tengah salah satu pekan terburuk dunia kripto. Bank tersebut belum mengumumkan produk apapun dan tidak…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/bank-of-america-paten-xrp-distributed-ledger-technology",
+   "img": "https://assets.beincrypto.com/img/zxbjyPYIbsfG7nAUhhFrLh9V_qo=/smart/9a8b8833e31b41bf8c7d11d2918cd943",
+   "a": "44 menit lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-07T05:00:00"
+  },
   {
    "id": 11151,
    "k": "pasar",
@@ -12,24 +26,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1193481773.jpg",
-   "a": "6 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T17:14:44"
-  },
-  {
-   "id": 10991,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "India Naikkan Suku Bunga Sebesar 50 Basis Poin. Apakah Reli Nifty Sudah Berakhir?",
-   "x": "Bank sentral India melakukan sesuatu pada hari Jumat yang hampir tidak diduga siapa pun. Mereka menaikkan suku bunga sebesar setengah poin persentase menjadi 6%, dan tidak mengatakan kapan rencana akan berhenti…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/india-rbi-rate-hike-shock-nifty-rally",
-   "img": "https://assets.beincrypto.com/img/EQB5X0f4PXQt8I9LsCwIU-WNkKw=/smart/9d5c09f1fe96436f87d4113cfcef7c71",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-04T08:20:38"
   },
   {
    "id": 11170,
@@ -40,7 +40,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96K0GYCS8MRXPFTPDS193Y4/screenshot-2026-12-07-080840.jpg",
-   "a": "12 menit lalu",
+   "a": "6 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T23:18:18"
@@ -54,24 +54,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-margin-clearance.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-05T00:50:11"
   },
   {
-   "id": 11142,
+   "id": 11192,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Komdigi jajal blockchain untuk dokumen perizinan",
-   "x": "Komisi Pengawas Disiplin (Komdigi) menjajaki penggunaan teknologi blockchain untuk validasi dokumen perizinan. Inisiatif ini berpotensi diterapkan di kementerian lain.",
+   "t": "Solana disorot usai Ethereum Foundation beri peringatan keamanan kriptografi",
+   "x": "Solana kini ikut disorot terkait isu keamanan kriptografi setelah Ethereum Foundation mengeluarkan peringatan. Hal ini terjadi di tengah kekhawatiran yang belum usai mengenai ancaman komputer kuantum terhadap keamanan aset digital.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/komdigi-mulai-jajal-blockchain-untuk-dokumen-perizinan-bakal-merambah-kementerian-lain",
+   "url": "https://blockchainmedia.id/belum-usai-ancaman-komputer-kuantum-solana-kini-terseret-peringatan-keamanan-ethereum",
    "img": null,
-   "a": "21 jam lalu",
+   "a": "2 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-06T02:00:03"
+   "published_at": "2026-12-07T03:00:47"
   },
   {
    "id": 11126,
@@ -88,6 +88,20 @@
    "published_at": "2026-12-05T16:01:02"
   },
   {
+   "id": 10991,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "India Naikkan Suku Bunga Sebesar 50 Basis Poin. Apakah Reli Nifty Sudah Berakhir?",
+   "x": "Bank sentral India melakukan sesuatu pada hari Jumat yang hampir tidak diduga siapa pun. Mereka menaikkan suku bunga sebesar setengah poin persentase menjadi 6%, dan tidak mengatakan kapan rencana akan berhenti…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/india-rbi-rate-hike-shock-nifty-rally",
+   "img": "https://assets.beincrypto.com/img/EQB5X0f4PXQt8I9LsCwIU-WNkKw=/smart/9d5c09f1fe96436f87d4113cfcef7c71",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-04T08:20:38"
+  },
+  {
    "id": 11172,
    "k": "pasar",
    "cat": "Pasar",
@@ -96,24 +110,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-57585409.jpg",
-   "a": "1 jam lalu",
+   "a": "7 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T21:53:21"
-  },
-  {
-   "id": 10992,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Begini Cara Penipuan Kripto Manfaatkan Kepercayaan & di Mana Crypto Exchange Bisa Turun Tangan",
-   "x": "FBI menghubungi 3.780 korban penipuan kripto (crypto scam) secara langsung sepanjang tahun 2025. Dari jumlah tersebut, 78% di antaranya tidak menyadari bahwa mereka sedang menjadi target kejahatan. Seseorang bisa saja…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/penipuan-kripto-cara-exchange-lindungi-pengguna",
-   "img": "https://assets.beincrypto.com/img/qru8q6SeMRJnwXl26aYqCPLjSUI=/smart/db361ce8df7d439eb7d88983ffed6224",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-04T08:13:59"
   },
   {
    "id": 10983,
@@ -144,18 +144,18 @@
    "published_at": "2026-12-05T08:40:41"
   },
   {
-   "id": 11104,
+   "id": 11142,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Perbedaan soft fork dan hard fork dalam kripto",
-   "x": "Soft fork dan hard fork adalah dua jenis pembaruan protokol dalam dunia kripto yang memiliki mekanisme dan konsekuensi berbeda. Memahami perbedaan ini penting untuk mengetahui bagaimana pembaruan dapat memengaruhi jaringan dan bahkan melahirkan aset digital baru.",
+   "t": "Komdigi jajal blockchain untuk dokumen perizinan",
+   "x": "Komisi Pengawas Disiplin (Komdigi) menjajaki penggunaan teknologi blockchain untuk validasi dokumen perizinan. Inisiatif ini berpotensi diterapkan di kementerian lain.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/mengenal-soft-fork-dan-hard-fork-dalam-kripto-apa-bedanya",
+   "url": "https://blockchainmedia.id/komdigi-mulai-jajal-blockchain-untuk-dokumen-perizinan-bakal-merambah-kementerian-lain",
    "img": null,
    "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-05T08:00:47"
+   "published_at": "2026-12-06T02:00:03"
   },
   {
    "id": 11162,
@@ -166,10 +166,24 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/12/amazon-ergo-decrypt-palette-gID_4-pID_6.png",
-   "a": "9 jam lalu",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T14:01:02"
+  },
+  {
+   "id": 10992,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Begini Cara Penipuan Kripto Manfaatkan Kepercayaan & di Mana Crypto Exchange Bisa Turun Tangan",
+   "x": "FBI menghubungi 3.780 korban penipuan kripto (crypto scam) secara langsung sepanjang tahun 2025. Dari jumlah tersebut, 78% di antaranya tidak menyadari bahwa mereka sedang menjadi target kejahatan. Seseorang bisa saja…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/penipuan-kripto-cara-exchange-lindungi-pengguna",
+   "img": "https://assets.beincrypto.com/img/qru8q6SeMRJnwXl26aYqCPLjSUI=/smart/db361ce8df7d439eb7d88983ffed6224",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-04T08:13:59"
   },
   {
    "id": 11047,
@@ -186,20 +200,6 @@
    "published_at": "2026-12-04T16:16:47"
   },
   {
-   "id": 10994,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Wall Street Sedang Kaji Ulang Strategi Kripto Menjelang 2027",
-   "x": "Wall Street dan pasar aset kripto mulai beroperasi di bawah aturan main yang kian serupa. Bursa saham tradisional mulai mengadopsi jam perdagangan (trading) nyaris nonstop, sementara investor institusional mendanai…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/strategi-kripto-wall-street-berubah-2027",
-   "img": "https://assets.beincrypto.com/img/Pq9alaZrVQXUUmDUD3B-GmqExLc=/smart/27ffddc0fd5d4485b8bc94749277a5d2",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-04T07:46:28"
-  },
-  {
    "id": 11132,
    "k": "pasar",
    "cat": "Pasar",
@@ -208,7 +208,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M954KMKS9XK886C4016VPJN1/16codemonitor2.jpg",
-   "a": "15 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T07:40:00"
@@ -228,18 +228,18 @@
    "published_at": "2026-12-04T08:30:04"
   },
   {
-   "id": 11023,
+   "id": 11104,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Prabowo singgung DOGE Elon Musk dalam pidatonya",
-   "x": "Dalam pidatonya, Prabowo Subianto secara mengejutkan menyebut DOGE milik Elon Musk. Ia mengklaim telah berhasil menghemat dana negara sebesar Rp333 triliun dalam tiga bulan.",
+   "t": "Perbedaan soft fork dan hard fork dalam kripto",
+   "x": "Soft fork dan hard fork adalah dua jenis pembaruan protokol dalam dunia kripto yang memiliki mekanisme dan konsekuensi berbeda. Memahami perbedaan ini penting untuk mengetahui bagaimana pembaruan dapat memengaruhi jaringan dan bahkan melahirkan aset digital baru.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/prabowo-mendadak-bahas-doge-elon-musk-dalam-pidatonya-ada-apa",
+   "url": "https://blockchainmedia.id/mengenal-soft-fork-dan-hard-fork-dalam-kripto-apa-bedanya",
    "img": null,
-   "a": "2 hari lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-04T08:00:41"
+   "published_at": "2026-12-05T08:00:47"
   },
   {
    "id": 11125,
@@ -256,6 +256,20 @@
    "published_at": "2026-12-05T17:01:02"
   },
   {
+   "id": 10994,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Wall Street Sedang Kaji Ulang Strategi Kripto Menjelang 2027",
+   "x": "Wall Street dan pasar aset kripto mulai beroperasi di bawah aturan main yang kian serupa. Bursa saham tradisional mulai mengadopsi jam perdagangan (trading) nyaris nonstop, sementara investor institusional mendanai…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/strategi-kripto-wall-street-berubah-2027",
+   "img": "https://assets.beincrypto.com/img/Pq9alaZrVQXUUmDUD3B-GmqExLc=/smart/27ffddc0fd5d4485b8bc94749277a5d2",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-04T07:46:28"
+  },
+  {
    "id": 11128,
    "k": "pasar",
    "cat": "Pasar",
@@ -268,20 +282,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-05T21:31:28"
-  },
-  {
-   "id": 11111,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "XRP Bisa Alami Crash Besar Lagi Karena Utang Institusional",
-   "x": "Seorang peminjam yang didukung XRP membayar kembali $20,7 juta ke Maple saat XRP mencapai level terendah dalam 2 tahun. Berikut adalah harga margin-call berikutnya.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/risiko-crash-harga-xrp-utang-institusional",
-   "img": "https://assets.beincrypto.com/img/FK8na-puCWzWeFhSfpxzKor0xqA=/smart/220e70faa5834d7fbca0841be945b7c3",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-05T15:51:31"
   },
   {
    "id": 11069,
@@ -312,18 +312,18 @@
    "published_at": "2026-12-05T16:10:13"
   },
   {
-   "id": 11110,
+   "id": 11023,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Elon Musk tak tertarik borong Bitcoin saat harga anjlok",
-   "x": "Elon Musk memuji desain kelangkaan Bitcoin namun tidak berniat membelinya saat harga jatuh. Perusahaan yang terafiliasi dengannya, Tesla dan SpaceX, diketahui masih memegang 30.221 BTC.",
+   "t": "Prabowo singgung DOGE Elon Musk dalam pidatonya",
+   "x": "Dalam pidatonya, Prabowo Subianto secara mengejutkan menyebut DOGE milik Elon Musk. Ia mengklaim telah berhasil menghemat dana negara sebesar Rp333 triliun dalam tiga bulan.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/ditanya-ingin-borong-bitcoin-saat-harga-anjlok-begini-jawaban-elon-musk",
+   "url": "https://blockchainmedia.id/prabowo-mendadak-bahas-doge-elon-musk-dalam-pidatonya-ada-apa",
    "img": null,
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-05T02:00:07"
+   "published_at": "2026-12-04T08:00:41"
   },
   {
    "id": 11092,
@@ -340,6 +340,20 @@
    "published_at": "2026-12-04T21:05:03"
   },
   {
+   "id": 11111,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "XRP Bisa Alami Crash Besar Lagi Karena Utang Institusional",
+   "x": "Seorang peminjam yang didukung XRP membayar kembali $20,7 juta ke Maple saat XRP mencapai level terendah dalam 2 tahun. Berikut adalah harga margin-call berikutnya.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/risiko-crash-harga-xrp-utang-institusional",
+   "img": "https://assets.beincrypto.com/img/FK8na-puCWzWeFhSfpxzKor0xqA=/smart/220e70faa5834d7fbca0841be945b7c3",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-05T15:51:31"
+  },
+  {
    "id": 11173,
    "k": "pasar",
    "cat": "Pasar",
@@ -348,24 +362,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-500445678-scaled.jpg",
-   "a": "3 jam lalu",
+   "a": "9 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T20:13:40"
-  },
-  {
-   "id": 11039,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Saham Nvidia Turun 10% karena Prospek Guncangan Pasar Baru",
-   "x": "Saham Nvidia turun 7% setelah laporan bahwa pengajuan 10-Q-nya akan terlambat. Berikut adalah hal-hal yang harus diungkapkan dalam laporan tersebut dan alasan mengapa keterlambatan dapat merugikan.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/penundaan-pelaporan-10-q-nvidia-saham",
-   "img": "https://assets.beincrypto.com/img/R029Joqob2odMu-nd95fW-aif3Q=/smart/ca4478974e2449b5b5ed9d6070a94279",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-04T15:34:58"
   },
   {
    "id": 11070,
@@ -396,18 +396,18 @@
    "published_at": "2026-12-04T22:50:36"
   },
   {
-   "id": 11140,
+   "id": 11193,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Bear market kripto berakhir 2027? Tiga riset ungkap skenario kebangkitan",
-   "x": "Tiga riset besar dari 21Shares, CoinShares, dan Fidelity menganalisis potensi berakhirnya bear market kripto pada 2027. Laporan ini mengulas skenario pemulihan Bitcoin dan hambatannya.",
+   "t": "Harga PEPE melonjak 16% di tengah arus dana whale ke bursa",
+   "x": "Harga PEPE mengalami kenaikan signifikan sebesar 16% didorong oleh aktivitas pasar futures. Arus dana masuk token dari para whale ke bursa senilai US$7,9 juta turut memicu kekhawatiran di kalangan investor.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/akankah-bear-market-kripto-berakhir-pada-2027-tiga-riset-besar-ungkap-skenario-kebangkitan",
+   "url": "https://blockchainmedia.id/harga-pepe-meroket-16-persen-tetapi-gerak-gerik-whale-ini-bikin-waswas",
    "img": null,
-   "a": "20 jam lalu",
+   "a": "3 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-06T03:00:26"
+   "published_at": "2026-12-07T02:30:02"
   },
   {
    "id": 11161,
@@ -418,10 +418,24 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/07/tornado-cash-decrypt-style-gID_7.jpg",
-   "a": "8 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T15:18:20"
+  },
+  {
+   "id": 11039,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Saham Nvidia Turun 10% karena Prospek Guncangan Pasar Baru",
+   "x": "Saham Nvidia turun 7% setelah laporan bahwa pengajuan 10-Q-nya akan terlambat. Berikut adalah hal-hal yang harus diungkapkan dalam laporan tersebut dan alasan mengapa keterlambatan dapat merugikan.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/penundaan-pelaporan-10-q-nvidia-saham",
+   "img": "https://assets.beincrypto.com/img/R029Joqob2odMu-nd95fW-aif3Q=/smart/ca4478974e2449b5b5ed9d6070a94279",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-04T15:34:58"
   },
   {
    "id": 11050,
@@ -438,32 +452,18 @@
    "published_at": "2026-12-04T13:59:19"
   },
   {
-   "id": 10996,
+   "id": 11190,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Anthropic Menangkan Spot Nasdaq-100: Jadi, Mengapa Saham ANT Turun di Pasar Overnight?",
-   "x": "Anthropic (ANT) baru saja mendapatkan kursi di Nasdaq-100, indeks yang harus diikuti oleh ratusan dana investasi. Tapi sahamnya tetap turun. Nasdaq mengonfirmasi kabar ini setelah penutupan pada hari Kamis. Di sesi…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/anthropic-nasdaq-100-saham-ant-turun",
-   "img": "https://assets.beincrypto.com/img/iNg0dnWt2X0LhoA79JEeeLU4Ep0=/smart/ba125d6198354767b4378a38de405963",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-04T06:04:02"
-  },
-  {
-   "id": 11034,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "BlackRock: pembagian biaya L2 dapat tingkatkan nilai Ether",
-   "x": "BlackRock menilai pengalihan sebagian biaya di layer 2 dapat memperkuat penyerapan nilai Ether bagi pemegang token. Peningkatan kapasitas blob di layer 2 tidak serta merta berarti biaya yang lebih tinggi ke mainnet Ethereum.",
+   "t": "NSA minta perusahaan AI hentikan riset kriptografi",
+   "x": "Badan Keamanan Nasional AS (NSA) dilaporkan meminta perusahaan teknologi besar seperti Google dan OpenAI untuk menghentikan sementara riset terkait kriptografi yang didukung kecerdasan buatan. Langkah ini menimbulkan pertanyaan tentang arah pengembangan teknologi keamanan di masa depan.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg",
-   "a": "2 hari lalu",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96Z1J3CV893ZSX8XSEYEYZW/hi-irs-crypto-broker-rules-explained-1.jpg",
+   "a": "4 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-04T13:01:00"
+   "published_at": "2026-12-07T00:57:00"
   },
   {
    "id": 11100,
@@ -480,18 +480,18 @@
    "published_at": "2026-12-05T06:30:07"
   },
   {
-   "id": 11106,
+   "id": 11110,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Kripto DRV berpotensi jadi hidden gem seiring lonjakan volume perdagangan 780%",
-   "x": "Volume perdagangan aset kripto Derive (DRV) melonjak 780% didorong ekspansi aset dunia nyata dan buyback token. Kenaikan ini berpotensi menjadikan DRV sebagai aset tersembunyi yang menjanjikan.",
+   "t": "Elon Musk tak tertarik borong Bitcoin saat harga anjlok",
+   "x": "Elon Musk memuji desain kelangkaan Bitcoin namun tidak berniat membelinya saat harga jatuh. Perusahaan yang terafiliasi dengannya, Tesla dan SpaceX, diketahui masih memegang 30.221 BTC.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/kripto-drv-berpotensi-jadi-hidden-gem-volume-perdagangan-derive-melonjak-780-persen",
+   "url": "https://blockchainmedia.id/ditanya-ingin-borong-bitcoin-saat-harga-anjlok-begini-jawaban-elon-musk",
    "img": null,
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-05T04:00:59"
+   "published_at": "2026-12-05T02:00:07"
   },
   {
    "id": 11093,
@@ -508,6 +508,20 @@
    "published_at": "2026-12-04T20:06:06"
   },
   {
+   "id": 10996,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Anthropic Menangkan Spot Nasdaq-100: Jadi, Mengapa Saham ANT Turun di Pasar Overnight?",
+   "x": "Anthropic (ANT) baru saja mendapatkan kursi di Nasdaq-100, indeks yang harus diikuti oleh ratusan dana investasi. Tapi sahamnya tetap turun. Nasdaq mengonfirmasi kabar ini setelah penutupan pada hari Kamis. Di sesi…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/anthropic-nasdaq-100-saham-ant-turun",
+   "img": "https://assets.beincrypto.com/img/iNg0dnWt2X0LhoA79JEeeLU4Ep0=/smart/ba125d6198354767b4378a38de405963",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-04T06:04:02"
+  },
+  {
    "id": 11078,
    "k": "pasar",
    "cat": "Pasar",
@@ -522,32 +536,18 @@
    "published_at": "2026-12-04T19:40:40"
   },
   {
-   "id": 10993,
+   "id": 11034,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "XRP Masih Gunakan Kunci yang Bisa Dipecahkan Komputer Kuantum: Apakah Holder Perlu Khawatir?",
-   "x": "Testnet XRP Ledger telah beralih ke kunci tahan kuantum. Berikut seberapa jauh ledger utama dari perpindahan yang sama.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/apakah-xrp-aman-dari-ancaman-kuantum",
-   "img": "https://assets.beincrypto.com/img/AtIyRgykVl3boVCBbIGN-JKDVZQ=/smart/ffcf19b48bc347d1bbc491a882de0a5a",
+   "t": "BlackRock: pembagian biaya L2 dapat tingkatkan nilai Ether",
+   "x": "BlackRock menilai pengalihan sebagian biaya di layer 2 dapat memperkuat penyerapan nilai Ether bagi pemegang token. Peningkatan kapasitas blob di layer 2 tidak serta merta berarti biaya yang lebih tinggi ke mainnet Ethereum.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90HAMRVDEBXBK20HPQB1SEW/hi-blackrock-ethereum.jpg",
    "a": "2 hari lalu",
    "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-04T08:00:00"
-  },
-  {
-   "id": 11116,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Pria Bronx didakwa curi Rp94 miliar aset kripto lewat penipuan tiru Coinbase",
-   "x": "Seorang pria di Bronx didakwa mencuri aset kripto senilai $6 juta dari lebih dari 50 pelanggan Coinbase. Pelaku meniru staf dukungan untuk mengelabui korban.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-05T10:23:00"
+   "published_at": "2026-12-04T13:01:00"
   },
   {
    "id": 11155,
@@ -558,24 +558,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/binance-plans-to-move-crypto-to-new-wallets-heres-what-customers-will-see",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/binance-wallet-migration.webp",
-   "a": "9 jam lalu",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T14:10:56"
   },
   {
-   "id": 11107,
+   "id": 11140,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Harga Bitway meroket 148% sepekan, namun TVL anjlok",
-   "x": "Harga aset kripto Bitway (BTW) melonjak 148% dalam sepekan, namun total nilai terkunci (TVL) di platform Bitway Earn justru anjlok. Investor perlu mencermati fundamental di balik lonjakan harga ini.",
+   "t": "Bear market kripto berakhir 2027? Tiga riset ungkap skenario kebangkitan",
+   "x": "Tiga riset besar dari 21Shares, CoinShares, dan Fidelity menganalisis potensi berakhirnya bear market kripto pada 2027. Laporan ini mengulas skenario pemulihan Bitcoin dan hambatannya.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/harga-bitway-meroket-148-persen-sepekan-tetapi-ada-kejanggalan-di-balik-lonjakannya",
+   "url": "https://blockchainmedia.id/akankah-bear-market-kripto-berakhir-pada-2027-tiga-riset-besar-ungkap-skenario-kebangkitan",
    "img": null,
    "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-05T03:30:55"
+   "published_at": "2026-12-06T03:00:26"
   },
   {
    "id": 11067,
@@ -592,6 +592,20 @@
    "published_at": "2026-12-04T10:36:15"
   },
   {
+   "id": 10993,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "XRP Masih Gunakan Kunci yang Bisa Dipecahkan Komputer Kuantum: Apakah Holder Perlu Khawatir?",
+   "x": "Testnet XRP Ledger telah beralih ke kunci tahan kuantum. Berikut seberapa jauh ledger utama dari perpindahan yang sama.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/apakah-xrp-aman-dari-ancaman-kuantum",
+   "img": "https://assets.beincrypto.com/img/AtIyRgykVl3boVCBbIGN-JKDVZQ=/smart/ffcf19b48bc347d1bbc491a882de0a5a",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-04T08:00:00"
+  },
+  {
    "id": 11052,
    "k": "pasar",
    "cat": "Pasar",
@@ -606,32 +620,18 @@
    "published_at": "2026-12-04T11:31:59"
   },
   {
-   "id": 11148,
+   "id": 11116,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Saham SpaceX Dapat Peluang Baru karena JPMorgan Bisa Uji Starlink",
-   "x": "Jamie Dimon ingin JPMorgan menguji Starlink dibandingkan kabel bawah laut. Ini arti kapasitasnya untuk saham SpaceX.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/jpmorgan-dimon-starlink-kabel-bawah-laut-spacex-saham",
-   "img": "https://assets.beincrypto.com/img/yv5ArEMYS060q28jCqBN_FnRk4A=/smart/266df16cf1b24c0db5d31981d9cbc2c9",
-   "a": "8 jam lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-06T15:20:44"
-  },
-  {
-   "id": 11073,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Token Terminal akuisisi bisnis data kripto Artemis",
-   "x": "Artemis akan fokus pada riset investasi berbasis AI, sementara pelanggan data kriptonya pindah ke Token Terminal. Akuisisi ini memperkuat posisi Token Terminal di pasar data aset digital.",
+   "t": "Pria Bronx didakwa curi Rp94 miliar aset kripto lewat penipuan tiru Coinbase",
+   "x": "Seorang pria di Bronx didakwa mencuri aset kripto senilai $6 juta dari lebih dari 50 pelanggan Coinbase. Pelaku meniru staf dukungan untuk mengelabui korban.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M912QS5CQ08W85WW1PGRTWPZ/piece-unite-blockchain-cube.png",
-   "a": "2 hari lalu",
+   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-04T19:52:10"
+   "published_at": "2026-12-05T10:23:00"
   },
   {
    "id": 11177,
@@ -642,24 +642,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitgo-briefing-paper-trail.webp",
-   "a": "3 jam lalu",
+   "a": "9 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T20:10:56"
   },
   {
-   "id": 11025,
+   "id": 11106,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Hacker sulap 1 ApeCoin jadi 268 juta APE dalam satu transaksi",
-   "x": "Seorang hacker berhasil menggandakan aset ApeCoin secara masif melalui eksploitasi pada blockchain ApeChain. Insiden ini menyoroti kerentanan dalam sistem dan potensi kerugian besar bagi investor.",
+   "t": "Kripto DRV berpotensi jadi hidden gem seiring lonjakan volume perdagangan 780%",
+   "x": "Volume perdagangan aset kripto Derive (DRV) melonjak 780% didorong ekspansi aset dunia nyata dan buyback token. Kenaikan ini berpotensi menjadikan DRV sebagai aset tersembunyi yang menjanjikan.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/bak-punya-mesin-pengganda-uang-hacker-ini-sulap-1-apecoin-jadi-268-juta-ape",
+   "url": "https://blockchainmedia.id/kripto-drv-berpotensi-jadi-hidden-gem-volume-perdagangan-derive-melonjak-780-persen",
    "img": null,
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-04T03:00:27"
+   "published_at": "2026-12-05T04:00:59"
   },
   {
    "id": 11003,
@@ -676,6 +676,20 @@
    "published_at": "2026-12-03T22:06:03"
   },
   {
+   "id": 11148,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Saham SpaceX Dapat Peluang Baru karena JPMorgan Bisa Uji Starlink",
+   "x": "Jamie Dimon ingin JPMorgan menguji Starlink dibandingkan kabel bawah laut. Ini arti kapasitasnya untuk saham SpaceX.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/jpmorgan-dimon-starlink-kabel-bawah-laut-spacex-saham",
+   "img": "https://assets.beincrypto.com/img/yv5ArEMYS060q28jCqBN_FnRk4A=/smart/266df16cf1b24c0db5d31981d9cbc2c9",
+   "a": "14 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-06T15:20:44"
+  },
+  {
    "id": 11053,
    "k": "pasar",
    "cat": "Pasar",
@@ -690,32 +704,18 @@
    "published_at": "2026-12-04T10:52:21"
   },
   {
-   "id": 11133,
+   "id": 11073,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Robert Kiyosaki Sebutkan Harga Beli Bitcoin yang Data Pasar Tidak Dukung",
-   "x": "Robert Kiyosaki mengatakan ia membeli Bitcoin di harga $230.000. Data pasar menunjukkan Bitcoin belum pernah mencapai harga tersebut.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/kiyosaki-bitcoin-harga-pembelian-data-pasar",
-   "img": "https://assets.beincrypto.com/img/z1gA0pdQcLOWonXFxfmrF37cTcA=/smart/1263e37357fd4d11bb8321aff80ab4c0",
-   "a": "17 jam lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-06T06:01:29"
-  },
-  {
-   "id": 11146,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Meta hapus 1,5 juta akun remaja pasca larangan media sosial Australia",
-   "x": "Meta telah menindaklanjuti regulasi baru di Australia yang bertujuan melindungi kesehatan anak-anak. Tindakan ini menunjukkan dampak regulasi terhadap operasional platform digital global.",
+   "t": "Token Terminal akuisisi bisnis data kripto Artemis",
+   "x": "Artemis akan fokus pada riset investasi berbasis AI, sementara pelanggan data kriptonya pindah ke Token Terminal. Akuisisi ini memperkuat posisi Token Terminal di pasar data aset digital.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M95F0MX1166SFQPZ12FXWFD1/judge-hammer-regulation-court-law-judgment-australia.jpg",
-   "a": "12 jam lalu",
+   "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M912QS5CQ08W85WW1PGRTWPZ/piece-unite-blockchain-cube.png",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-06T10:40:00"
+   "published_at": "2026-12-04T19:52:10"
   },
   {
    "id": 11083,
@@ -732,18 +732,18 @@
    "published_at": "2026-12-04T21:40:36"
   },
   {
-   "id": 11143,
+   "id": 11107,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Harga STRK meroket 90%, Starknet bangun blockchain tahan kuantum",
-   "x": "Harga token STRK melonjak 90% seiring rencana Starknet mengembangkan blockchain yang tahan terhadap serangan komputasi kuantum. Inisiatif ini juga mencakup pembatasan pasokan token di masa depan.",
+   "t": "Harga Bitway meroket 148% sepekan, namun TVL anjlok",
+   "x": "Harga aset kripto Bitway (BTW) melonjak 148% dalam sepekan, namun total nilai terkunci (TVL) di platform Bitway Earn justru anjlok. Investor perlu mencermati fundamental di balik lonjakan harga ini.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/harga-strk-meroket-90-persen-starknet-bersiap-lepas-dari-ethereum-demi-lawan-ancaman-kuantum",
+   "url": "https://blockchainmedia.id/harga-bitway-meroket-148-persen-sepekan-tetapi-ada-kejanggalan-di-balik-lonjakannya",
    "img": null,
-   "a": "21 jam lalu",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-06T01:30:58"
+   "published_at": "2026-12-05T03:30:55"
   },
   {
    "id": 11004,
@@ -760,6 +760,20 @@
    "published_at": "2026-12-03T21:16:02"
   },
   {
+   "id": 11133,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Robert Kiyosaki Sebutkan Harga Beli Bitcoin yang Data Pasar Tidak Dukung",
+   "x": "Robert Kiyosaki mengatakan ia membeli Bitcoin di harga $230.000. Data pasar menunjukkan Bitcoin belum pernah mencapai harga tersebut.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/kiyosaki-bitcoin-harga-pembelian-data-pasar",
+   "img": "https://assets.beincrypto.com/img/z1gA0pdQcLOWonXFxfmrF37cTcA=/smart/1263e37357fd4d11bb8321aff80ab4c0",
+   "a": "23 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-06T06:01:29"
+  },
+  {
    "id": 11011,
    "k": "pasar",
    "cat": "Pasar",
@@ -774,6 +788,48 @@
    "published_at": "2026-12-03T20:25:42"
   },
   {
+   "id": 11191,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Kriptografi Tornado Cash tak bisa dipercaya, kata Ethereum Foundation",
+   "x": "Ethereum Foundation menyatakan bahwa kriptografi yang digunakan oleh Tornado Cash tidak dapat lagi dipercaya. Pernyataan ini memicu perdebatan di kalangan pakar kriptografi mengenai dasar peringatan keamanan tersebut.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M96VXX2TNB9MNAN2GM37R951/hi-someone-drained-your-exchange-account-heres-the-emergency-playbook.jpg",
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-06T23:49:31"
+  },
+  {
+   "id": 11138,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Proposal Aave izinkan peminjam Arbitrum ganti agunan Ether",
+   "x": "Proposal Aave memungkinkan peminjam di jaringan Arbitrum mengganti agunan Ether tanpa perlu menutup pinjaman. Perubahan ini akan diterapkan setelah pengamanan pinjaman aktif.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-collateral-ledger.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-06T04:30:35"
+  },
+  {
+   "id": 11025,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Hacker sulap 1 ApeCoin jadi 268 juta APE dalam satu transaksi",
+   "x": "Seorang hacker berhasil menggandakan aset ApeCoin secara masif melalui eksploitasi pada blockchain ApeChain. Insiden ini menyoroti kerentanan dalam sistem dan potensi kerugian besar bagi investor.",
+   "w": "Blockchainmedia.id",
+   "url": "https://blockchainmedia.id/bak-punya-mesin-pengganda-uang-hacker-ini-sulap-1-apecoin-jadi-268-juta-ape",
+   "img": null,
+   "a": "3 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-04T03:00:27"
+  },
+  {
    "id": 11088,
    "k": "pasar",
    "cat": "Pasar",
@@ -786,62 +842,6 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-04T20:27:39"
-  },
-  {
-   "id": 10988,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "STRK Naik 40% Seiring Rencana L1 Starknet Tahan Kuantum",
-   "x": "Starknet mengumumkan rencana peluncuran mainnet pada kuartal I 2027 dengan fokus pada keamanan kuantum. Perkembangan ini penting bagi ekosistem aset digital yang mulai mengantisipasi ancaman komputasi kuantum.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YT6VMM97TM8ZFBSC9ZNZSJ/hi-cryptocurrency-vs-quantum-computing.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T21:58:24"
-  },
-  {
-   "id": 11138,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Proposal Aave izinkan peminjam Arbitrum ganti agunan Ether",
-   "x": "Proposal Aave memungkinkan peminjam di jaringan Arbitrum mengganti agunan Ether tanpa perlu menutup pinjaman. Perubahan ini akan diterapkan setelah pengamanan pinjaman aktif.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-collateral-ledger.webp",
-   "a": "19 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-06T04:30:35"
-  },
-  {
-   "id": 11012,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "CFTC Targetkan Pemasaran Influencer di Pasar Prediksi",
-   "x": "Komisi Perdagangan Berjangka Komoditas AS (CFTC) mengusulkan aturan baru untuk pasar prediksi, menargetkan praktik pemasaran influencer dan spekulasi mirip judi. Tujuannya adalah melindungi investor dari praktik tidak jujur.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291184836-594x594-1.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T20:12:56"
-  },
-  {
-   "id": 11041,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Penipuan Berkedok Coinbase Ternyata 50% Lebih Besar dari Laporan Awal, Kata Jaksa",
-   "x": "Jaksa mengatakan penipuan dengan menyamar sebagai Coinbase mengambil USD6 juta, 50% lebih banyak dari yang sebelumnya dilaporkan. Korban kemungkinan hanya akan mendapatkan sedikit pengembalian.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/penipuan-impersonasi-coinbase-lebih-besar-dari-yang-dilaporkan",
-   "img": "https://assets.beincrypto.com/img/tEJq1oExhffpRAMZKAWx8OXcz1c=/smart/d62bfa60d9cf4ec9aeb89ffdef249ee8",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-04T13:06:45"
   }
  ]
 }
