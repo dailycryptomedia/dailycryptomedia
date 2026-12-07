@@ -1,22 +1,8 @@
 {
- "total": 10,
+ "total": 7,
  "limit": 60,
  "offset": 0,
  "articles": [
-  {
-   "id": 11013,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Aturan SEC berpotensi untungkan Wall Street tanpa beri investor kesepakatan lebih baik",
-   "x": "Perubahan aturan SEC berpotensi menguntungkan perusahaan Wall Street. Namun, regulator memperkirakan tidak ada peningkatan harga eksekusi bagi investor ritel.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/wall-street-could-pocket-millions-from-an-sec-rule-change-without-giving-investors-a-better-deal",
-   "img": null,
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-04T09:50:27"
-  },
   {
    "id": 11117,
    "k": "regulasi",
@@ -26,10 +12,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2291185106.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-05T16:46:36"
+  },
+  {
+   "id": 11208,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Binance Menghadapi Tekanan Regulator Tertinggi Hanya 6 Minggu setelah Peretasan Bersejarah",
+   "x": "FSRA Abu Dhabi sedang meninjau tata kelola Binance dan hot wallet 39 hari setelah peretasan rekor sebesar USD6,3 miliar.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/binance-tekanan-regulator-setelah-hack",
+   "img": "https://assets.beincrypto.com/img/OG6wLGmgTFfRIW9V7FmmRmiTlFk=/smart/232a9885335c44c8b20263ab8ac81b0e",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-07T15:59:35"
   },
   {
    "id": 11029,
@@ -40,38 +40,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-04T17:48:49"
-  },
-  {
-   "id": 11187,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "NSA Pertimbangkan Batas Kriptografi AI seiring Kekhawatiran Tumbuh untuk Ekonomi Digital yang Lebih Luas",
-   "x": "NSA sedang mempertimbangkan izin akses dan aturan tampilan pertama untuk riset kriptografi AI, dengan ekonomi digital yang lebih luas menjadi pertaruhan.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/nsa-ai-kriptografi-batasi-ekonomi-digital",
-   "img": "https://assets.beincrypto.com/img/zuNrJ4w0PynY1IdS6A4UEwNa4YM=/smart/9f3c9c134755406484d4ad55da8dfa39",
-   "a": "4 jam lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-07T00:56:37"
-  },
-  {
-   "id": 11017,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Korea Selatan tunda pajak kripto 22% hingga 2029, pelaporan transaksi mulai 2027",
-   "x": "Pemerintah Korea Selatan menunda penerapan pajak aset digital sebesar 22% hingga 2029, namun mewajibkan pelaporan transaksi mulai 2027. Kebijakan ini memberikan waktu tambahan bagi investor untuk beradaptasi sebelum aturan pajak berlaku penuh.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/korea-crypto-reporting-datestamp.webp",
    "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-04T02:10:59"
+   "published_at": "2026-12-04T17:48:49"
   },
   {
    "id": 11049,
@@ -82,24 +54,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1303173963-scaled.jpg",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-04T15:41:36"
   },
   {
-   "id": 10987,
+   "id": 11187,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Pendiri Upbit Ajukan Pengunduran Diri karena Hambatan Regulasi",
-   "x": "Salah satu pendiri perusahaan induk Upbit, Dunamu, mengundurkan diri karena regulasi yang berlebihan dan penundaan merger. Hal ini menunjukkan tantangan yang dihadapi perusahaan kripto di pasar yang semakin diawasi.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YWK73XG7BBR1SC4A7RCT67/bitcoin-holdings-upbit.png",
-   "a": "3 hari lalu",
+   "t": "NSA Pertimbangkan Batas Kriptografi AI seiring Kekhawatiran Tumbuh untuk Ekonomi Digital yang Lebih Luas",
+   "x": "NSA sedang mempertimbangkan izin akses dan aturan tampilan pertama untuk riset kriptografi AI, dengan ekonomi digital yang lebih luas menjadi pertaruhan.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/nsa-ai-kriptografi-batasi-ekonomi-digital",
+   "img": "https://assets.beincrypto.com/img/zuNrJ4w0PynY1IdS6A4UEwNa4YM=/smart/9f3c9c134755406484d4ad55da8dfa39",
+   "a": "17 jam lalu",
    "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T22:10:02"
+   "translated": false,
+   "published_at": "2026-12-07T00:56:37"
   },
   {
    "id": 11076,
@@ -114,20 +86,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-04T21:46:45"
-  },
-  {
-   "id": 10990,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "CEO Nvidia Yakin Chipnya Diselundupkan ke China",
-   "x": "CEO Nvidia menyatakan keyakinannya bahwa chip perusahaan diselundupkan ke China, sambil membela kepatuhan ekspor. Hal ini menyoroti isu keamanan rantai pasok teknologi semikonduktor.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YJPG99H6XQTJCPGR964C8D/hinew-us-government-2.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-03T20:19:09"
   },
   {
    "id": 11077,

@@ -4,6 +4,20 @@
  "offset": 0,
  "articles": [
   {
+   "id": 11207,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Apa yang Datang setelah DEX? TxFlow, Polygon, dan Hacken Bicara tentang Masa Depan Keuangan On-Chain",
+   "x": "Decentralized exchange membuktikan bahwa pasar keuangan bisa berjalan tanpa perantara tradisional. Pertanyaan yang lebih sulit adalah, apa yang akan dibangun selanjutnya. Pertanyaan itu menjadi inti dalam diskusi santai…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/masa-depan-decentralized-finance-on-chain-finance",
+   "img": "https://assets.beincrypto.com/img/6AU5hJC4RdVCeZZPL_v3MoUTrq4=/smart/910eb6fcb52f4cd99e3e162073257eba",
+   "a": "1 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-07T16:53:22"
+  },
+  {
    "id": 11130,
    "k": "defi",
    "cat": "DeFi",
@@ -26,7 +40,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg",
-   "a": "15 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T14:00:00"
@@ -40,24 +54,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/nasdaq-nyse-arca-23-5-trading",
    "img": "https://assets.beincrypto.com/img/j8Mfwe8UFgJL_1fRQ777T0akkPE=/smart/aa442ed78adf43d3832fc7f59d79a29b",
-   "a": "6 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-06T23:37:00"
   },
   {
-   "id": 11018,
+   "id": 11222,
    "k": "defi",
    "cat": "DeFi",
-   "t": "ApeChain terhenti pasca eksploitasi, KuCoin suspensi transfer ApeCoin",
-   "x": "Jaringan ApeChain masih belum beroperasi setelah peretasan, menyebabkan KuCoin menangguhkan semua transfer ApeCoin. Insiden ini berdampak pada likuiditas dan akses aset bagi pengguna.",
+   "t": "Binance dan Coinbase lanjutkan transfer ApeCoin, namun eksploitasi $9,9 juta lumpuhkan ApeChain",
+   "x": "Transfer ApeCoin telah dilanjutkan di Binance dan Coinbase, namun pengguna ApeChain masih terdampar akibat eksploitasi senilai $9,9 juta. Insiden ini menyoroti kerentanan dalam ekosistem aset digital.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/apecoin-exchange-transfer-trays.webp",
-   "a": "3 hari lalu",
+   "url": "https://cryptoslate.com/binance-and-coinbase-resume-apecoin-transfers-but-a-9-9-million-exploit-leaves-apechain-users-stranded",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/apecoin-exchange-switches.webp",
+   "a": "5 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-04T01:20:00"
+   "published_at": "2026-12-07T13:00:19"
   },
   {
    "id": 11033,
@@ -68,24 +82,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90KNM9452JGDVA38ZEQ2NM2/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-04T13:49:00"
-  },
-  {
-   "id": 10989,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Coinbase Nyatakan 'Code Red' karena Kekhawatiran Kuantum Bisa Ubah Investasi Kripto",
-   "x": "Coinbase mempercepat peningkatan keamanan kuantum di tengah peringatan risiko yang bisa mengubah lanskap pinjaman kripto institusional. Ini menyoroti potensi dampak teknologi kuantum pada pasar.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YS3W4XNDM1H4KDT4WDCYGK/hi-why-quantum-security-is-rising-on-layer-1-roadmaps-and-which-networks-are-preparing-first-1.jpg",
    "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-03T21:09:19"
+   "published_at": "2026-12-04T13:49:00"
   }
  ]
 }
