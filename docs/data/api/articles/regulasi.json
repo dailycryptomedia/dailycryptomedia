@@ -1,5 +1,5 @@
 {
- "total": 7,
+ "total": 6,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,38 +26,52 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/binance-tekanan-regulator-setelah-hack",
    "img": "https://assets.beincrypto.com/img/OG6wLGmgTFfRIW9V7FmmRmiTlFk=/smart/232a9885335c44c8b20263ab8ac81b0e",
-   "a": "2 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-07T15:59:35"
   },
   {
-   "id": 11029,
+   "id": 11292,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "CFTC tetapkan uji kepentingan publik untuk pasar prediksi",
-   "x": "CFTC menetapkan aturan uji kepentingan publik untuk pasar prediksi seiring dengan kemajuan nominasi Senat AS. Aturan ini bertujuan memastikan pasar prediksi beroperasi sesuai dengan kepentingan publik.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90X2NGHAHBE547ST6QCJMP8/hi-prediction-market-cftc-rule-3.png",
-   "a": "3 hari lalu",
+   "t": "Harga MemeCore Naik 26%, Dokumen SEC Ungkap Risiko Likuiditas",
+   "x": "Kenaikan harga MemeCore dibayangi risiko likuiditas dan konsentrasi kepemilikan. Dokumen SEC juga menyoroti potensi pelepasan token yang dapat memengaruhi pasar.",
+   "w": "Blockchainmedia.id",
+   "url": "https://blockchainmedia.id/harga-memecore-meroket-26-persen-dokumen-sec-ungkap-risiko-di-balik-kripto-ini",
+   "img": null,
+   "a": "3 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-04T17:48:49"
+   "published_at": "2026-12-08T03:00:04"
   },
   {
-   "id": 11049,
+   "id": 11252,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Hyperliquid Policy Center dukung CFTC dalam sengketa futures CME",
-   "x": "Hyperliquid Policy Center mengajukan argumen hukum yang menyatakan bahwa perpetual futures adalah jenis futures, bukan swaps. Ini mendukung gugatan Komisi Perdagangan Berjangka Komoditas AS (CFTC) terhadap CME Group terkait klasifikasi produk derivatif.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1303173963-scaled.jpg",
-   "a": "3 hari lalu",
+   "t": "Kalshi minta Mahkamah Agung tunda kasus taruhan olahraga",
+   "x": "",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png",
+   "a": "9 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-04T15:41:36"
+   "published_at": "2026-12-07T20:21:25"
+  },
+  {
+   "id": 11269,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Kalshi desak Mahkamah Agung hentikan tantangan pasar prediksi New Jersey",
+   "x": "Kalshi meminta Mahkamah Agung AS untuk campur tangan dalam sengketa pasar prediksi yang melibatkan Komisi Perdagangan Berjangka Komoditas AS (CFTC). Keputusan pengadilan yang terbagi dapat memicu intervensi lebih lanjut.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1364488146-170667a.jpg",
+   "a": "9 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-07T21:01:03"
   },
   {
    "id": 11187,
@@ -68,38 +82,10 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/nsa-ai-kriptografi-batasi-ekonomi-digital",
    "img": "https://assets.beincrypto.com/img/zuNrJ4w0PynY1IdS6A4UEwNa4YM=/smart/9f3c9c134755406484d4ad55da8dfa39",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-07T00:56:37"
-  },
-  {
-   "id": 11076,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Raksasa Wall Street Fidelity ajukan ETF NEAR dan Hyperliquid",
-   "x": "Fidelity, manajer aset raksasa asal Wall Street, mengajukan dua dana yang diperdagangkan di bursa (ETF) baru ke Komisi Sekuritas dan Bursa AS (SEC). ETF tersebut akan melacak kinerja NEAR dan Hyperliquid.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1341548354-170667a.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-04T21:46:45"
-  },
-  {
-   "id": 11077,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Demokrat dorong blokir izin bank World Liberty Financial pasca gejolak kripto",
-   "x": "Sejumlah anggota parlemen Demokrat mendesak regulator perbankan utama AS untuk mempertimbangkan pencabutan izin bank World Liberty Financial. Langkah ini diambil menyusul gejolak yang terjadi di pasar aset kripto.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2294598329-594x594-1.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-04T20:37:43"
   }
  ]
 }
