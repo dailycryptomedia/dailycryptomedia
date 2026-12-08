@@ -1,5 +1,5 @@
 {
- "total": 5,
+ "total": 4,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -40,7 +40,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg",
-   "a": "2 jam lalu",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T03:22:43"
@@ -54,24 +54,10 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/terlalu-banyak-blockchain-infrastruktur-kripto-2027",
    "img": "https://assets.beincrypto.com/img/gwaUwKfe3qI1rZdqBlwW4zr0Xp0=/smart/2eb3212a076d4259b9d0414224fa9fff",
-   "a": "5 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-08T00:33:30"
-  },
-  {
-   "id": 11115,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Binance umumkan peningkatan keamanan blockchain pasca-kuantum",
-   "x": "Binance berencana meningkatkan keamanan blockchain-nya untuk menghadapi ancaman komputasi kuantum, termasuk migrasi dompet dingin dan alokasi dana signifikan. Langkah ini penting untuk melindungi aset pengguna di masa depan.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-05T14:23:00"
   }
  ]
 }

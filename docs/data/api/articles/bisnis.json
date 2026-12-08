@@ -1,5 +1,5 @@
 {
- "total": 2,
+ "total": 3,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,10 +12,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/mengapa-merger-tesla-spacex-gagal",
    "img": "https://assets.beincrypto.com/img/ZpAqLe2TwywuJUUDAu_F_hCaEig=/smart/065772033d8d45a492c75cdfddb59d08",
-   "a": "2 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-08T04:00:00"
+  },
+  {
+   "id": 11311,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Platform pasar prediksi Solana Proto raih $5 juta untuk leverage 10x",
+   "x": "Proto, platform pasar prediksi berbasis Solana, mengumpulkan pendanaan signifikan untuk menawarkan leverage tinggi. Ini menunjukkan minat pada instrumen derivatif di ekosistem DeFi.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2217420925.jpg",
+   "a": "46 menit lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T18:09:18"
   },
   {
    "id": 11211,
@@ -26,7 +40,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/pembicaraan-merger-spacex-gagal-saham-bereaksi",
    "img": "https://assets.beincrypto.com/img/jWvyPsUTfSC0Uerl4wtr919ulOo=/smart/43ebcfe4dd734bb5b298bef2b973322b",
-   "a": "18 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-07T11:59:58"
