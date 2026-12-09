@@ -1,21 +1,21 @@
 {
- "total": 10,
+ "total": 12,
  "limit": 60,
  "offset": 0,
  "articles": [
   {
-   "id": 11314,
+   "id": 11354,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "SEC usulkan aturan kustodi dan modal broker-dealer untuk kripto",
-   "x": "Komisi Sekuritas dan Bursa AS (SEC) mengusulkan aturan baru terkait penyimpanan dan modal untuk broker-dealer aset kripto. Aturan ini bertujuan meningkatkan perlindungan investor dan stabilitas pasar.",
+   "t": "Ketua CFTC sinyal regulasi kripto lebih lanjut, janji lindungi pengembang",
+   "x": "Ketua Komisi Perdagangan Berjangka Komoditas AS (CFTC) mengisyaratkan akan ada regulasi aset kripto tambahan. Selain itu, CFTC berencana membuat kerangka kerja perlindungan bagi pengembang perangkat lunak.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211985198-scaled.jpg",
-   "a": "2 jam lalu",
+   "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291184836-594x594-1.jpg",
+   "a": "29 menit lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-08T16:18:00"
+   "published_at": "2026-12-09T03:29:33"
   },
   {
    "id": 11208,
@@ -40,7 +40,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/harga-memecore-meroket-26-persen-dokumen-sec-ungkap-risiko-di-balik-kripto-ini",
    "img": null,
-   "a": "15 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T03:00:04"
@@ -54,24 +54,38 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg",
-   "a": "2 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T16:18:59"
   },
   {
-   "id": 11312,
+   "id": 11369,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "SEC tutup investigasi World Liberty Financial Trump beberapa pekan setelah dilantik",
-   "x": "",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2308333095-594x594-1.jpg",
-   "a": "1 jam lalu",
+   "t": "Uni Eropa Usulkan Larangan KuCoin dalam Paket Sanksi Rusia Baru",
+   "x": "Komisi Eropa menilai KuCoin \"sangat menghambat\" sanksi terhadap Rusia. Regulator Austria sebelumnya juga menghentikan operasi bursa kripto tersebut di wilayahnya.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/09/eu-flag-gID_7.jpg",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-08T17:21:09"
+   "published_at": "2026-12-08T11:59:29"
+  },
+  {
+   "id": 11314,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "SEC usulkan aturan kustodi dan modal broker-dealer untuk kripto",
+   "x": "Komisi Sekuritas dan Bursa AS (SEC) mengusulkan aturan baru terkait penyimpanan dan modal untuk broker-dealer aset kripto. Aturan ini bertujuan meningkatkan perlindungan investor dan stabilitas pasar.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211985198-scaled.jpg",
+   "a": "11 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T16:18:00"
   },
   {
    "id": 11326,
@@ -82,7 +96,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/aturan-penitipan-kripto-sec-broker-dealer",
    "img": "https://assets.beincrypto.com/img/u1waoLPjD9ueIvdQb9KXta5aVAk=/smart/34dce25b9ac6454cb073b4795ddbefce",
-   "a": "2 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-08T16:44:14"
@@ -96,24 +110,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png",
-   "a": "6 jam lalu",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T12:11:06"
   },
   {
-   "id": 11269,
+   "id": 11312,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Kalshi desak Mahkamah Agung hentikan tantangan pasar prediksi New Jersey",
-   "x": "Kalshi meminta Mahkamah Agung AS untuk campur tangan dalam sengketa pasar prediksi yang melibatkan Komisi Perdagangan Berjangka Komoditas AS (CFTC). Keputusan pengadilan yang terbagi dapat memicu intervensi lebih lanjut.",
+   "t": "SEC tutup investigasi World Liberty Financial Trump beberapa pekan setelah dilantik",
+   "x": "",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1364488146-170667a.jpg",
-   "a": "21 jam lalu",
+   "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2308333095-594x594-1.jpg",
+   "a": "10 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-07T21:01:03"
+   "published_at": "2026-12-08T17:21:09"
   },
   {
    "id": 11187,
@@ -124,7 +138,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/nsa-ai-kriptografi-batasi-ekonomi-digital",
    "img": "https://assets.beincrypto.com/img/zuNrJ4w0PynY1IdS6A4UEwNa4YM=/smart/9f3c9c134755406484d4ad55da8dfa39",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-07T00:56:37"
@@ -138,10 +152,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-07T20:21:25"
+  },
+  {
+   "id": 11269,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Kalshi desak Mahkamah Agung hentikan tantangan pasar prediksi New Jersey",
+   "x": "Kalshi meminta Mahkamah Agung AS untuk campur tangan dalam sengketa pasar prediksi yang melibatkan Komisi Perdagangan Berjangka Komoditas AS (CFTC). Keputusan pengadilan yang terbagi dapat memicu intervensi lebih lanjut.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1364488146-170667a.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-07T21:01:03"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "total": 4,
+ "total": 7,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,24 +26,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/quantum-upgrade-timelines.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T21:10:09"
   },
   {
-   "id": 11247,
+   "id": 11349,
    "k": "web3",
    "cat": "Web3",
-   "t": "Tempo bentuk aliansi pasca-kuantum dengan Stripe, Coinbase, Uniswap",
-   "x": "Anggota pendiri grup kesiapan pasca-kuantum akan bekerja sama untuk standar keamanan. Tujuannya adalah meng-upgrade infrastruktur pendukung Tempo pada kuartal I 2027.",
+   "t": "Megaport konfirmasi 5 server Latitude.sh terkompromi di tengah laporan pencurian kripto",
+   "x": "Megaport melaporkan lima server Latitude.sh mengalami kompromi keamanan setelah akuisisi senilai hingga US$300 juta. Insiden ini terjadi di tengah laporan adanya pencurian aset kripto.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg",
-   "a": "15 jam lalu",
+   "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CCZY3MF7DXSJK2G6JXAVA7/mwallet-1.jpg",
+   "a": "38 menit lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-08T03:22:43"
+   "published_at": "2026-12-09T03:20:41"
   },
   {
    "id": 11263,
@@ -54,10 +54,52 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/terlalu-banyak-blockchain-infrastruktur-kripto-2027",
    "img": "https://assets.beincrypto.com/img/gwaUwKfe3qI1rZdqBlwW4zr0Xp0=/smart/2eb3212a076d4259b9d0414224fa9fff",
-   "a": "18 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-08T00:33:30"
+  },
+  {
+   "id": 11376,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Pertahanan kuantum XRP bisa bergantung pada fitur dompet yang sudah ada",
+   "x": "Fitur dompet digital yang sudah ada berpotensi menjadi kunci pertahanan XRP terhadap ancaman komputasi kuantum. Pengujian lebih lanjut diperlukan untuk memastikan efektivitasnya dalam rotasi dan pemulihan kunci.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/xrps-quantum-defense-could-hinge-on-a-wallet-feature-that-already-exists",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-wallet-key-swap.webp",
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T22:10:14"
+  },
+  {
+   "id": 11247,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Tempo bentuk aliansi pasca-kuantum dengan Stripe, Coinbase, Uniswap",
+   "x": "Anggota pendiri grup kesiapan pasca-kuantum akan bekerja sama untuk standar keamanan. Tujuannya adalah meng-upgrade infrastruktur pendukung Tempo pada kuartal I 2027.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T03:22:43"
+  },
+  {
+   "id": 11377,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Satu dompet kripto tarik hampir $1 miliar dari Aave, tujuan beri petunjuk",
+   "x": "Sebuah dompet kripto memindahkan dana signifikan dari platform DeFi Aave, bertepatan dengan berkurangnya cadangan stablecoin di platform tersebut. Pergerakan dana ini memicu spekulasi mengenai alasan di baliknya.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offers-a-clue-why",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/aave-sky-cargo-lift.webp",
+   "a": "6 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T21:00:42"
   }
  ]
 }

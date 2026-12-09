@@ -1,5 +1,5 @@
 {
- "total": 9,
+ "total": 10,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -18,20 +18,6 @@
    "published_at": "2026-12-07T16:53:22"
   },
   {
-   "id": 11130,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Firelight catat permintaan pembaruan perlindungan DeFi hampir $45 juta saat XRP turun",
-   "x": "Firelight mencatat permintaan pembaruan perlindungan DeFi senilai $44,7 juta. Ini menunjukkan minat berkelanjutan pada keamanan aset digital meskipun ada fluktuasi pasar.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/firelight-drew-nearly-45-million-in-requests-to-renew-defi-protection-as-xrp-fell",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-cover-safety-net.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-05T23:30:00"
-  },
-  {
    "id": 11145,
    "k": "defi",
    "cat": "DeFi",
@@ -44,6 +30,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T14:00:00"
+  },
+  {
+   "id": 11222,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Binance dan Coinbase lanjutkan transfer ApeCoin, namun eksploitasi $9,9 juta lumpuhkan ApeChain",
+   "x": "Transfer ApeCoin telah dilanjutkan di Binance dan Coinbase, namun pengguna ApeChain masih terdampar akibat eksploitasi senilai $9,9 juta. Insiden ini menyoroti kerentanan dalam ekosistem aset digital.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/binance-and-coinbase-resume-apecoin-transfers-but-a-9-9-million-exploit-leaves-apechain-users-stranded",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/apecoin-exchange-switches.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-07T13:00:19"
   },
   {
    "id": 11272,
@@ -68,38 +68,24 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/10-kripto-defi-lending-yang-layak-dipantau-pada-desember-2026",
    "img": null,
-   "a": "11 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T07:00:10"
   },
   {
-   "id": 11188,
+   "id": 11386,
    "k": "defi",
    "cat": "DeFi",
-   "t": "23/5 Trading Hadir di Nasdaq dan NYSE Arca namun Kekhawatiran Likuiditas di Malam Hari Masih Ada",
-   "x": "23/5 trading menambahkan sesi semalam untuk saham AS, namun likuiditas tipis bisa menentukan apakah investor benar-benar memanfaatkannya.",
+   "t": "Akankah XRP Kembali Crash? Indikator Likuiditas Utama Baru Saja Mencapai Titik Terendah Sejak 2019",
+   "x": "Bantalan likuiditas XRP terhadap fluktuasi harga tajam di Binance kini paling tipis sejak 2019, menurut data CryptoQuant. Kondisi ini membuat token tersebut rentan di kisaran US$0,79, masih tertahan di bawah US$0,80…",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/nasdaq-nyse-arca-23-5-trading",
-   "img": "https://assets.beincrypto.com/img/j8Mfwe8UFgJL_1fRQ777T0akkPE=/smart/aa442ed78adf43d3832fc7f59d79a29b",
-   "a": "kemarin",
+   "url": "https://id.beincrypto.com/xrp-likuiditas-terendah-tujuh-tahun-harga-crash",
+   "img": "https://assets.beincrypto.com/img/moUr0xc2ss4TZSamdkdn1USitSk=/smart/ab62c610b01f48a3a6297f42b1aa7836",
+   "a": "4 jam lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-06T23:37:00"
-  },
-  {
-   "id": 11222,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Binance dan Coinbase lanjutkan transfer ApeCoin, namun eksploitasi $9,9 juta lumpuhkan ApeChain",
-   "x": "Transfer ApeCoin telah dilanjutkan di Binance dan Coinbase, namun pengguna ApeChain masih terdampar akibat eksploitasi senilai $9,9 juta. Insiden ini menyoroti kerentanan dalam ekosistem aset digital.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/binance-and-coinbase-resume-apecoin-transfers-but-a-9-9-million-exploit-leaves-apechain-users-stranded",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/apecoin-exchange-switches.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-07T13:00:19"
+   "published_at": "2026-12-08T23:51:42"
   },
   {
    "id": 11306,
@@ -110,7 +96,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg",
-   "a": "7 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T11:00:47"
@@ -124,10 +110,38 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-20-4-million-liquidation-wave",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/liquidator-repayment-share.webp",
-   "a": "9 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T09:10:01"
+  },
+  {
+   "id": 11188,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "23/5 Trading Hadir di Nasdaq dan NYSE Arca namun Kekhawatiran Likuiditas di Malam Hari Masih Ada",
+   "x": "23/5 trading menambahkan sesi semalam untuk saham AS, namun likuiditas tipis bisa menentukan apakah investor benar-benar memanfaatkannya.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/nasdaq-nyse-arca-23-5-trading",
+   "img": "https://assets.beincrypto.com/img/j8Mfwe8UFgJL_1fRQ777T0akkPE=/smart/aa442ed78adf43d3832fc7f59d79a29b",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-06T23:37:00"
+  },
+  {
+   "id": 11353,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Tether berencana akuisisi saham Ethena Labs untuk perluas jangkauan DeFi",
+   "x": "Tether berencana mengakuisisi saham di Ethena Labs untuk memperluas jangkauan di sektor DeFi. Ethena akan meluncurkan bisnis pinjaman USDT pada awal 2027 dan memperluas penggunaan token emas Tether.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png",
+   "a": "8 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T19:36:24"
   }
  ]
 }

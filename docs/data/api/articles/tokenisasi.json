@@ -1,5 +1,5 @@
 {
- "total": 24,
+ "total": 30,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/surat-utang-negara-indonesia-sudah-masuk-blockchain-ethereum-nilainya-miliaran-bos",
    "img": null,
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-07T02:00:06"
@@ -26,7 +26,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/french-spiko-fund-geser-blackrock-buidl",
    "img": "https://assets.beincrypto.com/img/bd3GQJafgdozxNleEaNmSyfrGyM=/smart/d245263dce49459eaa0203c5ea56f900",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-06T22:19:28"
@@ -96,24 +96,24 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/era-baru-perbankan-bank-raksasa-inggris-mulai-tokenisasi-simpanan-nasabah",
    "img": null,
-   "a": "12 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T06:00:22"
   },
   {
-   "id": 11264,
+   "id": 11385,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "JPMorgan Tertinggal dalam Tokenisasi, Meski Volume Capai US$7 Miliar",
-   "x": "Kinexys dari JPMorgan menempati peringkat ke-21 dari 21 platform tokenisasi di BeInCrypto Live Index, sementara startup AS Securitize dan Superstate memimpin. Ini alasannya.",
+   "t": "Bitcoin Bisa Memimpin Crash Lebih Luas di Emas dan Saham, Analis Bloomberg Peringatkan",
+   "x": "Bitcoin bisa jadi merupakan domino pertama dalam potensi penjualan besar-besaran di pasar, ujar strategi Bloomberg Intelligence, Mike McGlone, pada hari Selasa. Ia percaya bahwa emas, saham, dan Bitcoin mungkin sudah…",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/jpmorgan-berada-di-urutan-terakhir-indeks-tokenisasi",
-   "img": "https://assets.beincrypto.com/img/8PCdrjNZND3DvubvAuiUTAZq4uU=/smart/da0a34b634c04648b549514e239e1fef",
-   "a": "19 jam lalu",
+   "url": "https://id.beincrypto.com/bloomberg-mcglone-emas-bitcoin-puncak-the-fed",
+   "img": "https://assets.beincrypto.com/img/cWtLiXxRQKlavgyD-paK9Ki5Tqg=/smart/18eea6b726be4623b99164fa25a0ae1e",
+   "a": "3 jam lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-07T23:40:49"
+   "published_at": "2026-12-09T00:49:42"
   },
   {
    "id": 11174,
@@ -124,7 +124,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/kraken-custody-blueprint.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-06T22:10:21"
@@ -152,10 +152,66 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99HDENJ3AN52ZBH88DGKVA9/hi-tornado-cash-is-the-latest-chapter-in-the-war-against-encryption.jpg",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T00:57:41"
+  },
+  {
+   "id": 11367,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "MetaMask ingin jadi tujuan gaji Anda, mulai di Brasil dan AS",
+   "x": "Dompet kripto mandiri MetaMask kini memungkinkan pengguna di Brasil dan AS menerima gaji langsung ke saldo stablecoin yang menghasilkan imbal hasil. Fitur ini memanfaatkan infrastruktur MoonPay.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-metamask-fox-gID_7.jpg",
+   "a": "13 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T14:01:02"
+  },
+  {
+   "id": 11392,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "4 kripto RWA layak pantau di Desember 2026, fundamental kuat",
+   "x": "Terdapat empat aset kripto yang mewakili aset dunia nyata (RWA) dinilai layak dipantau pada Desember 2026. Analisis fundamental, adopsi, dan data on-chain menjadi pertimbangan utama.",
+   "w": "Blockchainmedia.id",
+   "url": "https://blockchainmedia.id/inilah-4-kripto-rwa-layak-pantau-di-desember-2026-fundamentalnya-cakep",
+   "img": null,
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-09T01:30:12"
+  },
+  {
+   "id": 11264,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "JPMorgan Tertinggal dalam Tokenisasi, Meski Volume Capai US$7 Miliar",
+   "x": "Kinexys dari JPMorgan menempati peringkat ke-21 dari 21 platform tokenisasi di BeInCrypto Live Index, sementara startup AS Securitize dan Superstate memimpin. Ini alasannya.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/jpmorgan-berada-di-urutan-terakhir-indeks-tokenisasi",
+   "img": "https://assets.beincrypto.com/img/8PCdrjNZND3DvubvAuiUTAZq4uU=/smart/da0a34b634c04648b549514e239e1fef",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-07T23:40:49"
+  },
+  {
+   "id": 11373,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Inggris buka pintu stablecoin di pasar obligasi ter-tokenisasi",
+   "x": "Bank of England kini menerima aplikasi token spesifik, menunjukkan kesiapan regulasi untuk stablecoin di pasar obligasi digital. Langkah ini berpotensi memberikan keuntungan awal bagi bank.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/uk-opens-the-door-to-stablecoins-in-tokenized-bond-markets-as-banks-secure-an-early-advantage",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/sterling-bond-settlement-drawbridge.webp",
+   "a": "1 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-09T02:10:04"
   },
   {
    "id": 11315,
@@ -166,7 +222,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-26.png",
-   "a": "4 jam lalu",
+   "a": "13 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T14:43:16"
@@ -180,10 +236,38 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M98FN9SR7YJ87ZXEBKNP27P3/cointelegraph-alice-liu-illustration.png",
-   "a": "5 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T13:30:00"
+  },
+  {
+   "id": 11387,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Mengapa Bank of England Membiarkan Stablecoin US Dollar USDC Menyelesaikan Uji Sekuritas Inggris",
+   "x": "Circle mengatakan regulator Inggris telah memberikan izin penggunaan USDC untuk menyelesaikan sekuritas ter-tokenisasi. Lihat alasan mengapa Bank of England membuka peluang ini.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/bank-of-england-usdc-sekuritas-settlement",
+   "img": "https://assets.beincrypto.com/img/X2obJ6KvmbaPbCBszmuA-jvfzsk=/smart/d760358fb22747459f3b26e92dd76292",
+   "a": "7 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-08T20:15:05"
+  },
+  {
+   "id": 11378,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Runtuhnya Bitcoin rugikan firma treasury $5,3 juta, tes pasar berikutnya segera tiba",
+   "x": "Sebuah firma treasury melaporkan kerugian signifikan akibat penurunan harga Bitcoin, dengan penutupan paksa pada portofolio aktifnya. Pasar kini menanti tes berikutnya menjelang keputusan suku bunga The Fed.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/bitcoins-crash-cost-one-treasury-firm-5-3-million-and-the-next-market-test-is-hours-away",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-options-drawbridge.webp",
+   "a": "7 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T20:00:32"
   },
   {
    "id": 11233,
@@ -208,7 +292,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AJ6YKDE5HA46PWQ5BM8NE6/hi-what-are-tokenized-debt-instruments.jpg",
-   "a": "8 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T10:31:57"
@@ -222,7 +306,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2277486187-170667a.jpg",
-   "a": "5 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T13:31:02"
@@ -250,7 +334,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-25.png",
-   "a": "5 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T13:12:08"
@@ -264,7 +348,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9APH1YG5SCG3XJ6CMVBM2TS/hi-stablecoins-are-dominating-the-market-ahead-of-halving-and-market-uncertainty2.jpg",
-   "a": "6 jam lalu",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T12:33:11"
@@ -278,7 +362,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/DBS-getty-crop-scaled.jpg",
-   "a": "10 jam lalu",
+   "a": "19 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T08:15:56"
@@ -320,7 +404,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M994G2KZQVADQYV32E6K8CDK/falling-tokens-capitol.png",
-   "a": "20 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-07T22:05:31"
@@ -334,7 +418,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-24.png",
-   "a": "8 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T10:31:52"
