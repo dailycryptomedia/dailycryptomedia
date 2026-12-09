@@ -1,5 +1,5 @@
 {
- "total": 10,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,24 +12,10 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/masa-depan-decentralized-finance-on-chain-finance",
    "img": "https://assets.beincrypto.com/img/6AU5hJC4RdVCeZZPL_v3MoUTrq4=/smart/910eb6fcb52f4cd99e3e162073257eba",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-07T16:53:22"
-  },
-  {
-   "id": 11145,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Proposal Kewajiban DeFi Prancis Bisa Membuat Platform Bertanggung Jawab",
-   "x": "Prancis mengusulkan regulasi baru yang dapat membuat platform aset digital berlisensi bertanggung jawab atas kegagalan protokol DeFi. Aturan ini berpotensi mendorong pengguna Eropa mencari akses ke layanan yang kurang teregulasi.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8BN3HMD2ZCX1QFS6EHB64FF/hi-setting-court-precedent-for-mica-1.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-06T14:00:00"
   },
   {
    "id": 11222,
@@ -40,10 +26,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/binance-and-coinbase-resume-apecoin-transfers-but-a-9-9-million-exploit-leaves-apechain-users-stranded",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/apecoin-exchange-switches.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-07T13:00:19"
+  },
+  {
+   "id": 11306,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "ApeChain rencanakan restart setelah eksploitasi $9,9 juta dan pemeriksaan keamanan OpenAI",
+   "x": "ApeChain bersiap untuk melanjutkan operasionalnya setelah insiden eksploitasi senilai $9,9 juta. Pengujian patch keamanan oleh pihak eksternal, termasuk OpenAI, dilakukan untuk memastikan stabilitas jaringan sebelum restart.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T11:00:47"
   },
   {
    "id": 11272,
@@ -68,10 +68,52 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/10-kripto-defi-lending-yang-layak-dipantau-pada-desember-2026",
    "img": null,
-   "a": "20 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T07:00:10"
+  },
+  {
+   "id": 11407,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Amadeus Protocol Raih Pendanaan US$8 Juta untuk Jaga Strategi Trading AI Agent Tetap Privat",
+   "x": "Amadeus Protocol mengumpulkan dana sebesar $8 juta dengan valuasi fully diluted valuation (FDV) $40 juta untuk membangun layer-1 yang bersifat rahasia, di mana institusi dapat memverifikasi agen AI tanpa membuka…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/amadeus-protocol-menggalang-dana-agen-ai-konfidensial",
+   "img": "https://assets.beincrypto.com/img/3Mad3z6enG3BRtztH6BniEkUIIY=/smart/f0b25f3cee004924afbfd4eb60fb9e77",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-09T14:13:02"
+  },
+  {
+   "id": 11447,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Perdagangan DEX melonjak 65% saat nilai terkunci DeFi capai terendah tiga tahun",
+   "x": "Volume perdagangan di bursa terdesentralisasi (DEX) meningkat tajam, meskipun total aset yang terkunci dalam ekosistem DeFi menyentuh level terendah dalam hampir tiga tahun. Ini menunjukkan pergeseran aktivitas di tengah penurunan nilai keseluruhan.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/dex-trading-jumped-65-as-defis-locked-value-hit-a-nearly-three-year-low",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/defi-tvl-2024-level.webp",
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-09T12:10:14"
+  },
+  {
+   "id": 11353,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Tether berencana akuisisi saham Ethena Labs untuk perluas jangkauan DeFi",
+   "x": "Tether berencana mengakuisisi saham di Ethena Labs untuk memperluas jangkauan di sektor DeFi. Ethena akan meluncurkan bisnis pinjaman USDT pada awal 2027 dan memperluas penggunaan token emas Tether.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png",
+   "a": "22 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T19:36:24"
   },
   {
    "id": 11386,
@@ -82,24 +124,10 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/xrp-likuiditas-terendah-tujuh-tahun-harga-crash",
    "img": "https://assets.beincrypto.com/img/moUr0xc2ss4TZSamdkdn1USitSk=/smart/ab62c610b01f48a3a6297f42b1aa7836",
-   "a": "4 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-08T23:51:42"
-  },
-  {
-   "id": 11306,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "ApeChain rencanakan restart setelah eksploitasi $9,9 juta dan pemeriksaan keamanan OpenAI",
-   "x": "ApeChain bersiap untuk melanjutkan operasionalnya setelah insiden eksploitasi senilai $9,9 juta. Pengujian patch keamanan oleh pihak eksternal, termasuk OpenAI, dilakukan untuk memastikan stabilitas jaringan sebelum restart.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9AK1ZWSJFEPGBGJZJ780XMG/apecoin-token.jpg",
-   "a": "16 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-08T11:00:47"
   },
   {
    "id": 11346,
@@ -110,7 +138,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/solanas-lending-markets-relied-heavily-on-three-addresses-during-a-20-4-million-liquidation-wave",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/liquidator-repayment-share.webp",
-   "a": "18 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T09:10:01"
@@ -128,20 +156,6 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-06T23:37:00"
-  },
-  {
-   "id": 11353,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Tether berencana akuisisi saham Ethena Labs untuk perluas jangkauan DeFi",
-   "x": "Tether berencana mengakuisisi saham di Ethena Labs untuk memperluas jangkauan di sektor DeFi. Ethena akan meluncurkan bisnis pinjaman USDT pada awal 2027 dan memperluas penggunaan token emas Tether.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B8TC1WPX89QJVY179NK6XS/hi-tether-swaps-usdt-to-the-bitcoin-network.png",
-   "a": "8 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-08T19:36:24"
   }
  ]
 }

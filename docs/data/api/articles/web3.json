@@ -1,5 +1,5 @@
 {
- "total": 7,
+ "total": 9,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/kyle-samani-wallets-pindahkan-solana-ke-trading-desks",
    "img": "https://assets.beincrypto.com/img/GYkYuWDn9cf_F5ggCiF4HxgfJ9M=/smart/9b0b8d2fdefd440cbce315e6c05e488e",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-07T04:19:06"
@@ -40,7 +40,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CCZY3MF7DXSJK2G6JXAVA7/mwallet-1.jpg",
-   "a": "38 menit lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T03:20:41"
@@ -60,18 +60,18 @@
    "published_at": "2026-12-08T00:33:30"
   },
   {
-   "id": 11376,
+   "id": 11445,
    "k": "web3",
    "cat": "Web3",
-   "t": "Pertahanan kuantum XRP bisa bergantung pada fitur dompet yang sudah ada",
-   "x": "Fitur dompet digital yang sudah ada berpotensi menjadi kunci pertahanan XRP terhadap ancaman komputasi kuantum. Pengujian lebih lanjut diperlukan untuk memastikan efektivitasnya dalam rotasi dan pemulihan kunci.",
+   "t": "Ethereum Foundation masuk 'mode perang' untuk transaksi tahan kuantum Q1 2027",
+   "x": "Ethereum Foundation menargetkan peluncuran transaksi tahan kuantum pada awal 2027. Upaya ini dilakukan untuk mengamankan jaringan dari ancaman komputer kuantum di masa depan.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/xrps-quantum-defense-could-hinge-on-a-wallet-feature-that-already-exists",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-wallet-key-swap.webp",
-   "a": "5 jam lalu",
+   "url": "https://cryptoslate.com/ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-signature-lock-retrofit.webp",
+   "a": "4 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-08T22:10:14"
+   "published_at": "2026-12-09T13:40:57"
   },
   {
    "id": 11247,
@@ -88,6 +88,34 @@
    "published_at": "2026-12-08T03:22:43"
   },
   {
+   "id": 11376,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Pertahanan kuantum XRP bisa bergantung pada fitur dompet yang sudah ada",
+   "x": "Fitur dompet digital yang sudah ada berpotensi menjadi kunci pertahanan XRP terhadap ancaman komputasi kuantum. Pengujian lebih lanjut diperlukan untuk memastikan efektivitasnya dalam rotasi dan pemulihan kunci.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/xrps-quantum-defense-could-hinge-on-a-wallet-feature-that-already-exists",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-wallet-key-swap.webp",
+   "a": "19 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T22:10:14"
+  },
+  {
+   "id": 11405,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Testnet pasca-kuantum Ethereum berjalan lancar 18 jam setelah peluncuran",
+   "x": "Pengembang menguji kemampuan jaringan Ethereum dalam menangani tanda tangan validator yang tahan kuantum. Pengujian ini penting untuk memastikan finalisasi blok tidak melambat.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg",
+   "a": "11 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-09T05:44:07"
+  },
+  {
    "id": 11377,
    "k": "web3",
    "cat": "Web3",
@@ -96,7 +124,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offers-a-clue-why",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/aave-sky-cargo-lift.webp",
-   "a": "6 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T21:00:42"

@@ -1,8 +1,22 @@
 {
- "total": 12,
+ "total": 16,
  "limit": 60,
  "offset": 0,
  "articles": [
+  {
+   "id": 11393,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Wall Street Sudah Miliki Pelanggan yang Diinginkan Kripto",
+   "x": "Regulator AS berencana mengeluarkan aturan baru yang dapat mempermudah pialang saham menawarkan aset kripto. Hal ini berpotensi menguntungkan investor institusi yang sudah dikelola Wall Street.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg",
+   "a": "22 menit lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-09T17:21:03"
+  },
   {
    "id": 11354,
    "k": "regulasi",
@@ -12,7 +26,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291184836-594x594-1.jpg",
-   "a": "29 menit lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T03:29:33"
@@ -26,7 +40,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/binance-tekanan-regulator-setelah-hack",
    "img": "https://assets.beincrypto.com/img/OG6wLGmgTFfRIW9V7FmmRmiTlFk=/smart/232a9885335c44c8b20263ab8ac81b0e",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-07T15:59:35"
@@ -46,6 +60,20 @@
    "published_at": "2026-12-08T03:00:04"
   },
   {
+   "id": 11420,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Anggota parlemen Prancis usulkan hukuman 5 tahun penjara untuk koin privasi",
+   "x": "Rancangan undang-undang baru di Prancis mengusulkan hukuman penjara bagi pengguna koin privasi dan pencampur aset kripto. Aturan ini juga mewajibkan pelaporan dompet mandiri di atas €50.000.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Jail-cell-2-gID_7.png",
+   "a": "1 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-09T15:56:52"
+  },
+  {
    "id": 11298,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -54,24 +82,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg",
-   "a": "11 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T16:18:59"
-  },
-  {
-   "id": 11369,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Uni Eropa Usulkan Larangan KuCoin dalam Paket Sanksi Rusia Baru",
-   "x": "Komisi Eropa menilai KuCoin \"sangat menghambat\" sanksi terhadap Rusia. Regulator Austria sebelumnya juga menghentikan operasi bursa kripto tersebut di wilayahnya.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/09/eu-flag-gID_7.jpg",
-   "a": "15 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-08T11:59:29"
   },
   {
    "id": 11314,
@@ -82,7 +96,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211985198-scaled.jpg",
-   "a": "11 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T16:18:00"
@@ -96,10 +110,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/aturan-penitipan-kripto-sec-broker-dealer",
    "img": "https://assets.beincrypto.com/img/u1waoLPjD9ueIvdQb9KXta5aVAk=/smart/34dce25b9ac6454cb073b4795ddbefce",
-   "a": "11 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-08T16:44:14"
+  },
+  {
+   "id": 11369,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Uni Eropa Usulkan Larangan KuCoin dalam Paket Sanksi Rusia Baru",
+   "x": "Komisi Eropa menilai KuCoin \"sangat menghambat\" sanksi terhadap Rusia. Regulator Austria sebelumnya juga menghentikan operasi bursa kripto tersebut di wilayahnya.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/09/eu-flag-gID_7.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T11:59:29"
   },
   {
    "id": 11305,
@@ -110,7 +138,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png",
-   "a": "15 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T12:11:06"
@@ -124,7 +152,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2308333095-594x594-1.jpg",
-   "a": "10 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T17:21:09"
@@ -142,6 +170,34 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-07T00:56:37"
+  },
+  {
+   "id": 11398,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Ethereum Foundation, Bitmine dukung grup kebijakan desentralisasi saat regulator bahas DeFi",
+   "x": "Dukungan pendanaan untuk grup riset desentralisasi datang di saat regulator AS dan Eropa sedang mendiskusikan kriteria desentralisasi dalam ekosistem keuangan terdesentralisasi (DeFi). Hal ini menyoroti perhatian regulator terhadap perkembangan DeFi.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W4DT6X2QGZPW2Z4XXWSZW4/hi-setting-the-foundation-for-web3-starts-with-proper-infrastructure.jpg",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-09T13:30:00"
+  },
+  {
+   "id": 11430,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Ethereum Foundation dan Bitmine dukung grup kebijakan DC saat kekhawatiran kuantum buat Ethereum 'mode perang'",
+   "x": "Ethereum Foundation dan Bitmine memberikan dukungan pendanaan untuk grup riset kebijakan terkait desentralisasi. Kekhawatiran terhadap ancaman komputasi kuantum mendorong fokus pada keamanan pasca-kuantum untuk Ethereum.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/nenad-novakovic-L2QB-rG5NM0-unsplash-scaled.jpg",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-09T14:00:00"
   },
   {
    "id": 11252,
