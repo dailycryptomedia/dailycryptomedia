@@ -1,5 +1,5 @@
 {
- "total": 7,
+ "total": 8,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/dow-jones-hari-terburuk-kekhawatiran-pendanaan-ai",
    "img": "https://assets.beincrypto.com/img/j8Mfwe8UFgJL_1fRQ777T0akkPE=/smart/aa442ed78adf43d3832fc7f59d79a29b",
-   "a": "28 menit lalu",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-11T00:01:00"
@@ -26,7 +26,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/kripto-ethena-meroket-26-persen-tether-berpeluang-akuisisi-450-juta-ena",
    "img": null,
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T02:30:22"
@@ -46,6 +46,20 @@
    "published_at": "2026-12-08T18:09:18"
   },
   {
+   "id": 11601,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Uniswap usulkan kenaikan biaya 150% tanpa jaminan manfaat burn UNI",
+   "x": "Proposal baru di Uniswap mengusulkan kenaikan biaya transaksi yang signifikan. Perubahan ini akan berdampak langsung pada pengguna dan belum jelas manfaatnya bagi token UNI.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/uniswap-votes-on-a-150-fee-hike-with-uncertain-benefits-for-uni-burns",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/uniswap-selective-swap-toll.webp",
+   "a": "6 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-11T09:10:48"
+  },
+  {
    "id": 11352,
    "k": "bisnis",
    "cat": "Bisnis",
@@ -60,18 +74,18 @@
    "published_at": "2026-12-08T21:19:13"
   },
   {
-   "id": 11258,
+   "id": 11605,
    "k": "bisnis",
    "cat": "Bisnis",
-   "t": "Mengapa Merger Tesla-SpaceX Gagal dan Apa yang Akan Terjadi Selanjutnya untuk Keduanya",
-   "x": "Merger Tesla-SpaceX terhambat karena masalah harga. Berikut penjelasan tentang apa yang salah dan apa artinya bagi kedua perusahaan ke depannya.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/mengapa-merger-tesla-spacex-gagal",
-   "img": "https://assets.beincrypto.com/img/ZpAqLe2TwywuJUUDAu_F_hCaEig=/smart/065772033d8d45a492c75cdfddb59d08",
-   "a": "2 hari lalu",
+   "t": "Chainflip butuh Rp56 Miliar dari swap untuk tutup rugi peretasan Rp197 Miliar",
+   "x": "Chainflip masih menjeda protokolnya setelah peretasan senilai US$12,6 juta. Platform ini perlu memproses swap senilai US$3,6 miliar untuk menutupi kerugian tersebut.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/chainflip-swapkit-bypass.webp",
+   "a": "13 jam lalu",
    "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-08T04:00:00"
+   "translated": true,
+   "published_at": "2026-12-11T01:50:54"
   },
   {
    "id": 11512,
@@ -82,7 +96,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg",
-   "a": "14 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-10T10:26:36"
@@ -96,7 +110,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2T7NKWN03KJ6ZDTP8T7YWSJ/hi-ethereum-classic-under-the-regulatory-spotlight.jpg",
-   "a": "11 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-10T13:20:33"

@@ -1,5 +1,5 @@
 {
- "total": 11,
+ "total": 10,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,24 +12,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CCZY3MF7DXSJK2G6JXAVA7/mwallet-1.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T03:20:41"
-  },
-  {
-   "id": 11263,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Apakah Sudah Terlalu Banyak Blockchain? Dilema Infrastruktur Kripto",
-   "x": "Pada 2 Desember, BankChain Alliance mengumumkan bahwa 134 bank di Amerika telah bergabung dalam inisiatifnya untuk membangun jaringan blockchain milik bank. Sehari setelah itu, Polygon, salah satu ekosistem blockchain…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/terlalu-banyak-blockchain-infrastruktur-kripto-2027",
-   "img": "https://assets.beincrypto.com/img/gwaUwKfe3qI1rZdqBlwW4zr0Xp0=/smart/2eb3212a076d4259b9d0414224fa9fff",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-08T00:33:30"
   },
   {
    "id": 11445,
@@ -40,38 +26,10 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-signature-lock-retrofit.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-09T13:40:57"
-  },
-  {
-   "id": 11525,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "BitGo luncurkan layanan keamanan berbasis AI",
-   "x": "BitGo meluncurkan layanan keamanan terkelola yang dibantu AI untuk bisnis, termasuk di sektor aset kripto. Layanan ini menawarkan tinjauan kode dan infrastruktur.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Screenshot-2026-12-10-at-12.55.39.png",
-   "a": "11 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-10T13:01:19"
-  },
-  {
-   "id": 11247,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Tempo bentuk aliansi pasca-kuantum dengan Stripe, Coinbase, Uniswap",
-   "x": "Anggota pendiri grup kesiapan pasca-kuantum akan bekerja sama untuk standar keamanan. Tujuannya adalah meng-upgrade infrastruktur pendukung Tempo pada kuartal I 2027.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M99SQKW2B01FAPKZ43N1XWPH/hi-an-overview-of-post-quantum-threats-to-pow-cryptocurrencies.jpg",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-08T03:22:43"
+   "published_at": "2026-12-09T13:40:57"
   },
   {
    "id": 11487,
@@ -86,6 +44,34 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-09T23:00:00"
+  },
+  {
+   "id": 11525,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "BitGo luncurkan layanan keamanan berbasis AI",
+   "x": "BitGo meluncurkan layanan keamanan terkelola yang dibantu AI untuk bisnis, termasuk di sektor aset kripto. Layanan ini menawarkan tinjauan kode dan infrastruktur.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Screenshot-2026-12-10-at-12.55.39.png",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-10T13:01:19"
+  },
+  {
+   "id": 11570,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Proposal THORChain tawarkan cara tolak dana ilegal ke node",
+   "x": "Operator node THORChain dapat menyaring dana terkait aktivitas ilegal tanpa mengubah aturan konsensus. Namun, tindakan ini berpotensi mengurangi imbal hasil mereka.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-11T11:08:00"
   },
   {
    "id": 11376,
@@ -110,7 +96,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T05:44:07"
@@ -152,7 +138,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/anthropics-internal-ai-model-tried-to-hide-its-reasoning-from-human-staff-using-a-made-up-language",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/anthropic-reasoning-observation.webp",
-   "a": "8 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-10T15:30:43"
