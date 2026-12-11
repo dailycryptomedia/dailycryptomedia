@@ -1,8 +1,22 @@
 {
- "total": 16,
+ "total": 22,
  "limit": 60,
  "offset": 0,
  "articles": [
+  {
+   "id": 11556,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Stablecoin Dollar Menang Survei Uni Eropa, tapi Aturan MiCA Tetap Menekan USDC",
+   "x": "Stablecoin menempati posisi teratas dalam survei MiCA Uni Eropa, namun aturan cadangan deposito bank masih menekan USDC milik Circle di Eropa.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/dolar-stablecoin-survei-uni-eropa-mica-usdc",
+   "img": "https://assets.beincrypto.com/img/X2obJ6KvmbaPbCBszmuA-jvfzsk=/smart/d760358fb22747459f3b26e92dd76292",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-10T21:00:00"
+  },
   {
    "id": 11393,
    "k": "regulasi",
@@ -12,7 +26,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain.jpg",
-   "a": "13 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T17:21:03"
@@ -30,20 +44,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T03:29:33"
-  },
-  {
-   "id": 11208,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Binance Menghadapi Tekanan Regulator Tertinggi Hanya 6 Minggu setelah Peretasan Bersejarah",
-   "x": "FSRA Abu Dhabi sedang meninjau tata kelola Binance dan hot wallet 39 hari setelah peretasan rekor sebesar USD6,3 miliar.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/binance-tekanan-regulator-setelah-hack",
-   "img": "https://assets.beincrypto.com/img/OG6wLGmgTFfRIW9V7FmmRmiTlFk=/smart/232a9885335c44c8b20263ab8ac81b0e",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-07T15:59:35"
   },
   {
    "id": 11292,
@@ -68,10 +68,24 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Jail-cell-2-gID_7.png",
-   "a": "15 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T15:56:52"
+  },
+  {
+   "id": 11326,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "SEC Buka Jalan untuk Broker-Dealer Menyimpan Aset Kripto dengan Proposal Aturan Keuangan Baru",
+   "x": "SEC mengusulkan aturan kustodian aset kripto bagi broker-dealer. Kripto milik nasabah tetap berada di luar perlindungan SIPA.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/aturan-penitipan-kripto-sec-broker-dealer",
+   "img": "https://assets.beincrypto.com/img/u1waoLPjD9ueIvdQb9KXta5aVAk=/smart/34dce25b9ac6454cb073b4795ddbefce",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-08T16:44:14"
   },
   {
    "id": 11298,
@@ -82,7 +96,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B6QCA2RDQ81MC3V5BBFNK1/news-coffee-crypto2-breaking-news.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T16:18:59"
@@ -96,38 +110,38 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211985198-scaled.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T16:18:00"
   },
   {
-   "id": 11326,
+   "id": 11545,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "SEC Buka Jalan untuk Broker-Dealer Menyimpan Aset Kripto dengan Proposal Aturan Keuangan Baru",
-   "x": "SEC mengusulkan aturan kustodian aset kripto bagi broker-dealer. Kripto milik nasabah tetap berada di luar perlindungan SIPA.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/aturan-penitipan-kripto-sec-broker-dealer",
-   "img": "https://assets.beincrypto.com/img/u1waoLPjD9ueIvdQb9KXta5aVAk=/smart/34dce25b9ac6454cb073b4795ddbefce",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-08T16:44:14"
-  },
-  {
-   "id": 11369,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Uni Eropa Usulkan Larangan KuCoin dalam Paket Sanksi Rusia Baru",
-   "x": "Komisi Eropa menilai KuCoin \"sangat menghambat\" sanksi terhadap Rusia. Regulator Austria sebelumnya juga menghentikan operasi bursa kripto tersebut di wilayahnya.",
+   "t": "RUU Senator Bitcoin atasi ancaman perpecahan kuantum Bitcoin",
+   "x": "Senator Cynthia Lummis mengusulkan regulasi untuk mencegah satu manajer investasi menentukan aset yang diterima pemegang ETF jika Bitcoin terpecah akibat serangan kuantum. RUU ini krusial untuk stabilitas ekosistem aset digital di era komputasi kuantum.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/09/eu-flag-gID_7.jpg",
-   "a": "kemarin",
+   "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/cynthia-lummis-decrypt-style-scaled-gID_7.jpg",
+   "a": "5 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-08T11:59:29"
+   "published_at": "2026-12-10T18:36:04"
+  },
+  {
+   "id": 11564,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "BeInCrypto Jadi Mitra Media Utama Global untuk VI3NNA Congress 2027",
+   "x": "BeInCrypto telah dinobatkan sebagai Global Main Media Partner untuk VI3NNA Congress 2027. Kongres khusus undangan ini akan berlangsung pada 13–14 Mei 2027 di MuseumsQuartier Vienna, dan kami akan membawa NewsDesk selama…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/beincrypto-ditunjuk-sebagai-global-main-media-partner-untuk-kongres-vi3nna-2027",
+   "img": "https://assets.beincrypto.com/img/HCwUwGdyL-iDIKJS0jMFIsUT3ws=/smart/01fa427fe46f464b863b1df65e3a2612",
+   "a": "10 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-10T13:53:23"
   },
   {
    "id": 11305,
@@ -138,7 +152,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ANYAM2B7EFV6PZC0VSRPZ5/kucoin-eu-blocked.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T12:11:06"
@@ -152,10 +166,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2308333095-594x594-1.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T17:21:09"
+  },
+  {
+   "id": 11547,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "CEO Anthropic mengakui menyetujui pembajakan buku, klaim penerbit dalam gugatan $3 miliar",
+   "x": "Penerbit musik menuduh CEO Anthropic menyetujui pengunduhan materi bajakan yang berisi komposisi musik berhak cipta. Gugatan ini menyoroti isu pelanggaran hak cipta dalam pengembangan kecerdasan buatan.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png",
+   "a": "7 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-10T17:06:15"
   },
   {
    "id": 11398,
@@ -166,7 +194,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W4DT6X2QGZPW2Z4XXWSZW4/hi-setting-the-foundation-for-web3-starts-with-proper-infrastructure.jpg",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T13:30:00"
@@ -180,10 +208,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/nenad-novakovic-L2QB-rG5NM0-unsplash-scaled.jpg",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T14:00:00"
+  },
+  {
+   "id": 11369,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Uni Eropa Usulkan Larangan KuCoin dalam Paket Sanksi Rusia Baru",
+   "x": "Komisi Eropa menilai KuCoin \"sangat menghambat\" sanksi terhadap Rusia. Regulator Austria sebelumnya juga menghentikan operasi bursa kripto tersebut di wilayahnya.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/09/eu-flag-gID_7.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-08T11:59:29"
   },
   {
    "id": 11451,
@@ -194,24 +236,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ETWPKJQ2FRZR8YE55J9WRH/hong-kong-bridge-2.jpg",
-   "a": "4 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-10T03:03:46"
   },
   {
-   "id": 11269,
+   "id": 11524,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Kalshi desak Mahkamah Agung hentikan tantangan pasar prediksi New Jersey",
-   "x": "Kalshi meminta Mahkamah Agung AS untuk campur tangan dalam sengketa pasar prediksi yang melibatkan Komisi Perdagangan Berjangka Komoditas AS (CFTC). Keputusan pengadilan yang terbagi dapat memicu intervensi lebih lanjut.",
+   "t": "Regulasi Kripto Dijelaskan",
+   "x": "Penjelasan dasar mengenai regulasi aset digital mencakup klasifikasi aset, uji Howey, bursa, stablecoin, DeFi, NFT, hingga pajak dan kepatuhan. Pemahaman ini krusial bagi investor Indonesia untuk menavigasi lanskap hukum yang berkembang.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1364488146-170667a.jpg",
-   "a": "2 hari lalu",
+   "url": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/cover-16x9-1.png",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-07T21:01:03"
+   "published_at": "2026-12-10T13:26:20"
   },
   {
    "id": 11252,
@@ -222,10 +264,52 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M990CJ47X8RFV1XWYJPWDKBM/court-vs-kalshi-2.png",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-07T20:21:25"
+  },
+  {
+   "id": 11269,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Kalshi desak Mahkamah Agung hentikan tantangan pasar prediksi New Jersey",
+   "x": "Kalshi meminta Mahkamah Agung AS untuk campur tangan dalam sengketa pasar prediksi yang melibatkan Komisi Perdagangan Berjangka Komoditas AS (CFTC). Keputusan pengadilan yang terbagi dapat memicu intervensi lebih lanjut.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1364488146-170667a.jpg",
+   "a": "3 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-07T21:01:03"
+  },
+  {
+   "id": 11509,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "RUU AS targetkan akses anonim ke alat peretasan AI asing",
+   "x": "Sebuah rancangan undang-undang bipartisan di AS akan mewajibkan platform seperti GitHub untuk mengidentifikasi pengguna yang mengakses alat AI tertentu yang dikembangkan oleh negara lawan. Ini merupakan upaya untuk mengendalikan penyalahgunaan teknologi AI.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FW5BGW2PBXQ0QP5WJD0RRR/hi-us-senate-infrastructure-bill-doom-and-gloom-for-crypto-2.jpg",
+   "a": "12 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-10T12:06:40"
+  },
+  {
+   "id": 11530,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Hong Kong loloskan keringanan pajak kripto untuk dana pribadi",
+   "x": "Hong Kong memperluas pengecualian pajak yang ada untuk dana kelayakan dan kantor keluarga. Insentif ini berlaku untuk keuntungan dari investasi kripto yang memenuhi syarat.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/hong-kong-getty-crop-landscape.jpg",
+   "a": "14 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-10T09:37:13"
   }
  ]
 }

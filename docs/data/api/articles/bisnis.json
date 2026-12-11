@@ -1,21 +1,21 @@
 {
- "total": 5,
+ "total": 7,
  "limit": 60,
  "offset": 0,
  "articles": [
   {
-   "id": 11258,
+   "id": 11553,
    "k": "bisnis",
    "cat": "Bisnis",
-   "t": "Mengapa Merger Tesla-SpaceX Gagal dan Apa yang Akan Terjadi Selanjutnya untuk Keduanya",
-   "x": "Merger Tesla-SpaceX terhambat karena masalah harga. Berikut penjelasan tentang apa yang salah dan apa artinya bagi kedua perusahaan ke depannya.",
+   "t": "Dow Jones Alami Hari Terburuk dalam 5 Minggu saat Kekhawatiran Pendanaan AI Bertemu Inflasi yang Tetap Tinggi",
+   "x": "Dow Jones mengalami hari terburuknya dalam 5 minggu karena pusat data Anthropic yang tertunda dan kenaikan suku bunga The Fed mengguncang saham AI.",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/mengapa-merger-tesla-spacex-gagal",
-   "img": "https://assets.beincrypto.com/img/ZpAqLe2TwywuJUUDAu_F_hCaEig=/smart/065772033d8d45a492c75cdfddb59d08",
-   "a": "2 hari lalu",
+   "url": "https://id.beincrypto.com/dow-jones-hari-terburuk-kekhawatiran-pendanaan-ai",
+   "img": "https://assets.beincrypto.com/img/j8Mfwe8UFgJL_1fRQ777T0akkPE=/smart/aa442ed78adf43d3832fc7f59d79a29b",
+   "a": "28 menit lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-08T04:00:00"
+   "published_at": "2026-12-11T00:01:00"
   },
   {
    "id": 11390,
@@ -40,7 +40,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2217420925.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T18:09:18"
@@ -54,24 +54,52 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T21:19:13"
   },
   {
-   "id": 11211,
+   "id": 11258,
    "k": "bisnis",
    "cat": "Bisnis",
-   "t": "Pembicaraan Merger Tesla dan SpaceX Gagal: Bagaimana Saham Akan Bereaksi?",
-   "x": "Tesla mengakhiri pembicaraan merger dengan SpaceX karena valuasi. Tesla turun 9% di pre-market dan SpaceX naik. Berikut yang bisa menggerakkan keduanya selanjutnya.",
+   "t": "Mengapa Merger Tesla-SpaceX Gagal dan Apa yang Akan Terjadi Selanjutnya untuk Keduanya",
+   "x": "Merger Tesla-SpaceX terhambat karena masalah harga. Berikut penjelasan tentang apa yang salah dan apa artinya bagi kedua perusahaan ke depannya.",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/pembicaraan-merger-spacex-gagal-saham-bereaksi",
-   "img": "https://assets.beincrypto.com/img/jWvyPsUTfSC0Uerl4wtr919ulOo=/smart/43ebcfe4dd734bb5b298bef2b973322b",
+   "url": "https://id.beincrypto.com/mengapa-merger-tesla-spacex-gagal",
+   "img": "https://assets.beincrypto.com/img/ZpAqLe2TwywuJUUDAu_F_hCaEig=/smart/065772033d8d45a492c75cdfddb59d08",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-07T11:59:58"
+   "published_at": "2026-12-08T04:00:00"
+  },
+  {
+   "id": 11512,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "DeepSeek targetkan valuasi IPO $250 miliar",
+   "x": "Perusahaan AI DeepSeek dilaporkan menargetkan valuasi IPO $250 miliar dengan rencana pencatatan di Shanghai pada pertengahan 2027. Langkah ini bertujuan mendongkrak pendapatan melalui kenaikan harga model AI.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FNXWQCNNFSY16D8KQK0GJJ/16codemonitor-deepseek.jpg",
+   "a": "14 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-10T10:26:36"
+  },
+  {
+   "id": 11507,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Ethereum Foundation tetapkan tinjauan dana Kernel Q2 2027",
+   "x": "Ethereum Foundation akan melakukan tinjauan pendanaan pertama untuk Kernel pada kuartal kedua 2027. Tinjauan ini akan mengidentifikasi biaya operasional jaringan dan kebutuhan pendanaan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2T7NKWN03KJ6ZDTP8T7YWSJ/hi-ethereum-classic-under-the-regulatory-spotlight.jpg",
+   "a": "11 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-10T13:20:33"
   }
  ]
 }

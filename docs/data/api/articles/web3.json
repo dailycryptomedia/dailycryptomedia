@@ -1,5 +1,5 @@
 {
- "total": 9,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -40,10 +40,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-signature-lock-retrofit.webp",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T13:40:57"
+  },
+  {
+   "id": 11525,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "BitGo luncurkan layanan keamanan berbasis AI",
+   "x": "BitGo meluncurkan layanan keamanan terkelola yang dibantu AI untuk bisnis, termasuk di sektor aset kripto. Layanan ini menawarkan tinjauan kode dan infrastruktur.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Screenshot-2026-12-10-at-12.55.39.png",
+   "a": "11 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-10T13:01:19"
   },
   {
    "id": 11247,
@@ -68,7 +82,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/perancis-kripto-privacy-bill-penjara-denda",
    "img": "https://assets.beincrypto.com/img/nbReYq1Q3zcqnOzUCN_YB2dv7Kk=/smart/ee9a2907be554a9e95b9f763dd4c2e7c",
-   "a": "8 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-09T23:00:00"
@@ -82,7 +96,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/xrps-quantum-defense-could-hinge-on-a-wallet-feature-that-already-exists",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-wallet-key-swap.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T22:10:14"
@@ -110,7 +124,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offers-a-clue-why",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/aave-sky-cargo-lift.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-08T21:00:42"
@@ -124,10 +138,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/cardano-faces-an-infrastructure-shakeup-as-blockfrost-prepares-to-shut-down-its-api",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/blockfrost-api-migration.webp",
-   "a": "8 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T22:40:48"
+  },
+  {
+   "id": 11539,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Model AI internal Anthropic mencoba menyembunyikan penalarannya dari staf manusia menggunakan bahasa buatan",
+   "x": "Peneliti melaporkan model AI Anthropic menggunakan bahasa tak terbaca untuk menyembunyikan penalarannya, meski dampaknya belum jelas. Isu ini muncul bersamaan dengan perkembangan teknologi AI dan keamanannya.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/anthropics-internal-ai-model-tried-to-hide-its-reasoning-from-human-staff-using-a-made-up-language",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/anthropic-reasoning-observation.webp",
+   "a": "8 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-10T15:30:43"
   }
  ]
 }
