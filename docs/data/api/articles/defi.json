@@ -1,22 +1,8 @@
 {
- "total": 8,
+ "total": 7,
  "limit": 60,
  "offset": 0,
  "articles": [
-  {
-   "id": 11407,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Amadeus Protocol Raih Pendanaan US$8 Juta untuk Jaga Strategi Trading AI Agent Tetap Privat",
-   "x": "Amadeus Protocol mengumpulkan dana sebesar $8 juta dengan valuasi fully diluted valuation (FDV) $40 juta untuk membangun layer-1 yang bersifat rahasia, di mana institusi dapat memverifikasi agen AI tanpa membuka…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/amadeus-protocol-menggalang-dana-agen-ai-konfidensial",
-   "img": "https://assets.beincrypto.com/img/3Mad3z6enG3BRtztH6BniEkUIIY=/smart/f0b25f3cee004924afbfd4eb60fb9e77",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-09T14:13:02"
-  },
   {
    "id": 11501,
    "k": "defi",
@@ -26,38 +12,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GKD3EWT2T5H3P2GJEKG8JE/hi-what-is-the-ethereum-price-testnet-a-beginners-guide.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-10T20:52:35"
   },
   {
-   "id": 11447,
+   "id": 11667,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Perdagangan DEX melonjak 65% saat nilai terkunci DeFi capai terendah tiga tahun",
-   "x": "Volume perdagangan di bursa terdesentralisasi (DEX) meningkat tajam, meskipun total aset yang terkunci dalam ekosistem DeFi menyentuh level terendah dalam hampir tiga tahun. Ini menunjukkan pergeseran aktivitas di tengah penurunan nilai keseluruhan.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/dex-trading-jumped-65-as-defis-locked-value-hit-a-nearly-three-year-low",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/defi-tvl-2024-level.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-09T12:10:14"
-  },
-  {
-   "id": 11593,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Hakim AS: Staking Coinbase bukan sekuritas, akhiri gugatan 3,5 tahun",
-   "x": "Pengadilan Washington memutuskan layanan staking Coinbase tidak termasuk penawaran sekuritas. Keputusan ini mengakhiri gugatan hukum yang telah berlangsung selama 3,5 tahun.",
+   "t": "Peretas curi $5,2 juta dari protokol Solana Hylo dalam 12 detik",
+   "x": "Sebuah protokol di jaringan Solana, Hylo, menjadi korban peretasan yang mengakibatkan kerugian jutaan dolar hanya dalam hitungan detik. Pelaku peretasan bahkan sempat meninggalkan pesan ejekan di blockchain.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1352237948-scaled.jpg",
-   "a": "kemarin",
+   "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/de-an-sun-ItMMYe6t5BQ-unsplash-scaled.jpg",
+   "a": "7 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-11T06:00:20"
+   "published_at": "2026-12-12T16:12:33"
   },
   {
    "id": 11587,
@@ -74,20 +46,6 @@
    "published_at": "2026-12-11T05:00:35"
   },
   {
-   "id": 11572,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Hakim Washington putuskan staking Coinbase bukan sekuritas",
-   "x": "Seorang hakim di Washington membatalkan denda terhadap Coinbase, menyatakan layanan staking mereka tidak termasuk penawaran sekuritas. Keputusan ini berpotensi mempengaruhi regulasi layanan serupa di masa depan.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg",
-   "a": "22 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-11T09:14:53"
-  },
-  {
    "id": 11538,
    "k": "defi",
    "cat": "DeFi",
@@ -96,10 +54,38 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/cosmos-atom-is-fighting-to-stay-above-1-as-a-major-supply-cut-looms",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/cosmos-governance-ballot.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-10T16:40:49"
+  },
+  {
+   "id": 11572,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Hakim Washington putuskan staking Coinbase bukan sekuritas",
+   "x": "Seorang hakim di Washington membatalkan denda terhadap Coinbase, menyatakan layanan staking mereka tidak termasuk penawaran sekuritas. Keputusan ini berpotensi mempengaruhi regulasi layanan serupa di masa depan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-11T09:14:53"
+  },
+  {
+   "id": 11593,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Hakim AS: Staking Coinbase bukan sekuritas, akhiri gugatan 3,5 tahun",
+   "x": "Pengadilan Washington memutuskan layanan staking Coinbase tidak termasuk penawaran sekuritas. Keputusan ini mengakhiri gugatan hukum yang telah berlangsung selama 3,5 tahun.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1352237948-scaled.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-11T06:00:20"
   },
   {
    "id": 11625,
@@ -110,7 +96,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2267441328-scaled.jpg",
-   "a": "11 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-11T20:16:59"

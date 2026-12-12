@@ -1,22 +1,8 @@
 {
- "total": 7,
+ "total": 5,
  "limit": 60,
  "offset": 0,
  "articles": [
-  {
-   "id": 11445,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Ethereum Foundation masuk 'mode perang' untuk transaksi tahan kuantum Q1 2027",
-   "x": "Ethereum Foundation menargetkan peluncuran transaksi tahan kuantum pada awal 2027. Upaya ini dilakukan untuk mengamankan jaringan dari ancaman komputer kuantum di masa depan.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-signature-lock-retrofit.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-09T13:40:57"
-  },
   {
    "id": 11570,
    "k": "web3",
@@ -26,7 +12,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg",
-   "a": "20 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-11T11:08:00"
@@ -40,24 +26,10 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/perancis-kripto-privacy-bill-penjara-denda",
    "img": "https://assets.beincrypto.com/img/nbReYq1Q3zcqnOzUCN_YB2dv7Kk=/smart/ee9a2907be554a9e95b9f763dd4c2e7c",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-09T23:00:00"
-  },
-  {
-   "id": 11525,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "BitGo luncurkan layanan keamanan berbasis AI",
-   "x": "BitGo meluncurkan layanan keamanan terkelola yang dibantu AI untuk bisnis, termasuk di sektor aset kripto. Layanan ini menawarkan tinjauan kode dan infrastruktur.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Screenshot-2026-12-10-at-12.55.39.png",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-10T13:01:19"
   },
   {
    "id": 11475,
@@ -68,24 +40,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/cardano-faces-an-infrastructure-shakeup-as-blockfrost-prepares-to-shut-down-its-api",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/blockfrost-api-migration.webp",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-09T22:40:48"
   },
   {
-   "id": 11405,
+   "id": 11525,
    "k": "web3",
    "cat": "Web3",
-   "t": "Testnet pasca-kuantum Ethereum berjalan lancar 18 jam setelah peluncuran",
-   "x": "Pengembang menguji kemampuan jaringan Ethereum dalam menangani tanda tangan validator yang tahan kuantum. Pengujian ini penting untuk memastikan finalisasi blok tidak melambat.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg",
-   "a": "3 hari lalu",
+   "t": "BitGo luncurkan layanan keamanan berbasis AI",
+   "x": "BitGo meluncurkan layanan keamanan terkelola yang dibantu AI untuk bisnis, termasuk di sektor aset kripto. Layanan ini menawarkan tinjauan kode dan infrastruktur.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Screenshot-2026-12-10-at-12.55.39.png",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-09T05:44:07"
+   "published_at": "2026-12-10T13:01:19"
   },
   {
    "id": 11539,
@@ -96,7 +68,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/anthropics-internal-ai-model-tried-to-hide-its-reasoning-from-human-staff-using-a-made-up-language",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/anthropic-reasoning-observation.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-10T15:30:43"
