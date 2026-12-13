@@ -1,5 +1,5 @@
 {
- "total": 17,
+ "total": 15,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/texas-beli-emas-batangan-central-bank-negara-bagian",
    "img": "https://assets.beincrypto.com/img/0tc_1jnKYKPaMGZNyjy9bTMwQpQ=/smart/bf5cb01cd3574350a95732de951d29be",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-12T05:50:06"
@@ -116,20 +116,6 @@
    "published_at": "2026-12-10T20:00:00"
   },
   {
-   "id": 11453,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Broadridge uji coba tokenisasi saham untuk karyawan",
-   "x": "Perusahaan teknologi finansial Broadridge menguji coba tokenisasi saham bagi karyawan. Inisiatif ini memungkinkan karyawan menokenisasi saham tanpa kehilangan hak kepemilikan atau suara.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DY01QBD4053BWFQYEZNRVJ/hi-how-ondo-finance-plans-to-bring-tokenized-us-stocks-to-solana-4.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-09T23:10:25"
-  },
-  {
    "id": 11591,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -138,7 +124,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/FDIC.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-11T09:10:43"
@@ -166,7 +152,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/截圖-2026-12-11-下午4.20.03-scaled.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-11T09:01:13"
@@ -200,34 +186,6 @@
    "published_at": "2026-12-10T14:00:00"
   },
   {
-   "id": 11488,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Peter Schiff Ungkap Alasan Harga Emas dan Perak Naik meski The Fed Paling Hawkish",
-   "x": "Emas dan perak naik setelah kenaikan suku bunga The Fed yang hawkish. Peter Schiff mengatakan para trader bertaruh pada pembalikan arah The Fed yang akan datang.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/peter-schiff-emas-perak-hawkish-the-fed",
-   "img": "https://assets.beincrypto.com/img/E0HDdtEYsiGuJqsPk2xSri6mP18=/smart/197b2d76561b48a39329ef374e49da9e",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-09T22:03:21"
-  },
-  {
-   "id": 11527,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Securitize gandeng Finstreet, Hanwha perluas tokenisasi di Timur Tengah dan Asia",
-   "x": "Kemitraan ini akan menjajaki kanal distribusi baru untuk produk investasi ter-tokenisasi di Timur Tengah dan Asia. Langkah ini memperluas jangkauan aset digital di pasar global.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Abu-Dhabi-getty-crop-scaled.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-10T11:02:06"
-  },
-  {
    "id": 11645,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -240,6 +198,20 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-11T19:42:01"
+  },
+  {
+   "id": 11527,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Securitize gandeng Finstreet, Hanwha perluas tokenisasi di Timur Tengah dan Asia",
+   "x": "Kemitraan ini akan menjajaki kanal distribusi baru untuk produk investasi ter-tokenisasi di Timur Tengah dan Asia. Langkah ini memperluas jangkauan aset digital di pasar global.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Abu-Dhabi-getty-crop-scaled.png",
+   "a": "3 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-10T11:02:06"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "total": 5,
+ "total": 3,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,52 +12,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-11T11:08:00"
-  },
-  {
-   "id": 11487,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Privasi Kripto Anda Bisa Dikenai Denda €375,000 dan Penjara 5 Tahun di Bawah RUU Baru Prancis",
-   "x": "RUU privasi kripto Prancis akan memenjarakan pengguna privacy coin dan mixer selama 5 tahun serta mewajibkan pengungkapan wallet untuk jumlah di atas €50.000.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/perancis-kripto-privacy-bill-penjara-denda",
-   "img": "https://assets.beincrypto.com/img/nbReYq1Q3zcqnOzUCN_YB2dv7Kk=/smart/ee9a2907be554a9e95b9f763dd4c2e7c",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-09T23:00:00"
-  },
-  {
-   "id": 11475,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Cardano hadapi perombakan infrastruktur karena Blockfrost tutup API",
-   "x": "Penyedia infrastruktur API Cardano, Blockfrost, akan menutup layanannya. Hal ini memaksa pengembang mencari alternatif baru untuk mengakses data jaringan.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/cardano-faces-an-infrastructure-shakeup-as-blockfrost-prepares-to-shut-down-its-api",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/blockfrost-api-migration.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-09T22:40:48"
-  },
-  {
-   "id": 11525,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "BitGo luncurkan layanan keamanan berbasis AI",
-   "x": "BitGo meluncurkan layanan keamanan terkelola yang dibantu AI untuk bisnis, termasuk di sektor aset kripto. Layanan ini menawarkan tinjauan kode dan infrastruktur.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Screenshot-2026-12-10-at-12.55.39.png",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-10T13:01:19"
+   "published_at": "2026-12-11T11:08:00"
   },
   {
    "id": 11539,
@@ -72,6 +30,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-10T15:30:43"
+  },
+  {
+   "id": 11525,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "BitGo luncurkan layanan keamanan berbasis AI",
+   "x": "BitGo meluncurkan layanan keamanan terkelola yang dibantu AI untuk bisnis, termasuk di sektor aset kripto. Layanan ini menawarkan tinjauan kode dan infrastruktur.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Screenshot-2026-12-10-at-12.55.39.png",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-10T13:01:19"
   }
  ]
 }
