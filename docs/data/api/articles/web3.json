@@ -1,21 +1,63 @@
 {
- "total": 1,
+ "total": 4,
  "limit": 60,
  "offset": 0,
  "articles": [
   {
-   "id": 11570,
+   "id": 11762,
    "k": "web3",
    "cat": "Web3",
-   "t": "Proposal THORChain tawarkan cara tolak dana ilegal ke node",
-   "x": "Operator node THORChain dapat menyaring dana terkait aktivitas ilegal tanpa mengubah aturan konsensus. Namun, tindakan ini berpotensi mengurangi imbal hasil mereka.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg",
-   "a": "2 hari lalu",
+   "t": "Joe Lubin: Segera 'Bicara dengan MetaMask Anda' karena AI jadi UI Kripto",
+   "x": "CEO MetaMask memprediksi kecerdasan buatan (AI) akan mempermudah adopsi kripto bagi miliaran pengguna baru. AI akan menjadi antarmuka utama untuk berinteraksi dengan dompet kripto.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/12/joe-lubin-consensys-decrypt-style-gID_7.jpg",
+   "a": "59 menit lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-11T11:08:00"
+   "published_at": "2026-12-14T17:21:18"
+  },
+  {
+   "id": 11742,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Hampir 6% suplai Kaspa masuk dompet tunggal pasca peringatan keamanan Ledger",
+   "x": "Sebagian besar suplai Kaspa dipindahkan ke satu dompet pemulihan setelah peringatan keamanan dari Ledger. Penyebab pasti pemindahan dana ini masih belum terverifikasi.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/nearly-6-of-kaspas-circulating-supply-moved-into-a-single-recovery-wallet-after-ledgers-security-warning",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/kaspa-custody-return-question.webp",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-14T15:00:47"
+  },
+  {
+   "id": 11723,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Vitalik Buterin usulkan jendela 2 hari untuk batalkan transfer kripto",
+   "x": "Vitalik Buterin mengusulkan model dompet yang memungkinkan pengguna membatalkan transfer hingga dua hari. Tujuannya untuk meningkatkan perlindungan dari penipuan, melebihi sistem perbankan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg",
+   "a": "6 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-14T11:49:54"
+  },
+  {
+   "id": 11776,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "XRP uji coba dua sistem keamanan baru hadapi ancaman komputer kuantum",
+   "x": "XRP Ledger berhasil menguji dua algoritma baru yang tahan terhadap serangan komputer kuantum. Namun, penerapan teknologi ini diprediksi akan menghadirkan tantangan baru bagi infrastruktur blockchain.",
+   "w": "Blockchainmedia.id",
+   "url": "https://blockchainmedia.id/xrp-makin-serius-hadapi-ancaman-komputer-kuantum-dua-sistem-keamanan-baru-berhasil-diuji",
+   "img": null,
+   "a": "15 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-14T03:00:59"
   }
  ]
 }

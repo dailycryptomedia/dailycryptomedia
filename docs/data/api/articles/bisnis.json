@@ -1,5 +1,5 @@
 {
- "total": 6,
+ "total": 4,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/spacex-starship-booster-florida-ipo-risiko",
    "img": "https://assets.beincrypto.com/img/yv5ArEMYS060q28jCqBN_FnRk4A=/smart/266df16cf1b24c0db5d31981d9cbc2c9",
-   "a": "6 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-13T20:30:48"
@@ -32,34 +32,6 @@
    "published_at": "2026-12-12T02:30:57"
   },
   {
-   "id": 11601,
-   "k": "bisnis",
-   "cat": "Bisnis",
-   "t": "Uniswap usulkan kenaikan biaya 150% tanpa jaminan manfaat burn UNI",
-   "x": "Proposal baru di Uniswap mengusulkan kenaikan biaya transaksi yang signifikan. Perubahan ini akan berdampak langsung pada pengguna dan belum jelas manfaatnya bagi token UNI.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/uniswap-votes-on-a-150-fee-hike-with-uncertain-benefits-for-uni-burns",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/uniswap-selective-swap-toll.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-11T09:10:48"
-  },
-  {
-   "id": 11620,
-   "k": "bisnis",
-   "cat": "Bisnis",
-   "t": "Mesh ekspansi ke Brazil akuisisi Aurex, manfaatkan jaringan pembayaran Pix",
-   "x": "Penyedia pembayaran kripto AS, Mesh, mengakuisisi Aurex di Brazil untuk memanfaatkan jaringan pembayaran Pix. Langkah ini bertujuan memfasilitasi transfer lintas batas dan pembayaran pedagang, menunjukkan ekspansi layanan kripto di pasar Amerika Latin.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-11T21:32:38"
-  },
-  {
    "id": 11632,
    "k": "bisnis",
    "cat": "Bisnis",
@@ -74,18 +46,18 @@
    "published_at": "2026-12-12T00:40:40"
   },
   {
-   "id": 11605,
+   "id": 11620,
    "k": "bisnis",
    "cat": "Bisnis",
-   "t": "Chainflip butuh Rp56 Miliar dari swap untuk tutup rugi peretasan Rp197 Miliar",
-   "x": "Chainflip masih menjeda protokolnya setelah peretasan senilai US$12,6 juta. Platform ini perlu memproses swap senilai US$3,6 miliar untuk menutupi kerugian tersebut.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/chainflip-swapkit-bypass.webp",
-   "a": "3 hari lalu",
+   "t": "Mesh ekspansi ke Brazil akuisisi Aurex, manfaatkan jaringan pembayaran Pix",
+   "x": "Penyedia pembayaran kripto AS, Mesh, mengakuisisi Aurex di Brazil untuk memanfaatkan jaringan pembayaran Pix. Langkah ini bertujuan memfasilitasi transfer lintas batas dan pembayaran pedagang, menunjukkan ekspansi layanan kripto di pasar Amerika Latin.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-11T01:50:54"
+   "published_at": "2026-12-11T21:32:38"
   }
  ]
 }
