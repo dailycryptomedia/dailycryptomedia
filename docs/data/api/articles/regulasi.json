@@ -1,5 +1,5 @@
 {
- "total": 14,
+ "total": 7,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/bill-gates-mingguan-serangan-siber-ai-kongres",
    "img": "https://assets.beincrypto.com/img/q0tNkd8v6pu0kU5JhL-9gLlIeoQ=/smart/219124e48374478384d3c16bf862f999",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-11T15:00:00"
@@ -46,20 +46,6 @@
    "published_at": "2026-12-11T10:02:35"
   },
   {
-   "id": 11545,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "RUU Senator Bitcoin atasi ancaman perpecahan kuantum Bitcoin",
-   "x": "Senator Cynthia Lummis mengusulkan regulasi untuk mencegah satu manajer investasi menentukan aset yang diterima pemegang ETF jika Bitcoin terpecah akibat serangan kuantum. RUU ini krusial untuk stabilitas ekosistem aset digital di era komputasi kuantum.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/cynthia-lummis-decrypt-style-scaled-gID_7.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-10T18:36:04"
-  },
-  {
    "id": 11678,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -74,34 +60,6 @@
    "published_at": "2026-12-12T09:00:00"
   },
   {
-   "id": 11524,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Regulasi Kripto Dijelaskan",
-   "x": "Penjelasan dasar mengenai regulasi aset digital mencakup klasifikasi aset, uji Howey, bursa, stablecoin, DeFi, NFT, hingga pajak dan kepatuhan. Pemahaman ini krusial bagi investor Indonesia untuk menavigasi lanskap hukum yang berkembang.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/cover-16x9-1.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-10T13:26:20"
-  },
-  {
-   "id": 11556,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Stablecoin Dollar Menang Survei Uni Eropa, tapi Aturan MiCA Tetap Menekan USDC",
-   "x": "Stablecoin menempati posisi teratas dalam survei MiCA Uni Eropa, namun aturan cadangan deposito bank masih menekan USDC milik Circle di Eropa.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/dolar-stablecoin-survei-uni-eropa-mica-usdc",
-   "img": "https://assets.beincrypto.com/img/X2obJ6KvmbaPbCBszmuA-jvfzsk=/smart/d760358fb22747459f3b26e92dd76292",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-10T21:00:00"
-  },
-  {
    "id": 11673,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -110,7 +68,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/24-hour-stock-trading-hidden-costs",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stock-wallet-burden.webp",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-12T17:30:15"
@@ -124,24 +82,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KF71D7KJH7H7Z2Z1NBGBF4/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth.png",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-11T21:52:25"
-  },
-  {
-   "id": 11547,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "CEO Anthropic mengakui menyetujui pembajakan buku, klaim penerbit dalam gugatan $3 miliar",
-   "x": "Penerbit musik menuduh CEO Anthropic menyetujui pengunduhan materi bajakan yang berisi komposisi musik berhak cipta. Gugatan ini menyoroti isu pelanggaran hak cipta dalam pengembangan kecerdasan buatan.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/03/decrypt-style-anthropic-dario-amodei-gID_7.png",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-10T17:06:15"
+   "published_at": "2026-12-11T21:52:25"
   },
   {
    "id": 11653,
@@ -152,52 +96,10 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/mahkamah-agung-soroti-jejak-transaksi-kripto-sebagai-bukti-di-pengadilan",
    "img": null,
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-12T02:00:27"
-  },
-  {
-   "id": 11530,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Hong Kong loloskan keringanan pajak kripto untuk dana pribadi",
-   "x": "Hong Kong memperluas pengecualian pajak yang ada untuk dana kelayakan dan kantor keluarga. Insentif ini berlaku untuk keuntungan dari investasi kripto yang memenuhi syarat.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/hong-kong-getty-crop-landscape.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-10T09:37:13"
-  },
-  {
-   "id": 11564,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "BeInCrypto Jadi Mitra Media Utama Global untuk VI3NNA Congress 2027",
-   "x": "BeInCrypto telah dinobatkan sebagai Global Main Media Partner untuk VI3NNA Congress 2027. Kongres khusus undangan ini akan berlangsung pada 13–14 Mei 2027 di MuseumsQuartier Vienna, dan kami akan membawa NewsDesk selama…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/beincrypto-ditunjuk-sebagai-global-main-media-partner-untuk-kongres-vi3nna-2027",
-   "img": "https://assets.beincrypto.com/img/HCwUwGdyL-iDIKJS0jMFIsUT3ws=/smart/01fa427fe46f464b863b1df65e3a2612",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-10T13:53:23"
-  },
-  {
-   "id": 11509,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "RUU AS targetkan akses anonim ke alat peretasan AI asing",
-   "x": "Sebuah rancangan undang-undang bipartisan di AS akan mewajibkan platform seperti GitHub untuk mengidentifikasi pengguna yang mengakses alat AI tertentu yang dikembangkan oleh negara lawan. Ini merupakan upaya untuk mengendalikan penyalahgunaan teknologi AI.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FW5BGW2PBXQ0QP5WJD0RRR/hi-us-senate-infrastructure-bill-doom-and-gloom-for-crypto-2.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-10T12:06:40"
   }
  ]
 }
