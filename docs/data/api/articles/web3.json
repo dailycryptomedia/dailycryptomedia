@@ -1,5 +1,5 @@
 {
- "total": 4,
+ "total": 5,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/12/joe-lubin-consensys-decrypt-style-gID_7.jpg",
-   "a": "59 menit lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T17:21:18"
@@ -26,7 +26,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/nearly-6-of-kaspas-circulating-supply-moved-into-a-single-recovery-wallet-after-ledgers-security-warning",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/kaspa-custody-return-question.webp",
-   "a": "3 jam lalu",
+   "a": "23 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T15:00:47"
@@ -40,7 +40,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9T3PQVVXBW1R2DCVTM6Z7R1/vitalik-portrait-crypto-002.jpg",
-   "a": "6 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T11:49:54"
@@ -54,10 +54,24 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/xrp-makin-serius-hadapi-ancaman-komputer-kuantum-dua-sistem-keamanan-baru-berhasil-diuji",
    "img": null,
-   "a": "15 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T03:00:59"
+  },
+  {
+   "id": 11784,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Peretas kripto pecahkan rekor pencurian dengan $9,6 miliar pada 2026",
+   "x": "Kerugian keamanan aset kripto melonjak 149% pada 2026, dengan peretasan Binance menyumbang dua pertiga kerugian akibat lonjakan kompromi dompet. Insiden ini menyoroti meningkatnya risiko keamanan di ekosistem aset digital.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T09:48:27"
   }
  ]
 }

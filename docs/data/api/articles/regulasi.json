@@ -1,5 +1,5 @@
 {
- "total": 7,
+ "total": 9,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,10 +12,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/peter-schiff-keluarkan-uang-anda-dari-utang-41-triliun",
    "img": "https://assets.beincrypto.com/img/sgSw0bbIiQNJNPHYg6cIE5TmOGo=/smart/2f1dbca5623f4bbf8b62e8a1e2a6c36f",
-   "a": "2 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-14T15:30:00"
+  },
+  {
+   "id": 11783,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Regulator Uni Eropa imbau pengguna kripto hindari penyedia tak berizin",
+   "x": "Regulator Uni Eropa mengingatkan pengguna kripto untuk memverifikasi izin penyedia layanan mereka berdasarkan regulasi MiCA. Hal ini penting untuk memastikan perlindungan hukum.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T10:57:55"
   },
   {
    "id": 11730,
@@ -26,7 +40,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1425145931-scaled.jpg",
-   "a": "2 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T16:06:08"
@@ -40,7 +54,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/ojk-siapkan-stablecoin-rupiah-sebagai-alat-transaksi-targetkan-awal-2027",
    "img": null,
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-12T09:00:00"
@@ -60,20 +74,6 @@
    "published_at": "2026-12-12T17:30:15"
   },
   {
-   "id": 11619,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Anggota parlemen AS berupaya blokir kerangka pasar prediksi CFTC",
-   "x": "Seorang anggota parlemen AS mengajukan mosi untuk membatalkan aturan kontrak prediksi Komisi Perdagangan Berjangka Komoditas AS. Langkah ini menimbulkan pertanyaan tentang regulasi pasar derivatif kripto.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KF71D7KJH7H7Z2Z1NBGBF4/hi-when-prediction-markets-go-wrong-who-decides-what-counts-as-the-truth.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-11T21:52:25"
-  },
-  {
    "id": 11758,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -82,24 +82,52 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/2026-mimpi-buruk-kenaikan-suku-bunga-bank-sentral-konsumen",
    "img": "https://assets.beincrypto.com/img/zmVFCjO6r4Rd708TtrF2rH-mPnc=/smart/41fd2ed8fb0c418c998a6ef9f3b16386",
-   "a": "6 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-14T11:49:17"
   },
   {
-   "id": 11653,
+   "id": 11789,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Mahkamah Agung soroti jejak transaksi kripto sebagai bukti pengadilan",
-   "x": "Mahkamah Agung RI kini mempertimbangkan jejak transaksi blockchain sebagai bukti sah dalam persidangan. Hal ini juga mencakup mekanisme pengembalian aset kripto kepada korban.",
-   "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/mahkamah-agung-soroti-jejak-transaksi-kripto-sebagai-bukti-di-pengadilan",
-   "img": null,
-   "a": "2 hari lalu",
+   "t": "Pengadilan Massachusetts Tolak Kontrak Olahraga Kalshi",
+   "x": "Pengadilan tertinggi Massachusetts menolak kontrak olahraga yang ditawarkan Kalshi. Keputusan ini muncul di tengah meningkatnya pengawasan terhadap pasar prediksi terkait perlindungan konsumen.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-12T02:00:27"
+   "published_at": "2026-12-14T22:29:25"
+  },
+  {
+   "id": 11802,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Bitcoin meluncur ke $44.000 di tengah aksi jual ekuitas",
+   "x": "Bitcoin jatuh ke level terendah dalam sembilan hari saat aksi jual melanda ekuitas AS dan Asia akibat ketidakpastian makroekonomi. Penurunan ini mencerminkan korelasi pasar aset digital dengan pasar keuangan tradisional.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1403389740-scaled.jpg",
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T08:38:32"
+  },
+  {
+   "id": 11806,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "OCC Buka Jendela Lisensi Stablecoin Jelang GENIUS Act",
+   "x": "Kantor Pengawas Mata Uang (OCC) mendesak penerbit stablecoin untuk segera mengajukan lisensi federal dalam beberapa minggu ke depan. Langkah ini dilakukan menjelang tenggat waktu regulasi GENIUS Act.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2263704737-594x594-1-1.jpg",
+   "a": "17 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-14T20:32:08"
   }
  ]
 }
