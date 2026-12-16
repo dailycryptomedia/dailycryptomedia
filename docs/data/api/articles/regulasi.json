@@ -1,5 +1,5 @@
 {
- "total": 9,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/peter-schiff-keluarkan-uang-anda-dari-utang-41-triliun",
    "img": "https://assets.beincrypto.com/img/sgSw0bbIiQNJNPHYg6cIE5TmOGo=/smart/2f1dbca5623f4bbf8b62e8a1e2a6c36f",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-14T15:30:00"
@@ -26,7 +26,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg",
-   "a": "3 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T10:57:55"
@@ -40,38 +40,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1425145931-scaled.jpg",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T16:06:08"
   },
   {
-   "id": 11678,
+   "id": 11904,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "OJK siapkan stablecoin Rupiah sebagai alat transaksi, targetkan awal 2027",
-   "x": "Otoritas Jasa Keuangan (OJK) berencana meluncurkan stablecoin Rupiah sebagai alat transaksi pada awal 2027. Inisiatif ini berpotensi membuka era baru transaksi berbasis blockchain di Indonesia.",
-   "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/ojk-siapkan-stablecoin-rupiah-sebagai-alat-transaksi-targetkan-awal-2027",
-   "img": null,
-   "a": "3 hari lalu",
+   "t": "SEC buka jalan WisdomTree terbitkan ETF di blockchain",
+   "x": "Komisi Sekuritas dan Bursa AS (SEC) mengizinkan penerbitan saham ETF secara tokenisasi di blockchain. Ini memungkinkan konversi saham konvensional dan tokenisasi secara satu-satu, membuka potensi baru bagi aset digital.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-03-gID_7.png",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-12T09:00:00"
-  },
-  {
-   "id": 11673,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Pembatasan SEC bisa membuat perdagangan saham blockchain lebih mahal",
-   "x": "Regulasi yang diterapkan oleh Komisi Sekuritas dan Bursa Amerika Serikat (SEC) berpotensi meningkatkan biaya perdagangan saham yang memanfaatkan teknologi blockchain. Hal ini dapat menghambat adopsi inovasi dalam pasar modal.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/24-hour-stock-trading-hidden-costs",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stock-wallet-burden.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-12T17:30:15"
+   "published_at": "2026-12-15T18:46:03"
   },
   {
    "id": 11758,
@@ -96,10 +82,38 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg",
-   "a": "15 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T22:29:25"
+  },
+  {
+   "id": 11862,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Pengadilan AS Jadwalkan Sidang 8 Januari untuk Mosi Akuital Pengembang Tornado Cash",
+   "x": "Pengadilan Amerika Serikat akan menggelar sidang pada 8 Januari untuk mosi akuital Roman Storm. Juri sebelumnya menyatakan Storm bersalah atas konspirasi pengoperasian bisnis pengiriman uang tanpa izin.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/storm-1920-1080.png",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T04:23:00"
+  },
+  {
+   "id": 11863,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Kalshi sepakat bayar $150.000 untuk selesaikan gugatan Michigan",
+   "x": "Kalshi mencapai penyelesaian dengan negara bagian Michigan terkait gugatan contempt. Platform ini dituduh melanggar perintah pengadilan terkait penawaran produk keuangan.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302401418-scaled.jpg",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T03:49:09"
   },
   {
    "id": 11802,
@@ -110,7 +124,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1403389740-scaled.jpg",
-   "a": "5 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T08:38:32"
@@ -124,10 +138,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2263704737-594x594-1-1.jpg",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T20:32:08"
+  },
+  {
+   "id": 11867,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "SEC beri surat tanpa tindakan untuk ETF tokenisasi WisdomTree",
+   "x": "Komisi Sekuritas dan Bursa AS (SEC) menyatakan tidak akan mengambil tindakan terhadap WisdomTree terkait operasional ETF tokenisasi mereka. Ini membuka jalan bagi produk investasi baru yang menggabungkan aset tradisional dan token.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2261265088-594x594-1.jpg",
+   "a": "13 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T17:37:29"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "total": 12,
+ "total": 15,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/kerugian-hack-crypto-rekor-2026-ahli-keamanan",
    "img": "https://assets.beincrypto.com/img/tk9YCOAOCKkN-LD9U6PeBg709e8=/smart/ac5f8d44c5fd4a5eb23140fbd317e093",
-   "a": "1 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-15T12:51:55"
@@ -26,7 +26,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T17:06:54"
@@ -40,7 +40,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/peretasan-kripto-di-dymension-786-akun-terkuras-hanya-dalam-84-detik",
    "img": null,
-   "a": "1 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T12:30:57"
@@ -54,7 +54,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-84266564-scaled.jpg",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T17:01:39"
@@ -68,24 +68,38 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/hylo-linked-vault-pause.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-13T15:15:58"
   },
   {
-   "id": 11685,
+   "id": 11856,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Sebuah Perusahaan yang Memegang US$18,5 Juta Investasi Nasabah Mendadak Alami Krisis Likuiditas",
-   "x": "Aplikasi crypto Bamboo membekukan investasi pelanggan senilai $18,5 juta. Sebanyak 10.579 penggunanya tidak memiliki hak kepemilikan dan kini dikategorikan sebagai kreditur tanpa jaminan.",
+   "t": "Ethereum uji coba penarikan staking lebih cepat, $2 miliar ETH menunggu",
+   "x": "Pembaruan Glamsterdam berpotensi meningkatkan kapasitas penarikan harian lebih dari lima kali lipat. Analis sedang mengevaluasi dampak potensialnya terhadap harga Ether.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XBHTBG27V5J82PSB79CA0S/hi-ethereums-fusaka-upgrade-set-for-november-what-you-need-to-know.jpg",
+   "a": "11 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T19:10:43"
+  },
+  {
+   "id": 11888,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Staker Ethereum Hadapi Waktu Tunggu Penarikan 26 Hari, dan Solusi Tidak Akan Datang Tepat Waktu",
+   "x": "Proses keluar staking Ethereum yang lebih cepat sepertinya akan datang terlambat untuk 1,44 juta ETH yang kini masih mengantre. Para pengembang mulai menguji upgrade ini pada hari Selasa, namun mereka menargetkan…",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/aplikasi-kripto-bamboo-membekukan-investasi-pelanggan",
-   "img": "https://assets.beincrypto.com/img/ekFNW9_umw4Cz__r2ZOYJoVd8Rk=/smart/775a6c80d10e4436b112c174cc48c3bd",
-   "a": "2 hari lalu",
+   "url": "https://id.beincrypto.com/antrian-keluar-staking-ethereum-eip-8061",
+   "img": "https://assets.beincrypto.com/img/RxJYG3JDS1-rmyo3tPpjTF4Y4Rg=/smart/85ede9cb0f7f4196aed1d3855cdaf1a2",
+   "a": "4 jam lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-13T06:27:22"
+   "published_at": "2026-12-16T02:26:49"
   },
   {
    "id": 11836,
@@ -96,7 +110,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/sindikat-internasional-bobol-fintech-di-indonesia-dana-curian-diduga-dialihkan-ke-kripto",
    "img": null,
-   "a": "11 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T02:30:36"
@@ -110,10 +124,52 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238606977-scaled.jpg",
-   "a": "2 jam lalu",
+   "a": "19 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T12:03:46"
+  },
+  {
+   "id": 11878,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Ethereum hadapi potensi kelebihan pasokan $2 miliar seiring lonjakan penarikan staking",
+   "x": "Jumlah ETH yang menunggu untuk ditarik dari staking kini empat kali lipat lebih besar dari yang masuk, menambah waktu tunggu penarikan hampir enam hari. Fenomena ini menimbulkan kekhawatiran potensi kelebihan pasokan di pasar.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/ethereum-faces-a-potential-2-billion-supply-overhang-as-staking-withdrawals-surge-nearly-40-fold",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-exit-ticket-backlog.webp",
+   "a": "11 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T19:40:16"
+  },
+  {
+   "id": 11685,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Sebuah Perusahaan yang Memegang US$18,5 Juta Investasi Nasabah Mendadak Alami Krisis Likuiditas",
+   "x": "Aplikasi crypto Bamboo membekukan investasi pelanggan senilai $18,5 juta. Sebanyak 10.579 penggunanya tidak memiliki hak kepemilikan dan kini dikategorikan sebagai kreditur tanpa jaminan.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/aplikasi-kripto-bamboo-membekukan-investasi-pelanggan",
+   "img": "https://assets.beincrypto.com/img/ekFNW9_umw4Cz__r2ZOYJoVd8Rk=/smart/775a6c80d10e4436b112c174cc48c3bd",
+   "a": "3 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-13T06:27:22"
+  },
+  {
+   "id": 11800,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Zama Perluas Jaringan ke BNB Chain, Targetkan Mainnet 2027",
+   "x": "Zama meluncurkan protokol kerahasiaannya di testnet BNB Smart Chain sebelum peluncuran mainnet pada 2027. Ekspansi ini bertujuan untuk memperluas penggunaan token rahasia di luar Ethereum.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2122332814.jpg",
+   "a": "20 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T11:05:02"
   },
   {
    "id": 11717,
@@ -130,34 +186,6 @@
    "published_at": "2026-12-13T11:30:00"
   },
   {
-   "id": 11800,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Zama Perluas Jaringan ke BNB Chain, Targetkan Mainnet 2027",
-   "x": "Zama meluncurkan protokol kerahasiaannya di testnet BNB Smart Chain sebelum peluncuran mainnet pada 2027. Ekspansi ini bertujuan untuk memperluas penggunaan token rahasia di luar Ethereum.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2122332814.jpg",
-   "a": "3 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-15T11:05:02"
-  },
-  {
-   "id": 11667,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Peretas curi $5,2 juta dari protokol Solana Hylo dalam 12 detik",
-   "x": "Sebuah protokol di jaringan Solana, Hylo, menjadi korban peretasan yang mengakibatkan kerugian jutaan dolar hanya dalam hitungan detik. Pelaku peretasan bahkan sempat meninggalkan pesan ejekan di blockchain.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/de-an-sun-ItMMYe6t5BQ-unsplash-scaled.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-12T16:12:33"
-  },
-  {
    "id": 11736,
    "k": "defi",
    "cat": "DeFi",
@@ -170,6 +198,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T08:18:02"
+  },
+  {
+   "id": 11868,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Coinbase percepat peningkatan brankas pasca-kuantum, kriptografer sebut 'semua orang siaga'",
+   "x": "Coinbase mempercepat migrasi sistem ke teknologi brankas tahan komputasi kuantum menyusul kekhawatiran ancaman dari perkembangan komputasi kuantum. Langkah ini krusial untuk keamanan aset digital di masa depan.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2013218538-scaled.jpg",
+   "a": "14 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T16:39:55"
   }
  ]
 }

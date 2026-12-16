@@ -1,21 +1,49 @@
 {
- "total": 4,
+ "total": 7,
  "limit": 60,
  "offset": 0,
  "articles": [
   {
-   "id": 11825,
+   "id": 11884,
    "k": "bisnis",
    "cat": "Bisnis",
-   "t": "Apakah Reli IPO AI Mulai Mereda? OpenAI dan DeepSeek Akan Mengujinya pada 2027",
-   "x": "OpenAI mulai bekerja sama dengan agensi iklan dari Cina untuk meningkatkan pendapatan sebelum rencana listing pada tahun 2027, seperti dilaporkan oleh Bloomberg. Namun, investor publik kini membayar lebih rendah untuk…",
+   "t": "Apa Arti Level Terendah Bagian Pekerja dalam 79 Tahun untuk Cerita Produktivitas AI",
+   "x": "Kecerdasan buatan (AI) membantu beberapa perusahaan di AS mendapatkan hasil lebih banyak di setiap jam kerja. Tapi, pekerja justru menerima bagian dari output AS yang terendah dalam sejarah, sementara laba perusahaan…",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/openai-ipo-investor-ai-yang-berhati-hati",
-   "img": "https://assets.beincrypto.com/img/a4ccy9lKVPvl4ZX5LhdW5VWKO7I=/smart/52b5a705be4d4c45ab8d5ce6d53255e3",
-   "a": "5 jam lalu",
+   "url": "https://id.beincrypto.com/ai-produktivitas-porsi-tenaga-kerja-rekor-terendah",
+   "img": "https://assets.beincrypto.com/img/j8Mfwe8UFgJL_1fRQ777T0akkPE=/smart/aa442ed78adf43d3832fc7f59d79a29b",
+   "a": "2 jam lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-15T08:29:13"
+   "published_at": "2026-12-16T05:00:00"
+  },
+  {
+   "id": 11854,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Proposal Aave ingin batasi pinjaman token karena risiko lebih besar dari pendapatan",
+   "x": "Penasihat risiko Aave mengusulkan penghentian pinjaman empat token, termasuk LINK dan GNO. Langkah ini bertujuan membatasi eksposur terhadap utang macet akibat risiko yang dinilai lebih besar daripada potensi pendapatan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg",
+   "a": "9 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T21:10:26"
+  },
+  {
+   "id": 11903,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Saham Anthropic melonjak setelah raih kesepakatan pusat data Australia $1,9 miliar",
+   "x": "Saham Anthropic mencapai rekor tertinggi baru setelah mengamankan sewa 15 tahun di Sydney. Kesepakatan ini didorong oleh prediksi Wall Street yang bullish dan meningkatnya permintaan komputasi.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png",
+   "a": "11 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T19:16:03"
   },
   {
    "id": 11838,
@@ -26,10 +54,24 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/token-kripto-ini-meroket-82-persen-ternyata-punya-mekanisme-burning-unik",
    "img": null,
-   "a": "12 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T01:45:01"
+  },
+  {
+   "id": 11825,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Apakah Reli IPO AI Mulai Mereda? OpenAI dan DeepSeek Akan Mengujinya pada 2027",
+   "x": "OpenAI mulai bekerja sama dengan agensi iklan dari Cina untuk meningkatkan pendapatan sebelum rencana listing pada tahun 2027, seperti dilaporkan oleh Bloomberg. Namun, investor publik kini membayar lebih rendah untuk…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/openai-ipo-investor-ai-yang-berhati-hati",
+   "img": "https://assets.beincrypto.com/img/a4ccy9lKVPvl4ZX5LhdW5VWKO7I=/smart/52b5a705be4d4c45ab8d5ce6d53255e3",
+   "a": "22 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-15T08:29:13"
   },
   {
    "id": 11707,
@@ -40,7 +82,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/spacex-starship-booster-florida-ipo-risiko",
    "img": "https://assets.beincrypto.com/img/yv5ArEMYS060q28jCqBN_FnRk4A=/smart/266df16cf1b24c0db5d31981d9cbc2c9",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-13T20:30:48"
@@ -54,7 +96,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/oracle-laba-q2-ekspor-aturan-backlog",
    "img": "https://assets.beincrypto.com/img/MjwGE1IKA1dMUQ6UzrHC7fx2OAw=/smart/49254e6adc794464b2e853209ee20b9b",
-   "a": "7 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-15T06:42:44"
