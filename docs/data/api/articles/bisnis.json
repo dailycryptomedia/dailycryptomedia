@@ -1,5 +1,5 @@
 {
- "total": 6,
+ "total": 8,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -18,6 +18,34 @@
    "published_at": "2026-12-16T05:00:00"
   },
   {
+   "id": 12047,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Induk Kraken Luncurkan Cara Baru Beli Saham Perusahaan Swasta Sebelum IPO",
+   "x": "Perusahaan induk bursa kripto Kraken meluncurkan tokenisasi aset swasta untuk investor global. Inisiatif ini memungkinkan partisipasi dalam putaran pendanaan pra-IPO perusahaan.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg",
+   "a": "1 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T17:06:05"
+  },
+  {
+   "id": 12042,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Upaya Pemulihan Drift Gagal, Korban Peretasan $285 Juta Terima Sedikit",
+   "x": "Upaya pemulihan platform Drift gagal karena pendapatan perdagangan tidak mencukupi untuk membayar mitra. Hal ini membuat korban peretasan senilai $285 juta hanya menerima sebagian kecil dari kerugian mereka.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/drift-unfunded-commitment.webp",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T16:30:02"
+  },
+  {
    "id": 11854,
    "k": "bisnis",
    "cat": "Bisnis",
@@ -30,20 +58,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T21:10:26"
-  },
-  {
-   "id": 11903,
-   "k": "bisnis",
-   "cat": "Bisnis",
-   "t": "Saham Anthropic melonjak setelah raih kesepakatan pusat data Australia $1,9 miliar",
-   "x": "Saham Anthropic mencapai rekor tertinggi baru setelah mengamankan sewa 15 tahun di Sydney. Kesepakatan ini didorong oleh prediksi Wall Street yang bullish dan meningkatnya permintaan komputasi.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-15T19:16:03"
   },
   {
    "id": 11838,
@@ -72,6 +86,20 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-15T08:29:13"
+  },
+  {
+   "id": 11903,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Saham Anthropic melonjak setelah raih kesepakatan pusat data Australia $1,9 miliar",
+   "x": "Saham Anthropic mencapai rekor tertinggi baru setelah mengamankan sewa 15 tahun di Sydney. Kesepakatan ini didorong oleh prediksi Wall Street yang bullish dan meningkatnya permintaan komputasi.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T19:16:03"
   },
   {
    "id": 11826,

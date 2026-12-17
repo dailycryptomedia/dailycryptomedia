@@ -1,5 +1,5 @@
 {
- "total": 17,
+ "total": 14,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -18,20 +18,6 @@
    "published_at": "2026-12-15T12:51:55"
   },
   {
-   "id": 11763,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Peretas AI manfaatkan celah Microsoft untuk serang NASA",
-   "x": "Peneliti mengungkap kampanye peretasan yang dibantu kecerdasan buatan (AI) menargetkan puluhan lembaga pemerintah AS. Celah keamanan ini ditemukan setelah Microsoft merilis perbaikan.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/08/crime_hacker-gID_7.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-14T17:06:54"
-  },
-  {
    "id": 11831,
    "k": "defi",
    "cat": "DeFi",
@@ -46,18 +32,18 @@
    "published_at": "2026-12-15T12:30:57"
   },
   {
-   "id": 11729,
+   "id": 11929,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Pejabat The Fed: Kripto 'tidak punya kasus penggunaan nyata' dibanding AI",
-   "x": "Pejabat The Fed Neel Kashkari membandingkan minimnya kegunaan kripto dengan potensi besar AI. Pernyataan ini muncul sehari setelah pejabat The Fed lainnya membahas DeFi.",
+   "t": "Initia alami peretasan $3,5 juta, serangan ketiga dalam dua bulan",
+   "x": "Protokol Initia kembali menjadi korban peretasan, kali ini senilai $3,5 juta. Total kerugian akibat tiga serangan sejak Oktober mencapai sekitar $6,8 juta.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-84266564-scaled.jpg",
-   "a": "2 hari lalu",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-940720432-scaled.jpg",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-14T17:01:39"
+   "published_at": "2026-12-16T16:07:03"
   },
   {
    "id": 11910,
@@ -116,18 +102,18 @@
    "published_at": "2026-12-15T02:30:36"
   },
   {
-   "id": 11929,
+   "id": 11799,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Initia alami peretasan $3,5 juta, serangan ketiga dalam dua bulan",
-   "x": "Protokol Initia kembali menjadi korban peretasan, kali ini senilai $3,5 juta. Total kerugian akibat tiga serangan sejak Oktober mencapai sekitar $6,8 juta.",
+   "t": "Antrean Staking Ethereum Cenderung Keluar Lebih dari 4 banding 1 Pasca Jual Murah",
+   "x": "Jumlah ETH yang antre untuk keluar dari staking Ethereum kini empat kali lipat lebih banyak dibanding yang ingin masuk. Hal ini terjadi setelah pasar mengalami aksi jual.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-940720432-scaled.jpg",
-   "a": "21 jam lalu",
+   "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238606977-scaled.jpg",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T16:07:03"
+   "published_at": "2026-12-15T12:03:46"
   },
   {
    "id": 11975,
@@ -138,7 +124,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
-   "a": "12 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T00:44:15"
@@ -158,18 +144,18 @@
    "published_at": "2026-12-16T13:16:12"
   },
   {
-   "id": 11799,
+   "id": 11800,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Antrean Staking Ethereum Cenderung Keluar Lebih dari 4 banding 1 Pasca Jual Murah",
-   "x": "Jumlah ETH yang antre untuk keluar dari staking Ethereum kini empat kali lipat lebih banyak dibanding yang ingin masuk. Hal ini terjadi setelah pasar mengalami aksi jual.",
+   "t": "Zama Perluas Jaringan ke BNB Chain, Targetkan Mainnet 2027",
+   "x": "Zama meluncurkan protokol kerahasiaannya di testnet BNB Smart Chain sebelum peluncuran mainnet pada 2027. Ekspansi ini bertujuan untuk memperluas penggunaan token rahasia di luar Ethereum.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238606977-scaled.jpg",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2122332814.jpg",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-15T12:03:46"
+   "published_at": "2026-12-15T11:05:02"
   },
   {
    "id": 11912,
@@ -186,18 +172,18 @@
    "published_at": "2026-12-16T10:26:07"
   },
   {
-   "id": 11800,
+   "id": 11868,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Zama Perluas Jaringan ke BNB Chain, Targetkan Mainnet 2027",
-   "x": "Zama meluncurkan protokol kerahasiaannya di testnet BNB Smart Chain sebelum peluncuran mainnet pada 2027. Ekspansi ini bertujuan untuk memperluas penggunaan token rahasia di luar Ethereum.",
+   "t": "Coinbase percepat peningkatan brankas pasca-kuantum, kriptografer sebut 'semua orang siaga'",
+   "x": "Coinbase mempercepat migrasi sistem ke teknologi brankas tahan komputasi kuantum menyusul kekhawatiran ancaman dari perkembangan komputasi kuantum. Langkah ini krusial untuk keamanan aset digital di masa depan.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2122332814.jpg",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2013218538-scaled.jpg",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-15T11:05:02"
+   "published_at": "2026-12-15T16:39:55"
   },
   {
    "id": 11856,
@@ -212,34 +198,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T19:10:43"
-  },
-  {
-   "id": 11736,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Aplikasi kripto Bamboo hentikan penarikan dana, $18,4 juta dana pengguna terancam",
-   "x": "Aplikasi kripto Bamboo menghentikan penarikan dana karena mengalami tekanan likuiditas akibat kebangkrutan penyedia layanan dan perlambatan pasar. Dana pengguna senilai $18,4 juta kini terancam.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-103455489-scaled.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-14T08:18:02"
-  },
-  {
-   "id": 11868,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Coinbase percepat peningkatan brankas pasca-kuantum, kriptografer sebut 'semua orang siaga'",
-   "x": "Coinbase mempercepat migrasi sistem ke teknologi brankas tahan komputasi kuantum menyusul kekhawatiran ancaman dari perkembangan komputasi kuantum. Langkah ini krusial untuk keamanan aset digital di masa depan.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2013218538-scaled.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-15T16:39:55"
   }
  ]
 }
