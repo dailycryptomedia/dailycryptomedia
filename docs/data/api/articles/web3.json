@@ -1,5 +1,5 @@
 {
- "total": 8,
+ "total": 10,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,10 +26,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/skor-risiko-blockchain-ethereum-uji-sp-global",
    "img": "https://assets.beincrypto.com/img/uha2ZHXpEIkEZRN4kPluzLdFKqY=/smart/e8ed56475af646819ca012ce21fc45c7",
-   "a": "1 jam lalu",
+   "a": "5 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-17T17:11:35"
+  },
+  {
+   "id": 12051,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Base bentuk grup keamanan kuantum bersama Coinbase, Ledger, Uniswap",
+   "x": "Jaringan layer 2 Ethereum ini menargetkan peluncuran akun tahan kuantum pada kuartal pertama 2027. Sebanyak 33 anggota pendiri akan berkoordinasi untuk peningkatan teknis.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
+   "a": "54 menit lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T21:44:08"
   },
   {
    "id": 11943,
@@ -46,18 +60,18 @@
    "published_at": "2026-12-16T12:30:13"
   },
   {
-   "id": 11784,
+   "id": 12061,
    "k": "web3",
    "cat": "Web3",
-   "t": "Peretas kripto pecahkan rekor pencurian dengan $9,6 miliar pada 2026",
-   "x": "Kerugian keamanan aset kripto melonjak 149% pada 2026, dengan peretasan Binance menyumbang dua pertiga kerugian akibat lonjakan kompromi dompet. Insiden ini menyoroti meningkatnya risiko keamanan di ekosistem aset digital.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg",
-   "a": "2 hari lalu",
+   "t": "Binance siapkan infrastruktur tahan kuantum, migrasi wallet, dan dana $10 juta",
+   "x": "Binance menargetkan awal 2027 untuk pembaruan infrastruktur dan keamanan dompet dinginnya demi menghadapi ancaman komputasi kuantum. Langkah ini krusial untuk menjaga keamanan aset digital di masa depan.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg",
+   "a": "3 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-15T09:48:27"
+   "published_at": "2026-12-17T19:08:48"
   },
   {
    "id": 11948,
@@ -72,6 +86,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T13:30:04"
+  },
+  {
+   "id": 11784,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Peretas kripto pecahkan rekor pencurian dengan $9,6 miliar pada 2026",
+   "x": "Kerugian keamanan aset kripto melonjak 149% pada 2026, dengan peretasan Binance menyumbang dua pertiga kerugian akibat lonjakan kompromi dompet. Insiden ini menyoroti meningkatnya risiko keamanan di ekosistem aset digital.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T09:48:27"
   },
   {
    "id": 11874,

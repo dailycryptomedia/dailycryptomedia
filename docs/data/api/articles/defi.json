@@ -1,5 +1,5 @@
 {
- "total": 14,
+ "total": 16,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -32,6 +32,34 @@
    "published_at": "2026-12-15T12:30:57"
   },
   {
+   "id": 12053,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "S&P beri peringkat Ethereum risiko terendah untuk pinjaman DeFi",
+   "x": "S&P Global Ratings menilai Ethereum memiliki risiko terendah untuk pinjaman DeFi dibandingkan Solana dan Base. Penilaian ini mempertimbangkan keamanan, keandalan, dan sentralisasi jaringan di tengah tekanan pasar.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T20:05:06"
+  },
+  {
+   "id": 12067,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "SEC restui pinjaman DeFi tanpa aturan baru",
+   "x": "Divisi Keuangan Korporasi SEC menyatakan pinjaman aset kripto non-sekuritas ke dalam pool terbuka bukan transaksi sekuritas. Ini adalah perkembangan terbaru dari memo staf SEC yang membentuk ulang aturan kripto tanpa kekuatan mengikat.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T18:46:03"
+  },
+  {
    "id": 11929,
    "k": "defi",
    "cat": "DeFi",
@@ -46,20 +74,6 @@
    "published_at": "2026-12-16T16:07:03"
   },
   {
-   "id": 11910,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Staking Ethereum tetap kuat meski ada antrean keluar 1,5 juta ETH",
-   "x": "Antrean keluar staking Ethereum mencapai 1,52 juta ETH. Namun, pembaruan Glamsterdam berpotensi memangkas waktu tunggu penarikan dari 26 hari menjadi sekitar seminggu.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T13:15:00"
-  },
-  {
    "id": 11878,
    "k": "defi",
    "cat": "DeFi",
@@ -68,7 +82,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/ethereum-faces-a-potential-2-billion-supply-overhang-as-staking-withdrawals-surge-nearly-40-fold",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-exit-ticket-backlog.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T19:40:16"
@@ -102,6 +116,20 @@
    "published_at": "2026-12-15T02:30:36"
   },
   {
+   "id": 11910,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Staking Ethereum tetap kuat meski ada antrean keluar 1,5 juta ETH",
+   "x": "Antrean keluar staking Ethereum mencapai 1,52 juta ETH. Namun, pembaruan Glamsterdam berpotensi memangkas waktu tunggu penarikan dari 26 hari menjadi sekitar seminggu.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T13:15:00"
+  },
+  {
    "id": 11799,
    "k": "defi",
    "cat": "DeFi",
@@ -116,20 +144,6 @@
    "published_at": "2026-12-15T12:03:46"
   },
   {
-   "id": 11975,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Staf SEC: Aktivitas Pinjaman DeFi Tertentu Tak Perlu Registrasi",
-   "x": "Staf Komisi Sekuritas dan Bursa Amerika Serikat (SEC) menyatakan bahwa aktivitas pinjaman terdesentralisasi tertentu tidak memerlukan registrasi. Protokol pinjaman DeFi mengelola total nilai terkunci hampir $37 miliar.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
-   "a": "18 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-17T00:44:15"
-  },
-  {
    "id": 11924,
    "k": "defi",
    "cat": "DeFi",
@@ -142,6 +156,20 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-16T13:16:12"
+  },
+  {
+   "id": 11975,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Staf SEC: Aktivitas Pinjaman DeFi Tertentu Tak Perlu Registrasi",
+   "x": "Staf Komisi Sekuritas dan Bursa Amerika Serikat (SEC) menyatakan bahwa aktivitas pinjaman terdesentralisasi tertentu tidak memerlukan registrasi. Protokol pinjaman DeFi mengelola total nilai terkunci hampir $37 miliar.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
+   "a": "21 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T00:44:15"
   },
   {
    "id": 11800,
@@ -194,7 +222,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XBHTBG27V5J82PSB79CA0S/hi-ethereums-fusaka-upgrade-set-for-november-what-you-need-to-know.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T19:10:43"

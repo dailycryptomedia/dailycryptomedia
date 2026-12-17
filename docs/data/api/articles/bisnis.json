@@ -1,21 +1,21 @@
 {
- "total": 8,
+ "total": 9,
  "limit": 60,
  "offset": 0,
  "articles": [
   {
-   "id": 11884,
+   "id": 12056,
    "k": "bisnis",
    "cat": "Bisnis",
-   "t": "Apa Arti Level Terendah Bagian Pekerja dalam 79 Tahun untuk Cerita Produktivitas AI",
-   "x": "Kecerdasan buatan (AI) membantu beberapa perusahaan di AS mendapatkan hasil lebih banyak di setiap jam kerja. Tapi, pekerja justru menerima bagian dari output AS yang terendah dalam sejarah, sementara laba perusahaan…",
+   "t": "Saham Micron Turun 5% Meski Raih Rekor Kuartalan dan Buyback US$36 Miliar",
+   "x": "Saham Micron turun setelah jam perdagangan meskipun mencatat pendapatan rekor sebesar $63,6 miliar dan mendapatkan tambahan pembelian kembali saham senilai $36 miliar. Lihat angkanya.",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/ai-produktivitas-porsi-tenaga-kerja-rekor-terendah",
-   "img": "https://assets.beincrypto.com/img/j8Mfwe8UFgJL_1fRQ777T0akkPE=/smart/aa442ed78adf43d3832fc7f59d79a29b",
-   "a": "kemarin",
+   "url": "https://id.beincrypto.com/micron-laba-rekor-buyback-36-miliar",
+   "img": "https://assets.beincrypto.com/img/qeSFfb65PEf_HtVvsP3OV9ErNIY=/smart/515c8debc9e348318ba496855cdd5d08",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-16T05:00:00"
+   "published_at": "2026-12-17T21:13:33"
   },
   {
    "id": 12047,
@@ -26,7 +26,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg",
-   "a": "1 jam lalu",
+   "a": "5 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T17:06:05"
@@ -40,7 +40,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/drift-unfunded-commitment.webp",
-   "a": "2 jam lalu",
+   "a": "6 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T16:30:02"
@@ -54,7 +54,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T21:10:26"
@@ -74,6 +74,34 @@
    "published_at": "2026-12-15T01:45:01"
   },
   {
+   "id": 11884,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Apa Arti Level Terendah Bagian Pekerja dalam 79 Tahun untuk Cerita Produktivitas AI",
+   "x": "Kecerdasan buatan (AI) membantu beberapa perusahaan di AS mendapatkan hasil lebih banyak di setiap jam kerja. Tapi, pekerja justru menerima bagian dari output AS yang terendah dalam sejarah, sementara laba perusahaan…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/ai-produktivitas-porsi-tenaga-kerja-rekor-terendah",
+   "img": "https://assets.beincrypto.com/img/j8Mfwe8UFgJL_1fRQ777T0akkPE=/smart/aa442ed78adf43d3832fc7f59d79a29b",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-16T05:00:00"
+  },
+  {
+   "id": 11903,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Saham Anthropic melonjak setelah raih kesepakatan pusat data Australia $1,9 miliar",
+   "x": "Saham Anthropic mencapai rekor tertinggi baru setelah mengamankan sewa 15 tahun di Sydney. Kesepakatan ini didorong oleh prediksi Wall Street yang bullish dan meningkatnya permintaan komputasi.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T19:16:03"
+  },
+  {
    "id": 11825,
    "k": "bisnis",
    "cat": "Bisnis",
@@ -86,20 +114,6 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-15T08:29:13"
-  },
-  {
-   "id": 11903,
-   "k": "bisnis",
-   "cat": "Bisnis",
-   "t": "Saham Anthropic melonjak setelah raih kesepakatan pusat data Australia $1,9 miliar",
-   "x": "Saham Anthropic mencapai rekor tertinggi baru setelah mengamankan sewa 15 tahun di Sydney. Kesepakatan ini didorong oleh prediksi Wall Street yang bullish dan meningkatnya permintaan komputasi.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-15T19:16:03"
   },
   {
    "id": 11826,
