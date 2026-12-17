@@ -1,5 +1,5 @@
 {
- "total": 25,
+ "total": 28,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,10 +12,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/coinbase-blackrock-etf-token-base",
    "img": "https://assets.beincrypto.com/img/8aJ__o91V8h7R2GzuYV1lYTOqns=/smart/cf1270c522de42a3b392a722f5088a99",
-   "a": "1 jam lalu",
+   "a": "7 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-16T16:49:35"
+  },
+  {
+   "id": 11964,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "WisdomTree: tokenisasi bantu ETF AS capai $50 triliun, likuiditas jadi kendala",
+   "x": "Tokenisasi berpotensi meningkatkan valuasi ETF Amerika Serikat hingga $50 triliun, namun likuiditas pasar masih menjadi tantangan utama. Hal ini penting bagi investor Indonesia yang memantau perkembangan instrumen investasi digital.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion-but-liquidity-remains-a-major-hurdle",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/wisdomtree-broker-stairway.webp",
+   "a": "17 menit lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T00:10:07"
   },
   {
    "id": 11772,
@@ -40,24 +54,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/untitled_Resize_2026-12-16_16-42-42.png",
-   "a": "1 jam lalu",
+   "a": "7 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T16:45:04"
-  },
-  {
-   "id": 11939,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Tether lampaui Ethereum meski USDT menyusut",
-   "x": "Tether (USDT) melampaui Ethereum sebagai aset kripto terbesar kedua dunia, meskipun nilai pasarnya menurun. Kapitalisasi pasar USDT kini unggul tipis dari Ethereum.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-ethereum-valuation-descent.webp",
-   "a": "1 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T16:30:47"
   },
   {
    "id": 11781,
@@ -82,7 +82,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png",
-   "a": "5 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T13:01:02"
@@ -100,6 +100,20 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-15T13:43:53"
+  },
+  {
+   "id": 11939,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Tether lampaui Ethereum meski USDT menyusut",
+   "x": "Tether (USDT) melampaui Ethereum sebagai aset kripto terbesar kedua dunia, meskipun nilai pasarnya menurun. Kapitalisasi pasar USDT kini unggul tipis dari Ethereum.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-ethereum-valuation-descent.webp",
+   "a": "7 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T16:30:47"
   },
   {
    "id": 11833,
@@ -130,20 +144,6 @@
    "published_at": "2026-12-15T13:35:02"
   },
   {
-   "id": 11872,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Tether Bekukan $7,2 Miliar USDT, Berapa yang Kembali ke Korban?",
-   "x": "Otoritas berupaya mengembalikan aset USDT yang dibekukan kepada korban penipuan. Proses dari penyitaan hingga pengembalian dana menunjukkan tantangan yang dihadapi.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/tether-has-frozen-7-2-billion-in-usdt-but-how-much-has-reached-victims",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-sealed-custody-spool.webp",
-   "a": "14 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T03:30:51"
-  },
-  {
    "id": 11722,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -166,7 +166,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/10/jonathan-gould-office-of-the-comptroller-of-the-currency-occ-decrypt-style-gID_7.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T22:09:44"
@@ -186,6 +186,20 @@
    "published_at": "2026-12-14T14:31:05"
   },
   {
+   "id": 11872,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Tether Bekukan $7,2 Miliar USDT, Berapa yang Kembali ke Korban?",
+   "x": "Otoritas berupaya mengembalikan aset USDT yang dibekukan kepada korban penipuan. Proses dari penyitaan hingga pengembalian dana menunjukkan tantangan yang dihadapi.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/tether-has-frozen-7-2-billion-in-usdt-but-how-much-has-reached-victims",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-sealed-custody-spool.webp",
+   "a": "20 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T03:30:51"
+  },
+  {
    "id": 11931,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -194,24 +208,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264548467-scaled.jpg",
-   "a": "4 jam lalu",
+   "a": "10 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T14:00:00"
-  },
-  {
-   "id": 11942,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Batas waktu stablecoin Inggris 24 jam bisa tertunda hingga Senin",
-   "x": "Aturan baru di Inggris menetapkan batas waktu 24 jam untuk penyelesaian pembayaran stablecoin. Namun, rute pencairan dana akan menentukan kapan investor benar-benar bisa menggunakan aset mereka.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/why-the-uks-24-hour-stablecoin-deadline-could-still-leave-you-waiting-until-monday",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/sterling-payout-route-junction.webp",
-   "a": "4 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T13:30:20"
   },
   {
    "id": 11855,
@@ -222,7 +222,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XGRRP6GN64XH04RTCZYX8X/bank-of-england-backdrop.png",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T20:44:48"
@@ -236,38 +236,38 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/stock-perps-vs-tokenisasi-saham-ceo-beri-reaksi",
    "img": "https://assets.beincrypto.com/img/H_t3V5hh81ZfOPtQMT29UfR852E=/smart/f0a3c15f81a54cc2a15e4e07f18c91c1",
-   "a": "4 jam lalu",
+   "a": "10 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-16T13:49:58"
   },
   {
-   "id": 11737,
+   "id": 11942,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Kbank Korea Selatan gandeng SBI Holdings untuk sistem remitansi stablecoin",
-   "x": "Bank Korea Selatan, Kbank, menjalin kemitraan dengan SBI Holdings untuk mengembangkan sistem remitansi menggunakan stablecoin. Kolaborasi ini bertujuan mempercepat transfer dana internasional dan menekan biaya.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kbank-e1797231997196.webp",
-   "a": "2 hari lalu",
+   "t": "Batas waktu stablecoin Inggris 24 jam bisa tertunda hingga Senin",
+   "x": "Aturan baru di Inggris menetapkan batas waktu 24 jam untuk penyelesaian pembayaran stablecoin. Namun, rute pencairan dana akan menentukan kapan investor benar-benar bisa menggunakan aset mereka.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/why-the-uks-24-hour-stablecoin-deadline-could-still-leave-you-waiting-until-monday",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/sterling-payout-route-junction.webp",
+   "a": "10 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-14T07:26:27"
+   "published_at": "2026-12-16T13:30:20"
   },
   {
-   "id": 11945,
+   "id": 11962,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Inflasi Bitcoin rendah, imbal hasil obligasi negara turun, tapi pembeli masih minim",
-   "x": "Meskipun Bitcoin mengalami inflasi yang lebih rendah dan imbal hasil obligasi negara menurun, minat beli dari investor masih belum terlihat signifikan. Arus dana masuk ETF yang berkelanjutan dibutuhkan untuk menopang kenaikan harga.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-rebound-ladder.webp",
-   "a": "8 jam lalu",
+   "t": "Robinhood ajukan izin bank kustodian aset digital ke OCC",
+   "x": "Robinhood Markets mengajukan izin bank nasional kepada Office of the Comptroller of the Currency (OCC). Tujuannya adalah untuk dapat menyediakan layanan kustodian aset digital secara resmi.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2305766397-594x594-1.jpg",
+   "a": "5 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T10:00:09"
+   "published_at": "2026-12-16T19:21:42"
   },
   {
    "id": 11725,
@@ -284,18 +284,46 @@
    "published_at": "2026-12-14T10:25:49"
   },
   {
-   "id": 11926,
+   "id": 11959,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Reli Yuan 4% Berisiko karena Imbal Hasil Obligasi Cina Turun jadi Sepertiga Amerika",
-   "x": "Imbal hasil obligasi Cina mencapai rekor terendah di bawah 1,5% saat The Fed menaikkan suku bunga. Lihat mengapa hal itu membuat reli yuan pada 2026 berisiko.",
+   "t": "Emas, Bitcoin Menghadapi Kenaikan Suku Bunga Tiga Kali Pertama dalam Sejarah, dan Satu Bank Masih Bisa Menggagalkannya",
+   "x": "BoE, ECB, dan BoJ bisa saja memberikan kenaikan suku bunga tiga kali sekaligus untuk pertama kalinya dalam sejarah. Lihat apa artinya bagi emas, perak, dan Bitcoin.",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/imbal-hasil-obligasi-cina-rekor-rendah-yuan",
-   "img": "https://assets.beincrypto.com/img/SbVuHpjLHQKjU1G1jDoqz7TjVu0=/smart/3d09593cc4dc44aa8d8d12dafd6db428",
-   "a": "6 jam lalu",
+   "url": "https://id.beincrypto.com/kenaikan-suku-bunga-tiga-kali-bitcoin-emas-perak",
+   "img": "https://assets.beincrypto.com/img/VEWR1r33n2GUgannbX_NhBhyfRM=/smart/ca3821d83f4e4979b77ad41e16bc0e5f",
+   "a": "5 jam lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-16T11:58:59"
+   "published_at": "2026-12-16T19:09:29"
+  },
+  {
+   "id": 11945,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Inflasi Bitcoin rendah, imbal hasil obligasi negara turun, tapi pembeli masih minim",
+   "x": "Meskipun Bitcoin mengalami inflasi yang lebih rendah dan imbal hasil obligasi negara menurun, minat beli dari investor masih belum terlihat signifikan. Arus dana masuk ETF yang berkelanjutan dibutuhkan untuk menopang kenaikan harga.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-rebound-ladder.webp",
+   "a": "14 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T10:00:09"
+  },
+  {
+   "id": 11737,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Kbank Korea Selatan gandeng SBI Holdings untuk sistem remitansi stablecoin",
+   "x": "Bank Korea Selatan, Kbank, menjalin kemitraan dengan SBI Holdings untuk mengembangkan sistem remitansi menggunakan stablecoin. Kolaborasi ini bertujuan mempercepat transfer dana internasional dan menekan biaya.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kbank-e1797231997196.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-14T07:26:27"
   },
   {
    "id": 11857,
@@ -306,10 +334,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg",
-   "a": "23 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T18:19:39"
+  },
+  {
+   "id": 11926,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Reli Yuan 4% Berisiko karena Imbal Hasil Obligasi Cina Turun jadi Sepertiga Amerika",
+   "x": "Imbal hasil obligasi Cina mencapai rekor terendah di bawah 1,5% saat The Fed menaikkan suku bunga. Lihat mengapa hal itu membuat reli yuan pada 2026 berisiko.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/imbal-hasil-obligasi-cina-rekor-rendah-yuan",
+   "img": "https://assets.beincrypto.com/img/SbVuHpjLHQKjU1G1jDoqz7TjVu0=/smart/3d09593cc4dc44aa8d8d12dafd6db428",
+   "a": "12 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-16T11:58:59"
   },
   {
    "id": 11927,
@@ -320,7 +362,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/emas-tahun-terburuk-sejak-2013-2027",
    "img": "https://assets.beincrypto.com/img/mpmUv9uIL7PhYvWZIHyqeFUv9XY=/smart/7f3be3f9391246c988ae2eca64bbf5db",
-   "a": "7 jam lalu",
+   "a": "13 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-16T10:35:09"

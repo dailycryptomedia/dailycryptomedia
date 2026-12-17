@@ -1,5 +1,5 @@
 {
- "total": 11,
+ "total": 13,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -32,18 +32,18 @@
    "published_at": "2026-12-15T10:57:55"
   },
   {
-   "id": 11730,
+   "id": 11961,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Tether bekukan lebih dari 3.800 dompet pada 2026, total jadi $7,2 miliar USDT",
-   "x": "Tether melaporkan pembekuan lebih dari 3.800 dompet bekerja sama dengan penegak hukum. Total aset USDT yang dibekukan kini mencapai $7,2 miliar.",
+   "t": "SEC klarifikasi beberapa pool pinjaman tak perlu registrasi sekuritas",
+   "x": "Komisi Sekuritas dan Bursa AS (SEC) mengklarifikasi bahwa beberapa pool pinjaman aset digital tidak termasuk dalam persyaratan registrasi sekuritas. Pernyataan ini penting bagi pelaku DeFi dalam memahami lanskap regulasi.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1425145931-scaled.jpg",
-   "a": "2 hari lalu",
+   "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291185387-594x594-1.jpg",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-14T16:06:08"
+   "published_at": "2026-12-16T22:35:09"
   },
   {
    "id": 11904,
@@ -54,7 +54,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-03-gID_7.png",
-   "a": "23 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T18:46:03"
@@ -74,6 +74,34 @@
    "published_at": "2026-12-14T11:49:17"
   },
   {
+   "id": 11955,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Senat Belanda lolos reformasi pajak, aset kripto tetap kena pajak keuntungan belum terealisasi",
+   "x": "Investor aset kripto di Belanda akan dikenakan pajak atas keuntungan yang belum terealisasi mulai 2029. Perubahan ke sistem pajak realisasi keuntungan masih memerlukan legislasi lebih lanjut.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png",
+   "a": "6 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T18:17:25"
+  },
+  {
+   "id": 11730,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Tether bekukan lebih dari 3.800 dompet pada 2026, total jadi $7,2 miliar USDT",
+   "x": "Tether melaporkan pembekuan lebih dari 3.800 dompet bekerja sama dengan penegak hukum. Total aset USDT yang dibekukan kini mencapai $7,2 miliar.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1425145931-scaled.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-14T16:06:08"
+  },
+  {
    "id": 11789,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -82,7 +110,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T22:29:25"
@@ -96,7 +124,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/storm-1920-1080.png",
-   "a": "13 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T04:23:00"
@@ -110,7 +138,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302401418-scaled.jpg",
-   "a": "14 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T03:49:09"
@@ -138,7 +166,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2263704737-594x594-1-1.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-14T20:32:08"
