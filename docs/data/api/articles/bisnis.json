@@ -1,5 +1,5 @@
 {
- "total": 7,
+ "total": 8,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/micron-laba-rekor-buyback-36-miliar",
    "img": "https://assets.beincrypto.com/img/qeSFfb65PEf_HtVvsP3OV9ErNIY=/smart/515c8debc9e348318ba496855cdd5d08",
-   "a": "17 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-17T21:13:33"
@@ -26,7 +26,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/02/stocks-gID_7.jpg",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T17:06:05"
@@ -40,7 +40,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/drift-unfunded-commitment.webp",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T16:30:02"
@@ -54,7 +54,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/kripto-penghasil-pendapatan-nyata-berpotensi-jadi-narasi-besar-2027-apa-saja-tokennya",
    "img": null,
-   "a": "11 jam lalu",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T03:30:16"
@@ -96,10 +96,24 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-anthropic-dario-amodei-2-gID_7.png",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T19:16:03"
+  },
+  {
+   "id": 12144,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Funding Rate Turun 75% di Q4. Berikut yang Masih Memberi Imbalan di Onchain",
+   "x": "Funding rate perp turun 75% di Q4. Berikut ke mana modal onchain berpindah, dan bagaimana pasar fixed-rate Pendle bertahan.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/funding-rates-turun-q4-defi-yield-pendle",
+   "img": "https://assets.beincrypto.com/img/7EYXt_d6G1ax1UHw6SEXWTcTheA=/smart/d9d4c13be9574b0fa38f29637919e845",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-18T16:40:51"
   }
  ]
 }
