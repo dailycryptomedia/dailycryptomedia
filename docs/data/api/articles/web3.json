@@ -1,5 +1,5 @@
 {
- "total": 12,
+ "total": 13,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,7 +26,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/xrp-ledger-pengujian-pasca-kuantum-alphanet",
    "img": "https://assets.beincrypto.com/img/xqmCCbj4zbWIcjHd3Mh09dhn_ss=/smart/8b78543662db45cf9672a34fb2b154df",
-   "a": "17 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-18T01:35:44"
@@ -40,7 +40,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-transparent-inspection-bay.webp",
-   "a": "18 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T01:10:45"
@@ -54,7 +54,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T21:44:08"
@@ -82,7 +82,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/solana-percepat-upgrade-anti-kuantum-ke-februari-2027-apa-dampaknya-bagi-sol",
    "img": null,
-   "a": "13 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T06:15:43"
@@ -116,18 +116,18 @@
    "published_at": "2026-12-16T12:30:13"
   },
   {
-   "id": 11859,
+   "id": 12149,
    "k": "web3",
    "cat": "Web3",
-   "t": "Google Cloud hentikan layanan node blockchain di tengah dorongan institusi",
-   "x": "Perusahaan teknologi raksasa ini menghentikan dua layanan yang ditujukan untuk pengembang setelah empat tahun membentuk tim aset digital. Langkah ini terjadi seiring meningkatnya minat institusi pada aset kripto.",
+   "t": "Bittensor tingkatkan ke signature tahan kuantum dengan 'kill switch'",
+   "x": "Jaringan AI terdesentralisasi Bittensor mengamankan infrastruktur intinya terhadap ancaman kuantum tanpa migrasi dompet. Ini menunjukkan upaya inovasi keamanan dalam menghadapi perkembangan teknologi masa depan.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg",
-   "a": "3 hari lalu",
+   "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-15T17:38:26"
+   "published_at": "2026-12-18T21:31:21"
   },
   {
    "id": 11948,
@@ -156,6 +156,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T00:40:33"
+  },
+  {
+   "id": 11859,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Google Cloud hentikan layanan node blockchain di tengah dorongan institusi",
+   "x": "Perusahaan teknologi raksasa ini menghentikan dua layanan yang ditujukan untuk pengembang setelah empat tahun membentuk tim aset digital. Langkah ini terjadi seiring meningkatnya minat institusi pada aset kripto.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X9WDN2FSV4A3A8EFB1X4B4/google-cloud.jpg",
+   "a": "3 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-15T17:38:26"
   },
   {
    "id": 11915,
