@@ -1,5 +1,5 @@
 {
- "total": 10,
+ "total": 12,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -18,18 +18,32 @@
    "published_at": "2026-12-16T02:00:23"
   },
   {
-   "id": 12033,
+   "id": 12069,
    "k": "web3",
    "cat": "Web3",
-   "t": "Ethereum Puncaki Uji Risiko Blockchain S&P saat 2 Jaringan Utama Tertinggal",
-   "x": "Ethereum meraih nilai tertinggi dalam penilaian risiko blockchain pertama dari S&P Global Ratings, mengungguli Solana, Arbitrum, dan Base ketika institusi menilai infrastruktur lending on-chain. Hasil ini memberikan…",
+   "t": "XRP Ledger Uji Post-Quantum Maju karena 4 Skema Berjalan di AlphaNet",
+   "x": "Validator dan akun di AlphaNet XRP Ledger sekarang menjalankan semua empat algoritma post-quantum, sebuah langkah yang disebut oleh XRP Ledger Foundation untuk memperkuat jaringan menghadapi ancaman dari komputer…",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/skor-risiko-blockchain-ethereum-uji-sp-global",
-   "img": "https://assets.beincrypto.com/img/uha2ZHXpEIkEZRN4kPluzLdFKqY=/smart/e8ed56475af646819ca012ce21fc45c7",
-   "a": "5 jam lalu",
+   "url": "https://id.beincrypto.com/xrp-ledger-pengujian-pasca-kuantum-alphanet",
+   "img": "https://assets.beincrypto.com/img/xqmCCbj4zbWIcjHd3Mh09dhn_ss=/smart/8b78543662db45cf9672a34fb2b154df",
+   "a": "18 menit lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-17T17:11:35"
+   "published_at": "2026-12-18T01:35:44"
+  },
+  {
+   "id": 12072,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Zcash aktifkan pertahanan kuantum opsional untuk pool publik senilai $8 miliar",
+   "x": "Zcash meluncurkan fitur pertahanan kuantum opsional bagi penggunanya, yang memerlukan dompet kompatibel dan alamat baru. Langkah ini penting untuk mengantisipasi ancaman komputasi kuantum di masa depan.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-transparent-inspection-bay.webp",
+   "a": "43 menit lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-18T01:10:45"
   },
   {
    "id": 12051,
@@ -40,24 +54,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
-   "a": "54 menit lalu",
+   "a": "4 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T21:44:08"
-  },
-  {
-   "id": 11943,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Upgrade kuantum Ethereum bisa ganggu kenyamanan pembayaran kripto",
-   "x": "Sebuah simulasi menunjukkan bahwa migrasi ke teknologi kuantum dapat menyebabkan kegagalan persetujuan warisan. Hal ini berpotensi mengganggu salah satu kenyamanan utama dalam pembayaran aset kripto.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/ethereums-quantum-upgrade-could-undermine-one-of-the-biggest-conveniences-of-crypto-payments",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-wallet-key-compatibility.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T12:30:13"
   },
   {
    "id": 12061,
@@ -68,7 +68,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg",
-   "a": "3 jam lalu",
+   "a": "6 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T19:08:48"
@@ -86,6 +86,34 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T13:30:04"
+  },
+  {
+   "id": 12033,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Ethereum Puncaki Uji Risiko Blockchain S&P saat 2 Jaringan Utama Tertinggal",
+   "x": "Ethereum meraih nilai tertinggi dalam penilaian risiko blockchain pertama dari S&P Global Ratings, mengungguli Solana, Arbitrum, dan Base ketika institusi menilai infrastruktur lending on-chain. Hasil ini memberikan…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/skor-risiko-blockchain-ethereum-uji-sp-global",
+   "img": "https://assets.beincrypto.com/img/uha2ZHXpEIkEZRN4kPluzLdFKqY=/smart/e8ed56475af646819ca012ce21fc45c7",
+   "a": "8 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-17T17:11:35"
+  },
+  {
+   "id": 11943,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Upgrade kuantum Ethereum bisa ganggu kenyamanan pembayaran kripto",
+   "x": "Sebuah simulasi menunjukkan bahwa migrasi ke teknologi kuantum dapat menyebabkan kegagalan persetujuan warisan. Hal ini berpotensi mengganggu salah satu kenyamanan utama dalam pembayaran aset kripto.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/ethereums-quantum-upgrade-could-undermine-one-of-the-biggest-conveniences-of-crypto-payments",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-wallet-key-compatibility.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T12:30:13"
   },
   {
    "id": 11784,
@@ -110,7 +138,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/01-registry-evidence-vs-recovery.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T00:40:33"
