@@ -1,5 +1,5 @@
 {
- "total": 12,
+ "total": 13,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/kini-warga-indonesia-bisa-cek-wallet-kripto-yang-terindikasi-penipuan-lewat-situs-pemerintah",
    "img": null,
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T02:00:23"
@@ -26,7 +26,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/xrp-ledger-pengujian-pasca-kuantum-alphanet",
    "img": "https://assets.beincrypto.com/img/xqmCCbj4zbWIcjHd3Mh09dhn_ss=/smart/8b78543662db45cf9672a34fb2b154df",
-   "a": "18 menit lalu",
+   "a": "6 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-18T01:35:44"
@@ -40,7 +40,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-transparent-inspection-bay.webp",
-   "a": "43 menit lalu",
+   "a": "6 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T01:10:45"
@@ -54,7 +54,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
-   "a": "4 jam lalu",
+   "a": "9 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T21:44:08"
@@ -68,24 +68,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg",
-   "a": "6 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T19:08:48"
   },
   {
-   "id": 11948,
+   "id": 12093,
    "k": "web3",
    "cat": "Web3",
-   "t": "Pemegang Kripto ZKsync (ZK) Tak Lagi Wajib Setujui Upgrade Blockchain, Apa Dampaknya?",
-   "x": "Tata kelola ZKsync telah berubah setelah persetujuan ZIP-21, yang menghapus kewajiban pemegang token untuk menyetujui pembaruan blockchain. Perubahan ini memberikan bobot suara yang lebih besar kepada delegasi utama.",
+   "t": "Solana Percepat Upgrade Anti-Kuantum ke Februari 2027",
+   "x": "Solana mempercepat jadwal pembaruan keamanan anti-kuantum menjadi Februari 2027. Langkah ini bertujuan melindungi aset pengguna dan mekanisme konsensus jaringan dari ancaman komputasi kuantum.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/pemegang-kripto-zksync-zk-tak-lagi-wajib-setujui-upgrade-blockchain-apa-dampaknya",
+   "url": "https://blockchainmedia.id/solana-percepat-upgrade-anti-kuantum-ke-februari-2027-apa-dampaknya-bagi-sol",
    "img": null,
-   "a": "kemarin",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T13:30:04"
+   "published_at": "2026-12-18T06:15:43"
   },
   {
    "id": 12033,
@@ -96,7 +96,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/skor-risiko-blockchain-ethereum-uji-sp-global",
    "img": "https://assets.beincrypto.com/img/uha2ZHXpEIkEZRN4kPluzLdFKqY=/smart/e8ed56475af646819ca012ce21fc45c7",
-   "a": "8 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-17T17:11:35"
@@ -128,6 +128,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-15T09:48:27"
+  },
+  {
+   "id": 11948,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Pemegang Kripto ZKsync (ZK) Tak Lagi Wajib Setujui Upgrade Blockchain, Apa Dampaknya?",
+   "x": "Tata kelola ZKsync telah berubah setelah persetujuan ZIP-21, yang menghapus kewajiban pemegang token untuk menyetujui pembaruan blockchain. Perubahan ini memberikan bobot suara yang lebih besar kepada delegasi utama.",
+   "w": "Blockchainmedia.id",
+   "url": "https://blockchainmedia.id/pemegang-kripto-zksync-zk-tak-lagi-wajib-setujui-upgrade-blockchain-apa-dampaknya",
+   "img": null,
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T13:30:04"
   },
   {
    "id": 11874,
