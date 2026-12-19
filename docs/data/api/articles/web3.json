@@ -1,5 +1,5 @@
 {
- "total": 9,
+ "total": 10,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -16,6 +16,20 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-18T01:35:44"
+  },
+  {
+   "id": 12188,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Canton Network aktifkan tanda tangan pasca-kuantum 11 hari setelah percepat peluncuran",
+   "x": "Canton Network telah mengaktifkan fitur keamanan tanda tangan pasca-kuantum. Pemegang token perlu memindahkan aset ke dompet yang kompatibel untuk memanfaatkan fitur baru ini.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Canton-post-quantum-header-scaled.jpg",
+   "a": "32 menit lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-19T23:08:53"
   },
   {
    "id": 12072,
@@ -40,7 +54,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T21:44:08"
@@ -68,24 +82,10 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
-   "a": "5 jam lalu",
+   "a": "8 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T15:01:03"
-  },
-  {
-   "id": 12061,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Binance siapkan infrastruktur tahan kuantum, migrasi wallet, dan dana $10 juta",
-   "x": "Binance menargetkan awal 2027 untuk pembaruan infrastruktur dan keamanan dompet dinginnya demi menghadapi ancaman komputasi kuantum. Langkah ini krusial untuk menjaga keamanan aset digital di masa depan.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-17T19:08:48"
   },
   {
    "id": 12033,
@@ -102,6 +102,20 @@
    "published_at": "2026-12-17T17:11:35"
   },
   {
+   "id": 12061,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Binance siapkan infrastruktur tahan kuantum, migrasi wallet, dan dana $10 juta",
+   "x": "Binance menargetkan awal 2027 untuk pembaruan infrastruktur dan keamanan dompet dinginnya demi menghadapi ancaman komputasi kuantum. Langkah ini krusial untuk menjaga keamanan aset digital di masa depan.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T19:08:48"
+  },
+  {
    "id": 12149,
    "k": "web3",
    "cat": "Web3",
@@ -110,7 +124,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png",
-   "a": "23 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T21:31:21"
@@ -124,7 +138,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/cosmos-atom-pangkas-penerbitan-koin-baru-22-persen-siapkan-cara-baru-tekan-inflasi",
    "img": null,
-   "a": "10 jam lalu",
+   "a": "13 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T10:30:18"

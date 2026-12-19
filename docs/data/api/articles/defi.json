@@ -1,5 +1,5 @@
 {
- "total": 13,
+ "total": 14,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,7 +26,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/aave-treasury-reserve-tray.webp",
-   "a": "23 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T21:10:16"
@@ -74,18 +74,18 @@
    "published_at": "2026-12-17T18:46:03"
   },
   {
-   "id": 12182,
+   "id": 12189,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Peretas Gala Games raup $4,5 juta dari eksploitasi, terkait serangan Fusionist",
-   "x": "Peretas berhasil mencuri aset senilai $4,5 juta dari Gala Games melalui eksploitasi jembatan Ethereum, yang diduga terkait dengan serangan sebelumnya pada Fusionist. Insiden ini menyoroti risiko keamanan pada protokol DeFi.",
+   "t": "Protokol DeFi Panoptic dan EVAA rugikan lebih dari $1,5 juta akibat eksploitasi terpisah",
+   "x": "Dua protokol DeFi yang telah diaudit mengalami kerugian gabungan lebih dari $1,5 juta akibat serangan siber. Insiden ini menyoroti keterbatasan audit keamanan dalam mendeteksi kerentanan baru pada protokol keuangan terdesentralisasi.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg",
-   "a": "2 jam lalu",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sasun-bughdaryan-KdCJ1nIkgOU-unsplash-scaled.jpg",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-19T18:32:21"
+   "published_at": "2026-12-19T21:47:34"
   },
   {
    "id": 12071,
@@ -144,6 +144,20 @@
    "published_at": "2026-12-17T00:44:15"
   },
   {
+   "id": 12182,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Peretas Gala Games raup $4,5 juta dari eksploitasi, terkait serangan Fusionist",
+   "x": "Peretas berhasil mencuri aset senilai $4,5 juta dari Gala Games melalui eksploitasi jembatan Ethereum, yang diduga terkait dengan serangan sebelumnya pada Fusionist. Insiden ini menyoroti risiko keamanan pada protokol DeFi.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg",
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-19T18:32:21"
+  },
+  {
    "id": 12179,
    "k": "defi",
    "cat": "DeFi",
@@ -152,7 +166,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-vault-intake.webp",
-   "a": "5 jam lalu",
+   "a": "8 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T14:53:26"
@@ -166,7 +180,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-issuance-material-trays.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T22:40:30"
