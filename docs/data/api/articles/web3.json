@@ -1,5 +1,5 @@
 {
- "total": 11,
+ "total": 12,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -60,6 +60,20 @@
    "published_at": "2026-12-18T06:15:43"
   },
   {
+   "id": 12180,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Base dan Arbitrum kejar dompet kripto tahan kuantum pada 2027",
+   "x": "Jaringan Layer 2 Ethereum, Base dan Arbitrum, berupaya mengimplementasikan peningkatan keamanan tahan kuantum. Tujuannya adalah melindungi aset kripto pengguna dari ancaman komputasi kuantum di masa depan.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-19T15:01:03"
+  },
+  {
    "id": 12061,
    "k": "web3",
    "cat": "Web3",
@@ -82,7 +96,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/skor-risiko-blockchain-ethereum-uji-sp-global",
    "img": "https://assets.beincrypto.com/img/uha2ZHXpEIkEZRN4kPluzLdFKqY=/smart/e8ed56475af646819ca012ce21fc45c7",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-17T17:11:35"
@@ -110,7 +124,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png",
-   "a": "15 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T21:31:21"
@@ -124,7 +138,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/cosmos-atom-pangkas-penerbitan-koin-baru-22-persen-siapkan-cara-baru-tekan-inflasi",
    "img": null,
-   "a": "2 jam lalu",
+   "a": "7 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T10:30:18"
@@ -152,7 +166,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/pemegang-kripto-zksync-zk-tak-lagi-wajib-setujui-upgrade-blockchain-apa-dampaknya",
    "img": null,
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T13:30:04"

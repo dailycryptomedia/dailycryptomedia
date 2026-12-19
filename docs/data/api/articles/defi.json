@@ -1,5 +1,5 @@
 {
- "total": 15,
+ "total": 16,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,7 +26,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/aave-treasury-reserve-tray.webp",
-   "a": "16 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T21:10:16"
@@ -82,7 +82,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-940720432-scaled.jpg",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T16:07:03"
@@ -158,18 +158,18 @@
    "published_at": "2026-12-16T13:16:12"
   },
   {
-   "id": 12074,
+   "id": 12179,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Perombakan inflasi Solana bisa pangkas imbal hasil staking 22% dalam tiga tahun",
-   "x": "Solana mengusulkan perubahan jadwal inflasi yang dapat mengurangi imbal hasil staking hingga 22% dalam tiga tahun. Perubahan ini bertujuan untuk mengurangi dilusi bagi pemegang token yang tidak melakukan staking.",
+   "t": "Flare hentikan dua rute pembayaran XRP akhir tahun ini",
+   "x": "Flare akan menghentikan dua rute pembayaran yang menggunakan XRP. Pengguna yang terdampak perlu beralih ke Core Vault dan memantau status transaksi mereka.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-issuance-material-trays.webp",
-   "a": "kemarin",
+   "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-vault-intake.webp",
+   "a": "2 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-17T22:40:30"
+   "published_at": "2026-12-19T14:53:26"
   },
   {
    "id": 11975,
@@ -186,18 +186,18 @@
    "published_at": "2026-12-17T00:44:15"
   },
   {
-   "id": 12100,
+   "id": 12074,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Upgrade Januari Ethereum Bisa Buat Saldo stETH Sementara Tak Sinkron",
-   "x": "Upgrade Glamsterdam pada 26 Januari berpotensi membuat saldo stETH tidak sinkron sementara dengan imbal hasil staking. Lido memiliki waktu terbatas untuk memastikan pembaruan saldo dan konversi wstETH berjalan sesuai jadwal.",
+   "t": "Perombakan inflasi Solana bisa pangkas imbal hasil staking 22% dalam tiga tahun",
+   "x": "Solana mengusulkan perubahan jadwal inflasi yang dapat mengurangi imbal hasil staking hingga 22% dalam tiga tahun. Perubahan ini bertujuan untuk mengurangi dilusi bagi pemegang token yang tidak melakukan staking.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/lido-accounting-dispatch-gap.webp",
+   "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-issuance-material-trays.webp",
    "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-18T03:30:54"
+   "published_at": "2026-12-17T22:40:30"
   },
   {
    "id": 11912,
@@ -212,6 +212,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T10:26:07"
+  },
+  {
+   "id": 12100,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Upgrade Januari Ethereum Bisa Buat Saldo stETH Sementara Tak Sinkron",
+   "x": "Upgrade Glamsterdam pada 26 Januari berpotensi membuat saldo stETH tidak sinkron sementara dengan imbal hasil staking. Lido memiliki waktu terbatas untuk memastikan pembaruan saldo dan konversi wstETH berjalan sesuai jadwal.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/lido-accounting-dispatch-gap.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-18T03:30:54"
   }
  ]
 }
