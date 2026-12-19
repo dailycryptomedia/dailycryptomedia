@@ -1,5 +1,5 @@
 {
- "total": 22,
+ "total": 23,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/kripto-syariah-makin-dekat-fatwa-dsn-mui-bakal-jadi-pedoman-ojk",
    "img": null,
-   "a": "15 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T07:00:13"
@@ -26,7 +26,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/korea-selatan-meme-coin-masa-jabatan-4-tahun-rug-pull",
    "img": "https://assets.beincrypto.com/img/gJsoLk5bohu3UBwyQ9nZLZeDKiw=/smart/c1e10b07b8b64f638676c51ab38b1a90",
-   "a": "10 jam lalu",
+   "a": "13 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-18T12:18:28"
@@ -40,7 +40,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png",
-   "a": "52 menit lalu",
+   "a": "3 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T22:05:48"
@@ -68,7 +68,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-82880373-594x594-1.jpg",
-   "a": "48 menit lalu",
+   "a": "3 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T22:09:09"
@@ -110,7 +110,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/world-liberty-pay-justin-sun-pengacara",
    "img": "https://assets.beincrypto.com/img/pBr99YpdjZJrJ_0-_RdlmkKbQ94=/smart/58fce06ac66d4be19d6ee116dc77f1a7",
-   "a": "11 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-18T11:25:35"
@@ -130,18 +130,18 @@
    "published_at": "2026-12-17T17:12:06"
   },
   {
-   "id": 12062,
+   "id": 12161,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Proposal SEC beri Wall Street alasan $980.000 pilih stablecoin tertentu",
-   "x": "Proposal Komisi Sekuritas dan Bursa AS (SEC) akan membuat posisi broker-dealer yang sama menghadapi potongan modal berbeda tergantung stablecoin yang dipilih. Hal ini dapat memengaruhi preferensi pasar terhadap stablecoin tertentu.",
+   "t": "Rusia bisa batalkan pajak USDT berkat legislasi baru",
+   "x": "Rusia berencana membebaskan pajak atas transaksi USDT yang memenuhi syarat, berlaku surut sejak 1 September. Langkah ini berpotensi meringankan beban investor kripto yang menggunakan stablecoin tersebut.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-net-capital-print.webp",
-   "a": "kemarin",
+   "url": "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/usdt-receipt-return-slot.webp",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-17T21:30:02"
+   "published_at": "2026-12-19T00:50:58"
   },
   {
    "id": 11961,
@@ -180,10 +180,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg",
-   "a": "2 jam lalu",
+   "a": "5 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T20:49:01"
+  },
+  {
+   "id": 12062,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Proposal SEC beri Wall Street alasan $980.000 pilih stablecoin tertentu",
+   "x": "Proposal Komisi Sekuritas dan Bursa AS (SEC) akan membuat posisi broker-dealer yang sama menghadapi potongan modal berbeda tergantung stablecoin yang dipilih. Hal ini dapat memengaruhi preferensi pasar terhadap stablecoin tertentu.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-net-capital-print.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T21:30:02"
   },
   {
    "id": 11862,
@@ -222,7 +236,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg",
-   "a": "18 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T04:43:46"
@@ -264,7 +278,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-78900096-scaled-e1797590901549.jpg",
-   "a": "11 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T11:17:06"
@@ -306,7 +320,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg",
-   "a": "8 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T14:35:31"
