@@ -1,5 +1,5 @@
 {
- "total": 32,
+ "total": 22,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -18,20 +18,6 @@
    "published_at": "2026-12-18T01:00:16"
   },
   {
-   "id": 11916,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Coinbase dan US$11 Miliar Taruhan Saham Tokenisasi Menghadapi Ujian Terbesar: ETF BlackRock",
-   "x": "Coinbase menambahkan token ETF BlackRock ke bisnis saham tokenisasi senilai $11 miliar miliknya. Dua hal ini bisa menentukan apakah pembeli akan berminat.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/coinbase-blackrock-etf-token-base",
-   "img": "https://assets.beincrypto.com/img/8aJ__o91V8h7R2GzuYV1lYTOqns=/smart/cf1270c522de42a3b392a722f5088a99",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-16T16:49:35"
-  },
-  {
    "id": 12177,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -40,7 +26,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/trump-stablecoin-reserve-interest",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/usd1-holder-yield-access.webp",
-   "a": "17 menit lalu",
+   "a": "3 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T17:30:06"
@@ -60,48 +46,6 @@
    "published_at": "2026-12-17T13:00:00"
   },
   {
-   "id": 11928,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Pasokan stablecoin terendah sejak 2025",
-   "x": "Volume perdagangan di bursa kripto Hyperliquid anjlok 56% setelah mencatat rekor minggu sebelumnya. Hal ini menunjukkan sensitivitas platform terhadap fluktuasi pasar.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/untitled_Resize_2026-12-16_16-42-42.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T16:45:04"
-  },
-  {
-   "id": 11937,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Coinbase tambahkan ETF BlackRock ke jajaran produknya",
-   "x": "Bursa kripto Coinbase kini menawarkan token yang melacak 11 dana iShares BlackRock, termasuk obligasi negara dan ekuitas internasional. Ini memungkinkan investor non-AS yang memenuhi syarat untuk berdagang secara permissionless.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T13:01:02"
-  },
-  {
-   "id": 12175,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "BNB Chain bawa emas fisik Hong Kong ke blockchain untuk perdagangan 24 jam",
-   "x": "BNB Chain akan mengintegrasikan emas fisik Hong Kong ke dalam blockchain-nya. Inisiatif ini memungkinkan perdagangan emas 24 jam, pinjaman, dan pemanfaatan melalui DeFi.",
-   "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/bnb-chain-akan-boyong-emas-fisik-hong-kong-ke-blockchain-bisa-diperdagangkan-24-jam",
-   "img": null,
-   "a": "8 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T09:30:23"
-  },
-  {
    "id": 12034,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -114,6 +58,34 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-17T16:37:49"
+  },
+  {
+   "id": 12025,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Bitcoin Turun 32%, Aset Tokenisasi Naik 65%",
+   "x": "Regulator AS menguraikan rencana dua tahun untuk pasar aset digital yang ditokenisasi. Hal ini menunjukkan pergeseran fokus regulator terhadap inovasi tokenisasi.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+   "img": null,
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T17:00:00"
+  },
+  {
+   "id": 12175,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "BNB Chain bawa emas fisik Hong Kong ke blockchain untuk perdagangan 24 jam",
+   "x": "BNB Chain akan mengintegrasikan emas fisik Hong Kong ke dalam blockchain-nya. Inisiatif ini memungkinkan perdagangan emas 24 jam, pinjaman, dan pemanfaatan melalui DeFi.",
+   "w": "Blockchainmedia.id",
+   "url": "https://blockchainmedia.id/bnb-chain-akan-boyong-emas-fisik-hong-kong-ke-blockchain-bisa-diperdagangkan-24-jam",
+   "img": null,
+   "a": "11 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-19T09:30:23"
   },
   {
    "id": 11964,
@@ -144,20 +116,6 @@
    "published_at": "2026-12-17T20:55:43"
   },
   {
-   "id": 12025,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Bitcoin Turun 32%, Aset Tokenisasi Naik 65%",
-   "x": "Regulator AS menguraikan rencana dua tahun untuk pasar aset digital yang ditokenisasi. Hal ini menunjukkan pergeseran fokus regulator terhadap inovasi tokenisasi.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-   "img": null,
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-17T17:00:00"
-  },
-  {
    "id": 12086,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -172,34 +130,6 @@
    "published_at": "2026-12-18T05:00:00"
   },
   {
-   "id": 11939,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Tether lampaui Ethereum meski USDT menyusut",
-   "x": "Tether (USDT) melampaui Ethereum sebagai aset kripto terbesar kedua dunia, meskipun nilai pasarnya menurun. Kapitalisasi pasar USDT kini unggul tipis dari Ethereum.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-ethereum-valuation-descent.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T16:30:47"
-  },
-  {
-   "id": 12152,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Staf SEC beri kelonggaran untuk tokenisasi saham Bullish, Equiniti",
-   "x": "Keputusan staf Komisi Sekuritas dan Bursa AS (SEC) memberikan kelonggaran untuk tokenisasi saham oleh Bullish dan Equiniti. Ini merupakan perkembangan kedua kalinya dalam seminggu terkait tokenisasi sekuritas.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png",
-   "a": "21 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T20:42:03"
-  },
-  {
    "id": 12133,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -208,24 +138,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2229941452-scaled.jpg",
-   "a": "23 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T18:06:12"
-  },
-  {
-   "id": 11920,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Jika Semua Orang Trading Stock Perps, Mengapa Masih Perlu Tokenized Shares?",
-   "x": "Perdagangan perpetual saham melampaui $200 miliar per minggu. Dua CEO menjelaskan mengapa saham ter-tokenisasi masih penting untuk kepemilikan, dividen, dan jaminan.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/stock-perps-vs-tokenisasi-saham-ceo-beri-reaksi",
-   "img": "https://assets.beincrypto.com/img/H_t3V5hh81ZfOPtQMT29UfR852E=/smart/f0a3c15f81a54cc2a15e4e07f18c91c1",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-16T13:49:58"
   },
   {
    "id": 12017,
@@ -242,32 +158,18 @@
    "published_at": "2026-12-17T09:30:26"
   },
   {
-   "id": 12102,
+   "id": 12152,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Aave pertimbangkan kontribusi kas $53 juta untuk lunasi utang Kelp di Ethereum",
-   "x": "Aave berencana menggunakan kasnya untuk menutupi utang likuidasi di Ethereum, namun masih ada kekurangan dana di jaringan Arbitrum. Hal ini menunjukkan tantangan dalam pengelolaan utang lintas jaringan.",
+   "t": "Staf SEC beri kelonggaran untuk tokenisasi saham Bullish, Equiniti",
+   "x": "Keputusan staf Komisi Sekuritas dan Bursa AS (SEC) memberikan kelonggaran untuk tokenisasi saham oleh Bullish dan Equiniti. Ini merupakan perkembangan kedua kalinya dalam seminggu terkait tokenisasi sekuritas.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg",
+   "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png",
    "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-18T12:00:07"
-  },
-  {
-   "id": 12154,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Binance tambah kontrak berjangka abadi diselesaikan USDC",
-   "x": "Bursa kripto Binance memperluas kemitraan dengan Circle dengan meluncurkan empat produk derivatif baru yang diselesaikan dalam stablecoin USDC. Ini memungkinkan investor mengakses pasar aset tradisional melalui instrumen kripto.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302659444-scaled.jpg",
-   "a": "20 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T21:16:29"
+   "published_at": "2026-12-18T20:42:03"
   },
   {
    "id": 12111,
@@ -284,32 +186,46 @@
    "published_at": "2026-12-18T10:00:00"
   },
   {
-   "id": 11942,
+   "id": 12154,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Batas waktu stablecoin Inggris 24 jam bisa tertunda hingga Senin",
-   "x": "Aturan baru di Inggris menetapkan batas waktu 24 jam untuk penyelesaian pembayaran stablecoin. Namun, rute pencairan dana akan menentukan kapan investor benar-benar bisa menggunakan aset mereka.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/why-the-uks-24-hour-stablecoin-deadline-could-still-leave-you-waiting-until-monday",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/sterling-payout-route-junction.webp",
-   "a": "3 hari lalu",
+   "t": "Binance tambah kontrak berjangka abadi diselesaikan USDC",
+   "x": "Bursa kripto Binance memperluas kemitraan dengan Circle dengan meluncurkan empat produk derivatif baru yang diselesaikan dalam stablecoin USDC. Ini memungkinkan investor mengakses pasar aset tradisional melalui instrumen kripto.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302659444-scaled.jpg",
+   "a": "23 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T13:30:20"
+   "published_at": "2026-12-18T21:16:29"
   },
   {
-   "id": 11931,
+   "id": 12172,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Dana tokenisasi Securitize bisa jadi agunan DeFi di Injective",
-   "x": "Securitize menambahkan dana tokenisasi aset dunia nyata ke platform Injective. Dana tersebut kini dapat digunakan sebagai agunan dalam ekosistem DeFi.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264548467-scaled.jpg",
-   "a": "3 hari lalu",
+   "t": "Evernorth butuh 20 juta XRP tambahan agar tetap stabil",
+   "x": "Evernorth menambah kepemilikan XRP di kas perusahaan untuk mempertahankan nilai aset yang mendasari sahamnya. Perusahaan ini membeli jutaan XRP tambahan dalam beberapa minggu.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/evernorth-xrp-share-press.webp",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T14:00:00"
+   "published_at": "2026-12-19T08:30:39"
+  },
+  {
+   "id": 12102,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Aave pertimbangkan kontribusi kas $53 juta untuk lunasi utang Kelp di Ethereum",
+   "x": "Aave berencana menggunakan kasnya untuk menutupi utang likuidasi di Ethereum, namun masih ada kekurangan dana di jaringan Arbitrum. Hal ini menunjukkan tantangan dalam pengelolaan utang lintas jaringan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-18T12:00:07"
   },
   {
    "id": 12006,
@@ -326,20 +242,6 @@
    "published_at": "2026-12-17T08:33:09"
   },
   {
-   "id": 12172,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Evernorth butuh 20 juta XRP tambahan agar tetap stabil",
-   "x": "Evernorth menambah kepemilikan XRP di kas perusahaan untuk mempertahankan nilai aset yang mendasari sahamnya. Perusahaan ini membeli jutaan XRP tambahan dalam beberapa minggu.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/evernorth-xrp-share-press.webp",
-   "a": "9 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T08:30:39"
-  },
-  {
    "id": 11962,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -348,24 +250,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2305766397-594x594-1.jpg",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-16T19:21:42"
-  },
-  {
-   "id": 11959,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Emas, Bitcoin Menghadapi Kenaikan Suku Bunga Tiga Kali Pertama dalam Sejarah, dan Satu Bank Masih Bisa Menggagalkannya",
-   "x": "BoE, ECB, dan BoJ bisa saja memberikan kenaikan suku bunga tiga kali sekaligus untuk pertama kalinya dalam sejarah. Lihat apa artinya bagi emas, perak, dan Bitcoin.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/kenaikan-suku-bunga-tiga-kali-bitcoin-emas-perak",
-   "img": "https://assets.beincrypto.com/img/VEWR1r33n2GUgannbX_NhBhyfRM=/smart/ca3821d83f4e4979b77ad41e16bc0e5f",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-16T19:09:29"
   },
   {
    "id": 12123,
@@ -382,32 +270,18 @@
    "published_at": "2026-12-18T08:55:36"
   },
   {
-   "id": 11926,
+   "id": 11959,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Reli Yuan 4% Berisiko karena Imbal Hasil Obligasi Cina Turun jadi Sepertiga Amerika",
-   "x": "Imbal hasil obligasi Cina mencapai rekor terendah di bawah 1,5% saat The Fed menaikkan suku bunga. Lihat mengapa hal itu membuat reli yuan pada 2026 berisiko.",
+   "t": "Emas, Bitcoin Menghadapi Kenaikan Suku Bunga Tiga Kali Pertama dalam Sejarah, dan Satu Bank Masih Bisa Menggagalkannya",
+   "x": "BoE, ECB, dan BoJ bisa saja memberikan kenaikan suku bunga tiga kali sekaligus untuk pertama kalinya dalam sejarah. Lihat apa artinya bagi emas, perak, dan Bitcoin.",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/imbal-hasil-obligasi-cina-rekor-rendah-yuan",
-   "img": "https://assets.beincrypto.com/img/SbVuHpjLHQKjU1G1jDoqz7TjVu0=/smart/3d09593cc4dc44aa8d8d12dafd6db428",
+   "url": "https://id.beincrypto.com/kenaikan-suku-bunga-tiga-kali-bitcoin-emas-perak",
+   "img": "https://assets.beincrypto.com/img/VEWR1r33n2GUgannbX_NhBhyfRM=/smart/ca3821d83f4e4979b77ad41e16bc0e5f",
    "a": "3 hari lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-16T11:58:59"
-  },
-  {
-   "id": 11945,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Inflasi Bitcoin rendah, imbal hasil obligasi negara turun, tapi pembeli masih minim",
-   "x": "Meskipun Bitcoin mengalami inflasi yang lebih rendah dan imbal hasil obligasi negara menurun, minat beli dari investor masih belum terlihat signifikan. Arus dana masuk ETF yang berkelanjutan dibutuhkan untuk menopang kenaikan harga.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-rebound-ladder.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T10:00:09"
+   "published_at": "2026-12-16T19:09:29"
   },
   {
    "id": 12038,
@@ -422,20 +296,6 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-17T14:40:30"
-  },
-  {
-   "id": 11927,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Emas Catat Tahun Terburuk Sejak 2013, dan Wall Street Bertaruh pada 2027",
-   "x": "Emas membuka tahun 2026 sebagai perdagangan paling ramai di Wall Street. Yield obligasi yang naik dan penguatan dolar sejak itu membuat emas hampir mengalami tahun terburuknya sejak 2013. Sekarang, survei yang menandai…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/emas-tahun-terburuk-sejak-2013-2027",
-   "img": "https://assets.beincrypto.com/img/mpmUv9uIL7PhYvWZIHyqeFUv9XY=/smart/7f3be3f9391246c988ae2eca64bbf5db",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-16T10:35:09"
   },
   {
    "id": 12039,

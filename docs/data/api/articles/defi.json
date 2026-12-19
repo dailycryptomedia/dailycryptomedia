@@ -1,5 +1,5 @@
 {
- "total": 16,
+ "total": 13,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,7 +26,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/aave-treasury-reserve-tray.webp",
-   "a": "20 jam lalu",
+   "a": "23 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T21:10:16"
@@ -54,7 +54,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T20:05:06"
@@ -68,24 +68,24 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T18:46:03"
   },
   {
-   "id": 11929,
+   "id": 12182,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Initia alami peretasan $3,5 juta, serangan ketiga dalam dua bulan",
-   "x": "Protokol Initia kembali menjadi korban peretasan, kali ini senilai $3,5 juta. Total kerugian akibat tiga serangan sejak Oktober mencapai sekitar $6,8 juta.",
+   "t": "Peretas Gala Games raup $4,5 juta dari eksploitasi, terkait serangan Fusionist",
+   "x": "Peretas berhasil mencuri aset senilai $4,5 juta dari Gala Games melalui eksploitasi jembatan Ethereum, yang diduga terkait dengan serangan sebelumnya pada Fusionist. Insiden ini menyoroti risiko keamanan pada protokol DeFi.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-940720432-scaled.jpg",
-   "a": "3 hari lalu",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg",
+   "a": "2 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T16:07:03"
+   "published_at": "2026-12-19T18:32:21"
   },
   {
    "id": 12071,
@@ -130,48 +130,6 @@
    "published_at": "2026-12-18T02:00:44"
   },
   {
-   "id": 11910,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Staking Ethereum tetap kuat meski ada antrean keluar 1,5 juta ETH",
-   "x": "Antrean keluar staking Ethereum mencapai 1,52 juta ETH. Namun, pembaruan Glamsterdam berpotensi memangkas waktu tunggu penarikan dari 26 hari menjadi sekitar seminggu.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T13:15:00"
-  },
-  {
-   "id": 11924,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Kerugian Kripto Cetak Rekor US$9,62 Miliar, CertiK Desak Langkah Keamanan yang Lebih Luas pada 2027",
-   "x": "Industri kripto mencatat kerugian sebesar US$9,62 miliar akibat peretasan, eksploitasi, dan penipuan selama periode 1 Januari hingga 14 Desember 2026. Angka tersebut menjadi rekor tertinggi, menurut laporan terbaru…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/certik-desak-aksi-keamanan-lebih-luas-2027",
-   "img": "https://assets.beincrypto.com/img/472ik_57yXniUlebqcArrCVqUTw=/smart/ae65d810a6ce435b89b40d25f91cb534",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-16T13:16:12"
-  },
-  {
-   "id": 12179,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Flare hentikan dua rute pembayaran XRP akhir tahun ini",
-   "x": "Flare akan menghentikan dua rute pembayaran yang menggunakan XRP. Pengguna yang terdampak perlu beralih ke Core Vault dan memantau status transaksi mereka.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-vault-intake.webp",
-   "a": "2 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T14:53:26"
-  },
-  {
    "id": 11975,
    "k": "defi",
    "cat": "DeFi",
@@ -186,6 +144,20 @@
    "published_at": "2026-12-17T00:44:15"
   },
   {
+   "id": 12179,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Flare hentikan dua rute pembayaran XRP akhir tahun ini",
+   "x": "Flare akan menghentikan dua rute pembayaran yang menggunakan XRP. Pengguna yang terdampak perlu beralih ke Core Vault dan memantau status transaksi mereka.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-vault-intake.webp",
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-19T14:53:26"
+  },
+  {
    "id": 12074,
    "k": "defi",
    "cat": "DeFi",
@@ -198,20 +170,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T22:40:30"
-  },
-  {
-   "id": 11912,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "ZKsync hapus persetujuan pemegang token untuk pembaruan protokol",
-   "x": "ZKsync melakukan perombakan tata kelola yang menghapus 'Penjaga ZKsync' dan memindahkan kekuasaan veto ke yayasan. Hal ini memungkinkan pembaruan protokol tanpa persetujuan wajib pemegang token.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z38KGDG022TNJQP326JRNK/hi-blockchain-based-voting-systems-have-potential-despite-security-concerns.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T10:26:07"
   },
   {
    "id": 12100,

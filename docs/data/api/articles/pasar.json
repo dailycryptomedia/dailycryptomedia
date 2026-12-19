@@ -1,5 +1,5 @@
 {
- "total": 112,
+ "total": 101,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,10 +12,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/tentara-as-polymarket-maduro-taruhan-vonis",
    "img": "https://assets.beincrypto.com/img/49Vu6Z3s0rV2FWT4Dkmx_i_Gw-k=/smart/68b9a687eebf46159c5cec1c7ddc5df6",
-   "a": "4 jam lalu",
+   "a": "7 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-19T13:09:36"
+  },
+  {
+   "id": 12183,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Solana kehilangan pangsa pasar meski saham tokenisasi tumbuh 28 kali lipat",
+   "x": "Solana mengalami penurunan pangsa pasar meskipun perdagangan saham tokenisasi di jaringannya melonjak pesat. Hal ini menunjukkan adanya pergeseran preferensi dalam ekosistem aset digital.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-trading-loading-platform.webp",
+   "a": "17 menit lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-19T20:30:04"
   },
   {
    "id": 12050,
@@ -32,18 +46,18 @@
    "published_at": "2026-12-17T22:02:28"
   },
   {
-   "id": 11935,
+   "id": 12065,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "CEO Nvidia akui hubungan lain di tengah masalah hukum",
-   "x": "CEO Nvidia dilaporkan mengakui hubungan tambahan dengan warga negara asing saat memberikan kesaksian rahasia. Pihak berwenang sedang menyelidiki dugaan pelanggaran bisnis.",
+   "t": "Panel Senat ancam paksa Ketua Dewan Nvidia bersaksi soal ekspor chip AI ke Tiongkok",
+   "x": "Anggota parlemen AS ingin meminta keterangan dari dewan direksi Nvidia terkait pengawasan kontrol ekspor chip AI. Penyelidikan ini bertujuan mengungkap bagaimana chip AI yang dibatasi bisa sampai ke Tiongkok.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/11/jensen-huang-nvidia-decrypt-style-04-gID_7.jpg",
-   "a": "3 hari lalu",
+   "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T17:15:02"
+   "published_at": "2026-12-17T21:35:52"
   },
   {
    "id": 12019,
@@ -58,20 +72,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T13:00:22"
-  },
-  {
-   "id": 11941,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Rumah sakit Singapura kurangi tindak lanjut spesialis dengan AI",
-   "x": "Studi menemukan penurunan jumlah kunjungan tindak lanjut pasien di rumah sakit yang menggunakan AI untuk perawatan alergi. Dampak pada perawatan lanjutan masih perlu diteliti lebih lanjut.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/singapore-hospital-recorded-17-fewer-specialist-follow-ups-per-100-patients-in-ai-assisted-allergy-care",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/allergy-checkin-care-loop.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T14:30:28"
   },
   {
    "id": 12026,
@@ -102,6 +102,20 @@
    "published_at": "2026-12-16T23:48:35"
   },
   {
+   "id": 12136,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Buku order XRP Gemini yang tipis timbulkan kekhawatiran lonjakan harga",
+   "x": "Buku order XRP di bursa Gemini dilaporkan sangat tipis, menimbulkan kekhawatiran akan potensi lonjakan harga yang tajam. Hal ini dapat memengaruhi stabilitas pasar aset digital tersebut.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/gemini-xrp-depth-test.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-18T17:25:19"
+  },
+  {
    "id": 11974,
    "k": "pasar",
    "cat": "Pasar",
@@ -116,18 +130,18 @@
    "published_at": "2026-12-17T05:14:29"
   },
   {
-   "id": 12065,
+   "id": 12159,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Panel Senat ancam paksa Ketua Dewan Nvidia bersaksi soal ekspor chip AI ke Tiongkok",
-   "x": "Anggota parlemen AS ingin meminta keterangan dari dewan direksi Nvidia terkait pengawasan kontrol ekspor chip AI. Penyelidikan ini bertujuan mengungkap bagaimana chip AI yang dibatasi bisa sampai ke Tiongkok.",
+   "t": "Pencurian kripto capai rekor $10 miliar pada 2026, Korea Utara dalang utama",
+   "x": "Total kerugian akibat pencurian aset kripto mencapai lebih dari $10 miliar pada 2026, meningkat dua kali lipat dari tahun sebelumnya. Korea Utara disebut sebagai pelaku utama, mengindikasikan tantangan keamanan siber yang terus meningkat.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/nvidia-logo-decrypt-style-1-gID_7.png",
-   "a": "kemarin",
+   "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/11/north-korea-lazarus-group-dprk-hacker-decrypt-style-02-gID_7.jpg",
+   "a": "23 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-17T21:35:52"
+   "published_at": "2026-12-18T21:36:02"
   },
   {
    "id": 12173,
@@ -138,24 +152,10 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/4-kejadian-kripto-paling-nyeleneh-sepanjang-2026-ada-sapinya-loh",
    "img": null,
-   "a": "5 jam lalu",
+   "a": "8 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T12:30:58"
-  },
-  {
-   "id": 12136,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Buku order XRP Gemini yang tipis timbulkan kekhawatiran lonjakan harga",
-   "x": "Buku order XRP di bursa Gemini dilaporkan sangat tipis, menimbulkan kekhawatiran akan potensi lonjakan harga yang tajam. Hal ini dapat memengaruhi stabilitas pasar aset digital tersebut.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/gemini-xrp-depth-test.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T17:25:19"
   },
   {
    "id": 12010,
@@ -186,6 +186,20 @@
    "published_at": "2026-12-17T12:57:12"
   },
   {
+   "id": 12016,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Token Initia Melonjak Lebih dari 25% Sehari Meski Mengalami Peretasan Ketiga dalam Delapan Minggu",
+   "x": "Initia menghentikan blockchainnya setelah peretasan ketiga dalam delapan minggu, namun tokennya melonjak lebih dari 25%. Peristiwa ini menyoroti volatilitas pasar dan tantangan keamanan di ekosistem kripto.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/initia-bypassed-security-gate.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T11:04:22"
+  },
+  {
    "id": 12021,
    "k": "pasar",
    "cat": "Pasar",
@@ -200,18 +214,18 @@
    "published_at": "2026-12-17T17:35:38"
   },
   {
-   "id": 12159,
+   "id": 12139,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Pencurian kripto capai rekor $10 miliar pada 2026, Korea Utara dalang utama",
-   "x": "Total kerugian akibat pencurian aset kripto mencapai lebih dari $10 miliar pada 2026, meningkat dua kali lipat dari tahun sebelumnya. Korea Utara disebut sebagai pelaku utama, mengindikasikan tantangan keamanan siber yang terus meningkat.",
+   "t": "Coinbase hentikan penyedia verifikasi identitas pasca kebocoran data",
+   "x": "Coinbase menghentikan kerja sama dengan penyedia verifikasi identitas setelah terjadi kebocoran data pelanggan. Bursa kripto ini menegaskan dana nasabah tetap aman.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/11/north-korea-lazarus-group-dprk-hacker-decrypt-style-02-gID_7.jpg",
-   "a": "20 jam lalu",
+   "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-18T21:36:02"
+   "published_at": "2026-12-18T17:52:03"
   },
   {
    "id": 12094,
@@ -226,20 +240,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T06:00:12"
-  },
-  {
-   "id": 12016,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Token Initia Melonjak Lebih dari 25% Sehari Meski Mengalami Peretasan Ketiga dalam Delapan Minggu",
-   "x": "Initia menghentikan blockchainnya setelah peretasan ketiga dalam delapan minggu, namun tokennya melonjak lebih dari 25%. Peristiwa ini menyoroti volatilitas pasar dan tantangan keamanan di ekosistem kripto.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/initias-token-jumps-more-than-25-in-a-day-despite-a-third-hack-in-eight-weeks",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/initia-bypassed-security-gate.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-17T11:04:22"
   },
   {
    "id": 12115,
@@ -270,6 +270,20 @@
    "published_at": "2026-12-18T13:54:09"
   },
   {
+   "id": 12158,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Mobil otonom Waymo catat 84% lebih sedikit kecelakaan cedera dibanding sopir manusia",
+   "x": "Perbandingan baru dari perusahaan robotaxi Waymo menunjukkan penurunan signifikan dalam insiden kecelakaan yang menyebabkan cedera dibandingkan pengemudi manusia. Ini menyoroti kemajuan teknologi kendaraan otonom.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/waymo-six-city-expansion.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-18T20:00:19"
+  },
+  {
    "id": 11950,
    "k": "pasar",
    "cat": "Pasar",
@@ -284,18 +298,18 @@
    "published_at": "2026-12-16T23:54:23"
   },
   {
-   "id": 12139,
+   "id": 11969,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Coinbase hentikan penyedia verifikasi identitas pasca kebocoran data",
-   "x": "Coinbase menghentikan kerja sama dengan penyedia verifikasi identitas setelah terjadi kebocoran data pelanggan. Bursa kripto ini menegaskan dana nasabah tetap aman.",
+   "t": "GPT-6.3 Astra makin canggih, bisa tebak informasi tersembunyi",
+   "x": "Model AI terbaru OpenAI, GPT-6.3 Astra, menunjukkan kemampuan inferensi informasi yang mengkhawatirkan terkait privasi. Perkembangan ini relevan bagi pemahaman risiko teknologi AI di masa depan.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
-   "a": "23 jam lalu",
+   "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-18T17:52:03"
+   "published_at": "2026-12-16T22:15:02"
   },
   {
    "id": 12168,
@@ -306,24 +320,10 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/harga-kripto-monad-melonjak-49-persen-dari-titik-terendah-apa-pemicunya",
    "img": null,
-   "a": "14 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T03:00:36"
-  },
-  {
-   "id": 12158,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Mobil otonom Waymo catat 84% lebih sedikit kecelakaan cedera dibanding sopir manusia",
-   "x": "Perbandingan baru dari perusahaan robotaxi Waymo menunjukkan penurunan signifikan dalam insiden kecelakaan yang menyebabkan cedera dibandingkan pengemudi manusia. Ini menyoroti kemajuan teknologi kendaraan otonom.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/waymo-six-city-expansion.webp",
-   "a": "21 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T20:00:19"
   },
   {
    "id": 12024,
@@ -334,7 +334,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/tyler-prahm-lmV3gJSAgbo-unsplash-scaled.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T18:05:02"
@@ -354,6 +354,20 @@
    "published_at": "2026-12-17T05:38:54"
   },
   {
+   "id": 12121,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Solana berpacu amankan deposit bursa kripto dari serangan kuantum",
+   "x": "Solana mengembangkan mekanisme baru untuk melindungi deposit bursa kripto dari potensi serangan kuantum di masa depan. Langkah ini krusial untuk menjaga keamanan aset digital di era komputasi kuantum.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-linked-settlement-proof.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-18T11:20:29"
+  },
+  {
    "id": 11995,
    "k": "pasar",
    "cat": "Pasar",
@@ -368,18 +382,18 @@
    "published_at": "2026-12-17T10:51:54"
   },
   {
-   "id": 11936,
+   "id": 12124,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Bitcoin terus merosot di tengah ketakutan ekstrem pasar kripto",
-   "x": "Harga Bitcoin mendekati level terendah Desember akibat penarikan dana ETF dan antisipasi kenaikan suku bunga. Potensi penurunan lebih lanjut menuju $40.000 mengintai sebelum akhir tahun.",
+   "t": "Peretas Korea Utara samarkan diri jadi 'CITA Lab' untuk targetkan staf DevOps",
+   "x": "FBI mengungkap peretas Korea Utara menyamar sebagai perusahaan kripto untuk menanam malware dan mencuri aset digital. Modus ini menargetkan staf DevOps melalui lowongan kerja palsu dan tes kode.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png",
-   "a": "3 hari lalu",
+   "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T16:18:09"
+   "published_at": "2026-12-18T13:18:36"
   },
   {
    "id": 11985,
@@ -394,20 +408,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T03:30:39"
-  },
-  {
-   "id": 12121,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Solana berpacu amankan deposit bursa kripto dari serangan kuantum",
-   "x": "Solana mengembangkan mekanisme baru untuk melindungi deposit bursa kripto dari potensi serangan kuantum di masa depan. Langkah ini krusial untuk menjaga keamanan aset digital di era komputasi kuantum.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-linked-settlement-proof.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T11:20:29"
   },
   {
    "id": 11976,
@@ -438,6 +438,20 @@
    "published_at": "2026-12-18T13:19:17"
   },
   {
+   "id": 11966,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Robot AI AI takluk hadapi rintangan, akurasi turun drastis",
+   "x": "Robot pengendali AI mengalami penurunan keberhasilan dari 97% menjadi 18% saat menghadapi hambatan dalam simulasi. Kegagalan ini menyoroti keterbatasan teknologi AI saat ini dalam skenario kompleks.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/an-ai-robot-controller-went-from-97-success-to-18-when-researchers-put-obstacles-in-its-way",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/robot-planning-field.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T21:10:25"
+  },
+  {
    "id": 12101,
    "k": "pasar",
    "cat": "Pasar",
@@ -452,18 +466,18 @@
    "published_at": "2026-12-18T13:51:47"
   },
   {
-   "id": 11969,
+   "id": 12125,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "GPT-6.3 Astra makin canggih, bisa tebak informasi tersembunyi",
-   "x": "Model AI terbaru OpenAI, GPT-6.3 Astra, menunjukkan kemampuan inferensi informasi yang mengkhawatirkan terkait privasi. Perkembangan ini relevan bagi pemahaman risiko teknologi AI di masa depan.",
+   "t": "Anthropic tawarkan $100 juta untuk uji ide biologi Claude",
+   "x": "Perusahaan AI Anthropic menawarkan dana besar untuk menguji ide-ide inovatif terkait biologi menggunakan model AI mereka. Inisiatif ini menunjukkan potensi kolaborasi antara kecerdasan buatan dan penelitian ilmiah.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2020/01/shutterstock_12431199641-gID_7.jpg",
-   "a": "2 hari lalu",
+   "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-claude-gID_7.jpg",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T22:15:02"
+   "published_at": "2026-12-18T13:07:43"
   },
   {
    "id": 12167,
@@ -474,24 +488,10 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/harga-bitcoin-jelang-natal-2026-akankah-terjadi-santa-claus-rally-ini-data-10-tahun-terakhir",
    "img": null,
-   "a": "14 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T03:30:15"
-  },
-  {
-   "id": 11966,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Robot AI AI takluk hadapi rintangan, akurasi turun drastis",
-   "x": "Robot pengendali AI mengalami penurunan keberhasilan dari 97% menjadi 18% saat menghadapi hambatan dalam simulasi. Kegagalan ini menyoroti keterbatasan teknologi AI saat ini dalam skenario kompleks.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/an-ai-robot-controller-went-from-97-success-to-18-when-researchers-put-obstacles-in-its-way",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/robot-planning-field.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T21:10:25"
   },
   {
    "id": 12031,
@@ -522,6 +522,20 @@
    "published_at": "2026-12-18T06:00:00"
   },
   {
+   "id": 12043,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Amazon sebut Claude butuh 3 hari verifikasi kode pasca-kuantum",
+   "x": "",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/amazon-says-claude-needed-at-most-three-days-per-build-to-verify-post-quantum-code",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/compiled-build-proof-variants.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T15:25:04"
+  },
+  {
    "id": 11952,
    "k": "pasar",
    "cat": "Pasar",
@@ -536,18 +550,18 @@
    "published_at": "2026-12-16T21:19:53"
   },
   {
-   "id": 12124,
+   "id": 11971,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Peretas Korea Utara samarkan diri jadi 'CITA Lab' untuk targetkan staf DevOps",
-   "x": "FBI mengungkap peretas Korea Utara menyamar sebagai perusahaan kripto untuk menanam malware dan mencuri aset digital. Modus ini menargetkan staf DevOps melalui lowongan kerja palsu dan tes kode.",
+   "t": "Anthropic tolak bagikan laporan keamanan AI ke anggota parlemen Inggris",
+   "x": "Pengembang AI Anthropic menolak memberikan laporan lengkap mengenai keamanan kecerdasan buatan kepada anggota parlemen Inggris karena risiko komersial dan keamanan. Hal ini menimbulkan pertanyaan tentang transparansi pengembangan AI.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg",
-   "a": "kemarin",
+   "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-18T13:18:36"
+   "published_at": "2026-12-16T19:46:03"
   },
   {
    "id": 11987,
@@ -562,20 +576,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T02:30:21"
-  },
-  {
-   "id": 12043,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Amazon sebut Claude butuh 3 hari verifikasi kode pasca-kuantum",
-   "x": "",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/amazon-says-claude-needed-at-most-three-days-per-build-to-verify-post-quantum-code",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/compiled-build-proof-variants.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-17T15:25:04"
   },
   {
    "id": 12081,
@@ -606,6 +606,20 @@
    "published_at": "2026-12-18T12:48:31"
   },
   {
+   "id": 12064,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Ripple lepaskan 3,6 miliar XRP di tahun terberat token",
+   "x": "Ripple melepaskan 3,6 miliar XRP sepanjang tahun ini, yang dianggap sebagai salah satu periode tersulit bagi token tersebut. Perusahaan perlu mengunci kembali sebagian XRP untuk menyamai kuota bulanan tahun sebelumnya.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-escrow-return-loop.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T19:00:10"
+  },
+  {
    "id": 11993,
    "k": "pasar",
    "cat": "Pasar",
@@ -620,46 +634,32 @@
    "published_at": "2026-12-17T12:30:46"
   },
   {
-   "id": 12125,
+   "id": 11972,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Anthropic tawarkan $100 juta untuk uji ide biologi Claude",
-   "x": "Perusahaan AI Anthropic menawarkan dana besar untuk menguji ide-ide inovatif terkait biologi menggunakan model AI mereka. Inisiatif ini menunjukkan potensi kolaborasi antara kecerdasan buatan dan penelitian ilmiah.",
+   "t": "Cathie Wood beli lagi saham Coinbase dan Circle saat harganya anjlok",
+   "x": "ARK Innovation ETF kembali menambah kepemilikan saham Coinbase dan Circle senilai $16,2 juta. Pembelian ini terjadi saat kedua saham terkait aset kripto tersebut menyentuh level terendah dalam setahun.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/02/decrypt-style-anthropic-claude-gID_7.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T13:07:43"
-  },
-  {
-   "id": 11947,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Hampir 196 Juta Shiba Inu Dibakar dalam Sebulan, tapi Ada Fakta Mengejutkan di Baliknya",
-   "x": "Meskipun hampir 196 juta token Shiba Inu (SHIB) dibakar dalam sebulan terakhir, perhitungan pasokan terbaru mengungkap fakta yang mengejutkan. Hal ini berpotensi memengaruhi dinamika pasokan token meme tersebut.",
-   "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/hampir-196-juta-shiba-inu-dibakar-dalam-sebulan-tapi-ada-fakta-mengejutkan-di-baliknya",
-   "img": null,
+   "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg",
    "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T13:45:34"
+   "published_at": "2026-12-16T19:17:12"
   },
   {
-   "id": 12064,
+   "id": 12096,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Ripple lepaskan 3,6 miliar XRP di tahun terberat token",
-   "x": "Ripple melepaskan 3,6 miliar XRP sepanjang tahun ini, yang dianggap sebagai salah satu periode tersulit bagi token tersebut. Perusahaan perlu mengunci kembali sebagian XRP untuk menyamai kuota bulanan tahun sebelumnya.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-escrow-return-loop.webp",
+   "t": "PEPE Dekati Shiba Inu, Berapa Kenaikan Harga untuk Menyalipnya?",
+   "x": "PEPE hanya butuh kenaikan harga 19% untuk menyamai kapitalisasi pasar Shiba Inu (SHIB). Pertanyaan muncul apakah PEPE mampu melampaui kapitalisasi pasar SHIB.",
+   "w": "Blockchainmedia.id",
+   "url": "https://blockchainmedia.id/pepe-makin-dekat-dengan-shiba-inu-berapa-kenaikan-harga-yang-dibutuhkan-untuk-menyalipnya",
+   "img": null,
    "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-17T19:00:10"
+   "published_at": "2026-12-18T03:00:23"
   },
   {
    "id": 12027,
@@ -684,52 +684,10 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/marco-rubio-presiden-kripto-lebih-baik-daripada-trump",
    "img": "https://assets.beincrypto.com/img/1llS-tr1PiUor0Pl9wNJmU34eZw=/smart/a7e2cb554a9145488d13015397a58862",
-   "a": "2 jam lalu",
+   "a": "5 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-19T15:38:44"
-  },
-  {
-   "id": 11953,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Drift Foundation terus berupaya pemulihan meski Velocity tutup",
-   "x": "Upaya pemulihan aset kripto curian terus berjalan meskipun Velocity telah ditutup, dengan dana yang dibekukan atau terblokir masih bernilai jutaan dolar. Hal ini menunjukkan tantangan dalam mengembalikan aset digital yang hilang.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T20:20:56"
-  },
-  {
-   "id": 11971,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Anthropic tolak bagikan laporan keamanan AI ke anggota parlemen Inggris",
-   "x": "Pengembang AI Anthropic menolak memberikan laporan lengkap mengenai keamanan kecerdasan buatan kepada anggota parlemen Inggris karena risiko komersial dan keamanan. Hal ini menimbulkan pertanyaan tentang transparansi pengembangan AI.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/12/dario-amodei-anthropic-decrypt-style-03-gID_7.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T19:46:03"
-  },
-  {
-   "id": 12096,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "PEPE Dekati Shiba Inu, Berapa Kenaikan Harga untuk Menyalipnya?",
-   "x": "PEPE hanya butuh kenaikan harga 19% untuk menyamai kapitalisasi pasar Shiba Inu (SHIB). Pertanyaan muncul apakah PEPE mampu melampaui kapitalisasi pasar SHIB.",
-   "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/pepe-makin-dekat-dengan-shiba-inu-berapa-kenaikan-harga-yang-dibutuhkan-untuk-menyalipnya",
-   "img": null,
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T03:00:23"
   },
   {
    "id": 12122,
@@ -746,6 +704,48 @@
    "published_at": "2026-12-18T10:00:01"
   },
   {
+   "id": 11953,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Drift Foundation terus berupaya pemulihan meski Velocity tutup",
+   "x": "Upaya pemulihan aset kripto curian terus berjalan meskipun Velocity telah ditutup, dengan dana yang dibekukan atau terblokir masih bernilai jutaan dolar. Hal ini menunjukkan tantangan dalam mengembalikan aset digital yang hilang.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png",
+   "a": "3 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T20:20:56"
+  },
+  {
+   "id": 11973,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Departemen Kehakiman AS diretas oleh peretas AI manfaatkan celah Microsoft",
+   "x": "Sistem komunikasi darurat Departemen Kehakiman AS dilaporkan menjadi korban serangan siber yang dibantu AI. Serangan ini telah mengkompromikan server pemerintah dan perusahaan di puluhan negara.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/12/DOJ-gID_7.jpg",
+   "a": "3 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-16T18:19:29"
+  },
+  {
+   "id": 12169,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Memecoin TRUMP senilai US$48 juta dipindahkan ke kustodian, potensi ETF?",
+   "x": "Sebanyak 62 juta keping memecoin TRUMP senilai US$48,3 juta telah dipindahkan ke kustodian BitGo, memicu spekulasi tentang kemungkinan peluncuran ETF. Pergerakan aset yang signifikan ini menarik perhatian investor di pasar kripto.",
+   "w": "Blockchainmedia.id",
+   "url": "https://blockchainmedia.id/memecoin-trump-senilai-us48-juta-dipindahkan-ke-kustodian-akan-punya-etf-sendiri",
+   "img": null,
+   "a": "18 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-19T02:30:59"
+  },
+  {
    "id": 12011,
    "k": "pasar",
    "cat": "Pasar",
@@ -760,18 +760,32 @@
    "published_at": "2026-12-17T11:08:57"
   },
   {
-   "id": 11979,
+   "id": 12181,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Zcash NU8 Quantum Upgrade Baru Saja Aktif. Apa Fungsinya?",
-   "x": "Upgrade quantum Zcash NU8 sudah live. Lihat apa yang harus dipindahkan oleh holder ZEC, apa yang berubah untuk Sapling, dan apa yang tetap terekspos.",
+   "t": "Cina Bisa Menang dalam Perlombaan AI saat Saham AS Hadapi Risiko Lebih Besar di 2027",
+   "x": "Anthropic untuk pertama kalinya menembus nilai pasar US$2 triliun pada hari Jumat. Namun, para pengembang kini semakin banyak beralih ke alternatif dari Cina yang biayanya jauh lebih murah dibandingkan perusahaan AI…",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/zcash-nu8-upgrade-kuantum-sudah-aktif",
-   "img": "https://assets.beincrypto.com/img/i2iJNI3CzcjOGkrL66NTTFULoJU=/smart/794f505582034323a39a33ce4ef7f9e5",
-   "a": "2 hari lalu",
+   "url": "https://id.beincrypto.com/cina-ai-race-us-tech-stocks-risk-2027",
+   "img": "https://assets.beincrypto.com/img/1S24EMZO9dBYMk_Sil0d93CEEWU=/smart/9b3e36928e1c49b8a8afd2d41b8837c1",
+   "a": "2 jam lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-17T03:55:00"
+   "published_at": "2026-12-19T18:20:49"
+  },
+  {
+   "id": 12018,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Charles Hoskinson ingin eksekutif Cardano kaya dengan buat pemegang ADA kaya",
+   "x": "Pendiri Cardano mengusulkan struktur baru agar eksekutif mendapat keuntungan jika nilai ADA meningkat. Proposal ini bertujuan menyelaraskan kepentingan pengembang dengan investor.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-richer",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/cardano-trademark-bookbinding.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T08:10:45"
   },
   {
    "id": 11996,
@@ -788,46 +802,32 @@
    "published_at": "2026-12-17T09:26:02"
   },
   {
-   "id": 11972,
+   "id": 12128,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Cathie Wood beli lagi saham Coinbase dan Circle saat harganya anjlok",
-   "x": "ARK Innovation ETF kembali menambah kepemilikan saham Coinbase dan Circle senilai $16,2 juta. Pembelian ini terjadi saat kedua saham terkait aset kripto tersebut menyentuh level terendah dalam setahun.",
+   "t": "Lutnick perkirakan dakwaan segera menyusul untuk Alice Huang terkait skandal Nvidia",
+   "x": "Alice Huang, yang berada di pusat skandal Nvidia, diperkirakan akan segera menghadapi dakwaan. Kasus ini melibatkan dugaan penyelundupan chip dan menarik perhatian regulator serta anggota parlemen.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/12/cathie-wood-ark-invest-decrypt-style-02-gID_7.jpg",
-   "a": "2 hari lalu",
+   "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/11/alice-huang-decrypt-style-gID_7.jpg",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T19:17:12"
+   "published_at": "2026-12-18T10:31:02"
   },
   {
-   "id": 12169,
+   "id": 12097,
    "k": "pasar",
    "cat": "Pasar",
-   "t": "Memecoin TRUMP senilai US$48 juta dipindahkan ke kustodian, potensi ETF?",
-   "x": "Sebanyak 62 juta keping memecoin TRUMP senilai US$48,3 juta telah dipindahkan ke kustodian BitGo, memicu spekulasi tentang kemungkinan peluncuran ETF. Pergerakan aset yang signifikan ini menarik perhatian investor di pasar kripto.",
+   "t": "Worldcoin melonjak 18 persen didorong aktivitas futures dan ekspansi World ID",
+   "x": "Harga Worldcoin (WLD) melonjak signifikan di tengah aktivitas futures yang agresif. Ekspansi teknologi World ID ke industri AI juga menjadi pendorong kenaikan harga.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/memecoin-trump-senilai-us48-juta-dipindahkan-ke-kustodian-akan-punya-etf-sendiri",
+   "url": "https://blockchainmedia.id/worldcoin-melonjak-18-persen-apa-yang-sebenarnya-mendorong-kenaikannya",
    "img": null,
-   "a": "15 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-19T02:30:59"
-  },
-  {
-   "id": 12018,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Charles Hoskinson ingin eksekutif Cardano kaya dengan buat pemegang ADA kaya",
-   "x": "Pendiri Cardano mengusulkan struktur baru agar eksekutif mendapat keuntungan jika nilai ADA meningkat. Proposal ini bertujuan menyelaraskan kepentingan pengembang dengan investor.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/charles-hoskinson-wants-cardano-executives-to-get-rich-by-making-ada-holders-richer",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/cardano-trademark-bookbinding.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-17T08:10:45"
+   "published_at": "2026-12-18T02:30:52"
   },
   {
    "id": 12134,
