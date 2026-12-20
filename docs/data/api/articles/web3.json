@@ -1,5 +1,5 @@
 {
- "total": 10,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/xrp-ledger-pengujian-pasca-kuantum-alphanet",
    "img": "https://assets.beincrypto.com/img/xqmCCbj4zbWIcjHd3Mh09dhn_ss=/smart/8b78543662db45cf9672a34fb2b154df",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-18T01:35:44"
@@ -26,7 +26,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Canton-post-quantum-header-scaled.jpg",
-   "a": "32 menit lalu",
+   "a": "4 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T23:08:53"
@@ -40,7 +40,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-transparent-inspection-bay.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T01:10:45"
@@ -60,18 +60,18 @@
    "published_at": "2026-12-17T21:44:08"
   },
   {
-   "id": 12093,
+   "id": 12190,
    "k": "web3",
    "cat": "Web3",
-   "t": "Solana Percepat Upgrade Anti-Kuantum ke Februari 2027",
-   "x": "Solana mempercepat jadwal pembaruan keamanan anti-kuantum menjadi Februari 2027. Langkah ini bertujuan melindungi aset pengguna dan mekanisme konsensus jaringan dari ancaman komputasi kuantum.",
+   "t": "Starknet Siapkan 10 Juta STRK untuk Validator yang Terpilih",
+   "x": "Sejumlah validator Starknet menghentikan operasi karena pendapatan yang tidak memadai. Yayasan Starknet kini menyiapkan skema delegasi baru untuk mendukung validator terpilih.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/solana-percepat-upgrade-anti-kuantum-ke-februari-2027-apa-dampaknya-bagi-sol",
+   "url": "https://blockchainmedia.id/sejumlah-validator-tekor-dan-berhenti-beroperasi-starknet-siapkan-10-juta-strk-untuk-setiap-validator-terpilih",
    "img": null,
-   "a": "kemarin",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-18T06:15:43"
+   "published_at": "2026-12-20T02:00:31"
   },
   {
    "id": 12180,
@@ -82,7 +82,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
-   "a": "8 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T15:01:03"
@@ -130,6 +130,20 @@
    "published_at": "2026-12-18T21:31:21"
   },
   {
+   "id": 12093,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Solana Percepat Upgrade Anti-Kuantum ke Februari 2027",
+   "x": "Solana mempercepat jadwal pembaruan keamanan anti-kuantum menjadi Februari 2027. Langkah ini bertujuan melindungi aset pengguna dan mekanisme konsensus jaringan dari ancaman komputasi kuantum.",
+   "w": "Blockchainmedia.id",
+   "url": "https://blockchainmedia.id/solana-percepat-upgrade-anti-kuantum-ke-februari-2027-apa-dampaknya-bagi-sol",
+   "img": null,
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-18T06:15:43"
+  },
+  {
    "id": 12174,
    "k": "web3",
    "cat": "Web3",
@@ -138,7 +152,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/cosmos-atom-pangkas-penerbitan-koin-baru-22-persen-siapkan-cara-baru-tekan-inflasi",
    "img": null,
-   "a": "13 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T10:30:18"

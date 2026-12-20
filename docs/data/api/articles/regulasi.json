@@ -1,5 +1,5 @@
 {
- "total": 22,
+ "total": 20,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,7 +26,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/anggaran-prancis-2027-aturan-pajak-kripto",
    "img": "https://assets.beincrypto.com/img/nbReYq1Q3zcqnOzUCN_YB2dv7Kk=/smart/ee9a2907be554a9e95b9f763dd4c2e7c",
-   "a": "1 jam lalu",
+   "a": "4 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-19T22:38:26"
@@ -82,7 +82,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/kantongi-500-juta-xrp-perusahaan-ini-mulai-jalankan-strategi-baru-untuk-raup-cuan",
    "img": null,
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-17T02:00:53"
@@ -124,24 +124,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/usdt-receipt-return-slot.webp",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T00:50:58"
   },
   {
-   "id": 11961,
+   "id": 12116,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "SEC klarifikasi beberapa pool pinjaman tak perlu registrasi sekuritas",
-   "x": "Komisi Sekuritas dan Bursa AS (SEC) mengklarifikasi bahwa beberapa pool pinjaman aset digital tidak termasuk dalam persyaratan registrasi sekuritas. Pernyataan ini penting bagi pelaku DeFi dalam memahami lanskap regulasi.",
+   "t": "Partai berkuasa Jepang usulkan pelonggaran pajak stablecoin yen",
+   "x": "Partai berkuasa Jepang mengusulkan pelonggaran pelaporan pajak untuk stablecoin berbasis trust yen. Tujuannya adalah untuk memfasilitasi sirkulasi aset digital yang lebih luas di blockchain.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291185387-594x594-1.jpg",
-   "a": "3 hari lalu",
+   "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-78900096-scaled-e1797590901549.jpg",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-16T22:35:09"
+   "published_at": "2026-12-18T11:17:06"
   },
   {
    "id": 12110,
@@ -186,20 +186,6 @@
    "published_at": "2026-12-17T21:30:02"
   },
   {
-   "id": 12116,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Partai berkuasa Jepang usulkan pelonggaran pajak stablecoin yen",
-   "x": "Partai berkuasa Jepang mengusulkan pelonggaran pelaporan pajak untuk stablecoin berbasis trust yen. Tujuannya adalah untuk memfasilitasi sirkulasi aset digital yang lebih luas di blockchain.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-78900096-scaled-e1797590901549.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T11:17:06"
-  },
-  {
    "id": 11999,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -236,7 +222,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-yield-diverter.webp",
-   "a": "20 jam lalu",
+   "a": "23 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T03:30:01"
@@ -278,24 +264,10 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-emptied-evidence-tray.webp",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T02:10:16"
-  },
-  {
-   "id": 11955,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Senat Belanda lolos reformasi pajak, aset kripto tetap kena pajak keuntungan belum terealisasi",
-   "x": "Investor aset kripto di Belanda akan dikenakan pajak atas keuntungan yang belum terealisasi mulai 2029. Perubahan ke sistem pajak realisasi keuntungan masih memerlukan legislasi lebih lanjut.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-16T18:17:25"
   },
   {
    "id": 12132,
