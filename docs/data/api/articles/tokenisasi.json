@@ -1,5 +1,5 @@
 {
- "total": 18,
+ "total": 14,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,24 +26,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/trump-stablecoin-reserve-interest",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/usd1-holder-yield-access.webp",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T17:30:06"
   },
   {
-   "id": 12034,
+   "id": 12086,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Pasar Lebih Kecil, Uang Lebih Sibuk: Kenapa Ujian Berikutnya Stablecoin adalah Infrastruktur",
-   "x": "Pasokan stablecoin turun 7% pada 2026 sementara pembayaran naik 46%. Laporan baru menunjukkan mengapa infrastruktur akan menentukan tahun 2027.",
+   "t": "Timmer dari Fidelity Sebut Bitcoin dan Obligasi Telah Bertukar Posisi dalam Imbal Hasil 3 Bulan",
+   "x": "Jurrien Timmer dari Fidelity mengatakan obligasi kini menempati peringkat teratas dalam peringkat 3 bulannya, sementara Bitcoin berada di posisi terakhir, kebalikan dari 3 bulan lalu.",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/stablecoin-pasar-lebih-kecil-uang-lebih-aktif",
-   "img": "https://assets.beincrypto.com/img/OGUnTzV5HMKPmkObkI9a2ugs2Dg=/smart/d437662720eb405ea29de307a4f1fe96",
+   "url": "https://id.beincrypto.com/bitcoin-bonds-tukar-posisi-peringkat-timmer",
+   "img": "https://assets.beincrypto.com/img/Avm1mnft8drLQZkMwvnmeYHGuQk=/smart/c5811d4802a34bc3aa1f55ad65a1efed",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-17T16:37:49"
+   "published_at": "2026-12-18T05:00:00"
   },
   {
    "id": 12052,
@@ -60,18 +60,18 @@
    "published_at": "2026-12-17T20:55:43"
   },
   {
-   "id": 12025,
+   "id": 12133,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Bitcoin Turun 32%, Aset Tokenisasi Naik 65%",
-   "x": "Regulator AS menguraikan rencana dua tahun untuk pasar aset digital yang ditokenisasi. Hal ini menunjukkan pergeseran fokus regulator terhadap inovasi tokenisasi.",
+   "t": "Witkoff dan Justin Sun saling tuduh soal stablecoin USD1",
+   "x": "Terjadi perselisihan antara Witkoff dan Justin Sun mengenai stablecoin USD1, dengan tuduhan saling berbohong. Pasokan USD1 dilaporkan telah turun signifikan dalam dua bulan terakhir.",
    "w": "The Block",
-   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-   "img": null,
+   "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2229941452-scaled.jpg",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-17T17:00:00"
+   "published_at": "2026-12-18T18:06:12"
   },
   {
    "id": 12175,
@@ -96,66 +96,10 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/metaplanet-shareholder-quorum-gap.webp",
-   "a": "2 jam lalu",
+   "a": "6 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T13:12:06"
-  },
-  {
-   "id": 12086,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Timmer dari Fidelity Sebut Bitcoin dan Obligasi Telah Bertukar Posisi dalam Imbal Hasil 3 Bulan",
-   "x": "Jurrien Timmer dari Fidelity mengatakan obligasi kini menempati peringkat teratas dalam peringkat 3 bulannya, sementara Bitcoin berada di posisi terakhir, kebalikan dari 3 bulan lalu.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/bitcoin-bonds-tukar-posisi-peringkat-timmer",
-   "img": "https://assets.beincrypto.com/img/Avm1mnft8drLQZkMwvnmeYHGuQk=/smart/c5811d4802a34bc3aa1f55ad65a1efed",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-18T05:00:00"
-  },
-  {
-   "id": 12152,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Staf SEC beri kelonggaran untuk tokenisasi saham Bullish, Equiniti",
-   "x": "Keputusan staf Komisi Sekuritas dan Bursa AS (SEC) memberikan kelonggaran untuk tokenisasi saham oleh Bullish dan Equiniti. Ini merupakan perkembangan kedua kalinya dalam seminggu terkait tokenisasi sekuritas.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T20:42:03"
-  },
-  {
-   "id": 12133,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Witkoff dan Justin Sun saling tuduh soal stablecoin USD1",
-   "x": "Terjadi perselisihan antara Witkoff dan Justin Sun mengenai stablecoin USD1, dengan tuduhan saling berbohong. Pasokan USD1 dilaporkan telah turun signifikan dalam dua bulan terakhir.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2229941452-scaled.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T18:06:12"
-  },
-  {
-   "id": 12199,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Mengapa RLUSD penuhi aturan DIFC Dubai dan cadangan USDT September kurang",
-   "x": "RLUSD mempertahankan statusnya karena Dubai International Financial Centre (DIFC) menerapkan tes cadangan untuk penyelesaian pembayaran dan perdagangan stablecoin. Aturan ini berbeda dengan standar yang digunakan USDT.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-reserve-specimen-drawers.webp",
-   "a": "10 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-20T05:30:10"
   },
   {
    "id": 12111,
@@ -172,18 +116,18 @@
    "published_at": "2026-12-18T10:00:00"
   },
   {
-   "id": 12102,
+   "id": 12152,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Aave pertimbangkan kontribusi kas $53 juta untuk lunasi utang Kelp di Ethereum",
-   "x": "Aave berencana menggunakan kasnya untuk menutupi utang likuidasi di Ethereum, namun masih ada kekurangan dana di jaringan Arbitrum. Hal ini menunjukkan tantangan dalam pengelolaan utang lintas jaringan.",
+   "t": "Staf SEC beri kelonggaran untuk tokenisasi saham Bullish, Equiniti",
+   "x": "Keputusan staf Komisi Sekuritas dan Bursa AS (SEC) memberikan kelonggaran untuk tokenisasi saham oleh Bullish dan Equiniti. Ini merupakan perkembangan kedua kalinya dalam seminggu terkait tokenisasi sekuritas.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg",
-   "a": "2 hari lalu",
+   "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-18T12:00:07"
+   "published_at": "2026-12-18T20:42:03"
   },
   {
    "id": 12154,
@@ -200,6 +144,34 @@
    "published_at": "2026-12-18T21:16:29"
   },
   {
+   "id": 12199,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Mengapa RLUSD penuhi aturan DIFC Dubai dan cadangan USDT September kurang",
+   "x": "RLUSD mempertahankan statusnya karena Dubai International Financial Centre (DIFC) menerapkan tes cadangan untuk penyelesaian pembayaran dan perdagangan stablecoin. Aturan ini berbeda dengan standar yang digunakan USDT.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-reserve-specimen-drawers.webp",
+   "a": "14 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-20T05:30:10"
+  },
+  {
+   "id": 12102,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Aave pertimbangkan kontribusi kas $53 juta untuk lunasi utang Kelp di Ethereum",
+   "x": "Aave berencana menggunakan kasnya untuk menutupi utang likuidasi di Ethereum, namun masih ada kekurangan dana di jaringan Arbitrum. Hal ini menunjukkan tantangan dalam pengelolaan utang lintas jaringan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-18T12:00:07"
+  },
+  {
    "id": 12172,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -214,20 +186,6 @@
    "published_at": "2026-12-19T08:30:39"
   },
   {
-   "id": 12038,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Pound Melemah, Bitcoin dan Emas Naik Turun setelah Bank of England Berpisah dari The Fed",
-   "x": "Pound melemah dan Bitcoin, emas, serta perak bergerak liar setelah Bank of England menahan suku bunga di 4% sementara ECB menaikkannya.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/pound-bitcoin-emas-bank-inggris-tahan",
-   "img": "https://assets.beincrypto.com/img/bePNWFChZiHourl_sSM6WZHNLOs=/smart/eaa0e25d7566456baa46e23e57c30b42",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-17T14:40:30"
-  },
-  {
    "id": 12123,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -240,20 +198,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T08:55:36"
-  },
-  {
-   "id": 12039,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "CZ Jual Stablecoin Trump Senilai US$2 Miliar sebelum Holder Tarik US$3 Miliar",
-   "x": "CZ menjual stablecoin USD1 milik Trump senilai $2 miliar untuk Bitcoin sebelum para holder menarik $3 miliar dari token tersebut.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/cz-jual-stablecoin-trump-sebelum-exodus",
-   "img": "https://assets.beincrypto.com/img/uNuxRiJT_gAJd5UEYrSiyNqAr3A=/smart/1111096588ce4e6b954943cb7df11251",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-17T13:53:31"
   }
  ]
 }
