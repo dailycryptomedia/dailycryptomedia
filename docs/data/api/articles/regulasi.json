@@ -1,5 +1,5 @@
 {
- "total": 18,
+ "total": 16,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,7 +26,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/anggaran-prancis-2027-aturan-pajak-kripto",
    "img": "https://assets.beincrypto.com/img/nbReYq1Q3zcqnOzUCN_YB2dv7Kk=/smart/ee9a2907be554a9e95b9f763dd4c2e7c",
-   "a": "20 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-19T22:38:26"
@@ -40,7 +40,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T22:05:48"
@@ -68,7 +68,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211986639-scaled.jpg",
-   "a": "4 jam lalu",
+   "a": "8 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T14:53:50"
@@ -96,24 +96,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg",
-   "a": "5 jam lalu",
+   "a": "9 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T14:00:00"
   },
   {
-   "id": 12062,
+   "id": 12220,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Proposal SEC beri Wall Street alasan $980.000 pilih stablecoin tertentu",
-   "x": "Proposal Komisi Sekuritas dan Bursa AS (SEC) akan membuat posisi broker-dealer yang sama menghadapi potongan modal berbeda tergantung stablecoin yang dipilih. Hal ini dapat memengaruhi preferensi pasar terhadap stablecoin tertentu.",
+   "t": "Kapan aturan pajak Prancis blokir penarikan Bitcoin?",
+   "x": "Aturan pajak Prancis menetapkan tenggat waktu 1 Januari untuk deklarasi pelanggan yang ada, dengan pengingat dan periode 60 hari sebelum penyedia wajib memblokir transaksi. Investor kripto di Prancis perlu memahami kewajiban ini untuk menghindari gangguan.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-net-capital-print.webp",
-   "a": "2 hari lalu",
+   "url": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/france-bitcoin-tax-declaration.webp",
+   "a": "4 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-17T21:30:02"
+   "published_at": "2026-12-20T18:18:22"
   },
   {
    "id": 12153,
@@ -124,7 +124,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-82880373-594x594-1.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T22:09:09"
@@ -152,24 +152,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T20:49:01"
   },
   {
-   "id": 12220,
+   "id": 12164,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Kapan aturan pajak Prancis blokir penarikan Bitcoin?",
-   "x": "Aturan pajak Prancis menetapkan tenggat waktu 1 Januari untuk deklarasi pelanggan yang ada, dengan pengingat dan periode 60 hari sebelum penyedia wajib memblokir transaksi. Investor kripto di Prancis perlu memahami kewajiban ini untuk menghindari gangguan.",
+   "t": "Posisi baru staf SEC fokuskan kontrol Aave dan Morpho atas imbal hasil",
+   "x": "Posisi baru staf Komisi Sekuritas dan Bursa Amerika Serikat (SEC) menyoroti bagaimana pengelola protokol seperti Aave dan Morpho dapat memengaruhi imbal hasil bagi pengguna. Hal ini penting bagi investor yang menggunakan platform DeFi untuk mendapatkan imbal hasil.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/france-bitcoin-tax-declaration.webp",
-   "a": "1 jam lalu",
+   "url": "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-yield-diverter.webp",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-20T18:18:22"
+   "published_at": "2026-12-19T03:30:01"
   },
   {
    "id": 12116,
@@ -198,34 +198,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T04:43:46"
-  },
-  {
-   "id": 12164,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Posisi baru staf SEC fokuskan kontrol Aave dan Morpho atas imbal hasil",
-   "x": "Posisi baru staf Komisi Sekuritas dan Bursa Amerika Serikat (SEC) menyoroti bagaimana pengelola protokol seperti Aave dan Morpho dapat memengaruhi imbal hasil bagi pengguna. Hal ini penting bagi investor yang menggunakan platform DeFi untuk mendapatkan imbal hasil.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-yield-diverter.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T03:30:01"
-  },
-  {
-   "id": 12054,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Rusia dan Brasil tutup celah regulasi aset kripto",
-   "x": "Rusia membebaskan pajak stablecoin, sementara Brasil melindungi aset kripto nasabah dari kreditur perusahaan. Langkah ini menunjukkan upaya kedua negara untuk memperjelas kerangka hukum aset digital.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-17T18:45:33"
   },
   {
    "id": 12165,
