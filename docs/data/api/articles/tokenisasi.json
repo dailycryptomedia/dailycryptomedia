@@ -1,5 +1,5 @@
 {
- "total": 20,
+ "total": 18,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,24 +26,10 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/trump-stablecoin-reserve-interest",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/usd1-holder-yield-access.webp",
-   "a": "16 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T17:30:06"
-  },
-  {
-   "id": 11992,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Saham Tertokenisasi Temukan Mesin Pertumbuhan Tak Terduga di Memecoin",
-   "x": "Saham yang ditokenisasi menjadi kelas aset dunia nyata dengan pertumbuhan tercepat pada 2026, didorong oleh pasangan memecoin. Hal ini menunjukkan tren baru dalam integrasi aset tradisional dan kripto.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-17T13:00:00"
   },
   {
    "id": 12034,
@@ -58,6 +44,20 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-17T16:37:49"
+  },
+  {
+   "id": 12052,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Laporan: Bank raksasa Jepang dekati persetujuan perdagangan stablecoin",
+   "x": "Tiga bank besar Jepang dilaporkan hampir mendapatkan persetujuan untuk perdagangan stablecoin. Langkah ini akan menjadi yang pertama bagi bank Jepang dan menargetkan transaksi komersial pada Maret 2027.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-17T20:55:43"
   },
   {
    "id": 12025,
@@ -88,32 +88,18 @@
    "published_at": "2026-12-19T09:30:23"
   },
   {
-   "id": 12017,
+   "id": 12209,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Coinbase Bawa ETF Saham, Emas, dan Treasury BlackRock ke Pasar yang Tak Pernah Tutup",
-   "x": "Coinbase kini menyediakan akses 24/7 ke ETF saham, emas, dan Treasury BlackRock bagi investor di luar AS. Hal ini memperluas pilihan investasi aset tradisional melalui platform kripto.",
+   "t": "Metaplanet kekurangan 371.104 hak suara untuk kuorum, suara mana yang masih berlaku?",
+   "x": "Kegagalan mencapai kuorum menunda pemungutan suara yang dapat memperluas kapasitas dividen saham kelas dan pembelian kembali di perusahaan kas Bitcoin. Hal ini dapat memengaruhi keputusan strategis perusahaan.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-closes",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-exposure-prism.webp",
-   "a": "3 hari lalu",
+   "url": "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/metaplanet-shareholder-quorum-gap.webp",
+   "a": "2 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-17T09:30:26"
-  },
-  {
-   "id": 12052,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Laporan: Bank raksasa Jepang dekati persetujuan perdagangan stablecoin",
-   "x": "Tiga bank besar Jepang dilaporkan hampir mendapatkan persetujuan untuk perdagangan stablecoin. Langkah ini akan menjadi yang pertama bagi bank Jepang dan menargetkan transaksi komersial pada Maret 2027.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-17T20:55:43"
+   "published_at": "2026-12-20T13:12:06"
   },
   {
    "id": 12086,
@@ -128,6 +114,20 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-18T05:00:00"
+  },
+  {
+   "id": 12152,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Staf SEC beri kelonggaran untuk tokenisasi saham Bullish, Equiniti",
+   "x": "Keputusan staf Komisi Sekuritas dan Bursa AS (SEC) memberikan kelonggaran untuk tokenisasi saham oleh Bullish dan Equiniti. Ini merupakan perkembangan kedua kalinya dalam seminggu terkait tokenisasi sekuritas.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-18T20:42:03"
   },
   {
    "id": 12133,
@@ -152,24 +152,10 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/why-rlusd-meets-dubais-new-difc-rule-and-usdts-september-reserves-would-fall-short",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-reserve-specimen-drawers.webp",
-   "a": "4 jam lalu",
+   "a": "10 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T05:30:10"
-  },
-  {
-   "id": 12152,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Staf SEC beri kelonggaran untuk tokenisasi saham Bullish, Equiniti",
-   "x": "Keputusan staf Komisi Sekuritas dan Bursa AS (SEC) memberikan kelonggaran untuk tokenisasi saham oleh Bullish dan Equiniti. Ini merupakan perkembangan kedua kalinya dalam seminggu terkait tokenisasi sekuritas.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T20:42:03"
   },
   {
    "id": 12111,
@@ -180,10 +166,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/bank-stablecoins-2027-tether-circle-pakar",
    "img": "https://assets.beincrypto.com/img/4WL-Vy458NZkFMZZWT60eenur98=/smart/59cd20d658fc45c8bb12bdcba356f73f",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-18T10:00:00"
+  },
+  {
+   "id": 12102,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Aave pertimbangkan kontribusi kas $53 juta untuk lunasi utang Kelp di Ethereum",
+   "x": "Aave berencana menggunakan kasnya untuk menutupi utang likuidasi di Ethereum, namun masih ada kekurangan dana di jaringan Arbitrum. Hal ini menunjukkan tantangan dalam pengelolaan utang lintas jaringan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-18T12:00:07"
   },
   {
    "id": 12154,
@@ -214,32 +214,18 @@
    "published_at": "2026-12-19T08:30:39"
   },
   {
-   "id": 12102,
+   "id": 12038,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "Aave pertimbangkan kontribusi kas $53 juta untuk lunasi utang Kelp di Ethereum",
-   "x": "Aave berencana menggunakan kasnya untuk menutupi utang likuidasi di Ethereum, namun masih ada kekurangan dana di jaringan Arbitrum. Hal ini menunjukkan tantangan dalam pengelolaan utang lintas jaringan.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T12:00:07"
-  },
-  {
-   "id": 12006,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Circle Pimpin Stablecoin Tapi Tertinggal dari Pesaing di Tempat USDC Sebenarnya Digunakan",
-   "x": "Circle menempati peringkat teratas penerbit stablecoin versi BeInCrypto, namun berada di posisi ke-14 dari 15 dalam peringkat terbaru Live Index untuk penyedia payroll stablecoin.",
+   "t": "Pound Melemah, Bitcoin dan Emas Naik Turun setelah Bank of England Berpisah dari The Fed",
+   "x": "Pound melemah dan Bitcoin, emas, serta perak bergerak liar setelah Bank of England menahan suku bunga di 4% sementara ECB menaikkannya.",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/peringkat-payroll-stablecoin-circle-usdc",
-   "img": "https://assets.beincrypto.com/img/jFynPFbrm30hqnHQHtkWJwrc1xM=/smart/c6ae95135bf94d9eadaf2d872fd23737",
+   "url": "https://id.beincrypto.com/pound-bitcoin-emas-bank-inggris-tahan",
+   "img": "https://assets.beincrypto.com/img/bePNWFChZiHourl_sSM6WZHNLOs=/smart/eaa0e25d7566456baa46e23e57c30b42",
    "a": "3 hari lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-17T08:33:09"
+   "published_at": "2026-12-17T14:40:30"
   },
   {
    "id": 12123,
@@ -256,20 +242,6 @@
    "published_at": "2026-12-18T08:55:36"
   },
   {
-   "id": 12038,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Pound Melemah, Bitcoin dan Emas Naik Turun setelah Bank of England Berpisah dari The Fed",
-   "x": "Pound melemah dan Bitcoin, emas, serta perak bergerak liar setelah Bank of England menahan suku bunga di 4% sementara ECB menaikkannya.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/pound-bitcoin-emas-bank-inggris-tahan",
-   "img": "https://assets.beincrypto.com/img/bePNWFChZiHourl_sSM6WZHNLOs=/smart/eaa0e25d7566456baa46e23e57c30b42",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-17T14:40:30"
-  },
-  {
    "id": 12039,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -278,7 +250,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/cz-jual-stablecoin-trump-sebelum-exodus",
    "img": "https://assets.beincrypto.com/img/uNuxRiJT_gAJd5UEYrSiyNqAr3A=/smart/1111096588ce4e6b954943cb7df11251",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-17T13:53:31"
