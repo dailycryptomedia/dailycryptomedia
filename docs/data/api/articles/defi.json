@@ -1,22 +1,8 @@
 {
- "total": 12,
+ "total": 8,
  "limit": 60,
  "offset": 0,
  "articles": [
-  {
-   "id": 12070,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Crypto Exchange Terbesar di Brasil Lanjutkan Penarikan setelah Peretasan US$49 Juta",
-   "x": "Mercado Bitcoin, crypto exchange terbesar di Brasil, telah kembali membuka penarikan aset kripto ke wallet eksternal, 45 hari setelah peretasan senilai US$49 juta menghentikan transfer untuk sementara. Exchange tersebut…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/mercado-bitcoin-pulihkan-penarikan-kripto-setelah-peretasan-49m",
-   "img": "https://assets.beincrypto.com/img/KfjBNvEvJYartqARYz9TbFNQP8g=/smart/c8740c4b5c964b49aed72fe17ad724d2",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-18T01:00:00"
-  },
   {
    "id": 12224,
    "k": "defi",
@@ -26,7 +12,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-rfUl0Lfyays-unsplash-scaled.jpg",
-   "a": "1 jam lalu",
+   "a": "4 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T21:13:10"
@@ -60,20 +46,6 @@
    "published_at": "2026-12-18T13:00:13"
   },
   {
-   "id": 12071,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Departemen Luar Negeri AS Matikan Sistem setelah Dugaan Pelanggaran, Beberapa Minggu Setelah Peretasan Platform Pembayaran",
-   "x": "Departemen Luar Negeri AS mematikan beberapa sistemnya setelah adanya insiden keamanan potensial, menurut memo internal yang dilihat Reuters pada hari Kamis. Langkah ini terjadi setelah platform pembayaran SHIFTS milik…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/sistem-departemen-luar-negeri-as-offline-insiden-keamanan",
-   "img": "https://assets.beincrypto.com/img/AWWprIXWKb6UtI6cE59I7ajJhuw=/smart/bcfcb5cfcdbf477ba0449a8af895bca1",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-18T00:08:40"
-  },
-  {
    "id": 12189,
    "k": "defi",
    "cat": "DeFi",
@@ -88,18 +60,18 @@
    "published_at": "2026-12-19T21:47:34"
   },
   {
-   "id": 12073,
+   "id": 12179,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Produk imbal hasil XRP baru Uphold berpotensi tunda penarikan token pengguna",
-   "x": "Produk imbal hasil XRP baru dari Uphold dapat menyebabkan penundaan dalam penarikan token pengguna. Hal ini disebabkan oleh proses pelepasan aset dari brankas dan konversi kembali ke XRP asli.",
+   "t": "Flare hentikan dua rute pembayaran XRP akhir tahun ini",
+   "x": "Flare akan menghentikan dua rute pembayaran yang menggunakan XRP. Pengguna yang terdampak perlu beralih ke Core Vault dan memantau status transaksi mereka.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/01-exit-clock.webp",
-   "a": "2 hari lalu",
+   "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-vault-intake.webp",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-17T23:50:43"
+   "published_at": "2026-12-19T14:53:26"
   },
   {
    "id": 12098,
@@ -128,34 +100,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T18:32:21"
-  },
-  {
-   "id": 12179,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Flare hentikan dua rute pembayaran XRP akhir tahun ini",
-   "x": "Flare akan menghentikan dua rute pembayaran yang menggunakan XRP. Pengguna yang terdampak perlu beralih ke Core Vault dan memantau status transaksi mereka.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-vault-intake.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T14:53:26"
-  },
-  {
-   "id": 12074,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Perombakan inflasi Solana bisa pangkas imbal hasil staking 22% dalam tiga tahun",
-   "x": "Solana mengusulkan perubahan jadwal inflasi yang dapat mengurangi imbal hasil staking hingga 22% dalam tiga tahun. Perubahan ini bertujuan untuk mengurangi dilusi bagi pemegang token yang tidak melakukan staking.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-issuance-material-trays.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-17T22:40:30"
   },
   {
    "id": 12100,
