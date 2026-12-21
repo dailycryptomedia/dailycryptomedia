@@ -1,5 +1,5 @@
 {
- "total": 2,
+ "total": 4,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/funding-rates-turun-q4-defi-yield-pendle",
    "img": "https://assets.beincrypto.com/img/7EYXt_d6G1ax1UHw6SEXWTcTheA=/smart/d9d4c13be9574b0fa38f29637919e845",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-18T16:40:51"
@@ -30,6 +30,34 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T20:48:09"
+  },
+  {
+   "id": 12283,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Zcash bersiap tarik 50.000 ZEC dari peredaran, begini skema barunya",
+   "x": "Zcash akan menarik 50.000 ZEC dari peredaran melalui mekanisme NSM. Perubahan ini juga akan mengadaptasi skema pendanaan ekosistem blockchain tersebut.",
+   "w": "Blockchainmedia.id",
+   "url": "https://blockchainmedia.id/zcash-bersiap-tarik-50-000-zec-dari-peredaran-begini-skema-barunya",
+   "img": null,
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-21T13:00:23"
+  },
+  {
+   "id": 12280,
+   "k": "bisnis",
+   "cat": "Bisnis",
+   "t": "Komite Cardano blokir pendanaan pengembang dengan 3 miliar ADA voting power",
+   "x": "Tiga anggota komite Cardano menolak proposal pendanaan pengembang karena alasan audit yang belum lengkap. Penolakan ini terjadi meskipun proposal didukung oleh hampir 3 miliar ADA.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/cardano-committee-blocks-developer-funding-backed-by-nearly-3-billion-ada-in-voting-power",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/cardano-audit-lenses.webp",
+   "a": "6 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-21T11:40:31"
   }
  ]
 }

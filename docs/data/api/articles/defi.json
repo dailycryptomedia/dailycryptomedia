@@ -1,5 +1,5 @@
 {
- "total": 6,
+ "total": 9,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-rfUl0Lfyays-unsplash-scaled.jpg",
-   "a": "11 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T21:13:10"
@@ -32,18 +32,32 @@
    "published_at": "2026-12-18T21:10:16"
   },
   {
-   "id": 12129,
+   "id": 12284,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Scroll tinggalkan DeFi demi AI, minta pengguna pindahkan aset ke Ethereum",
-   "x": "Blockchain Scroll akan fokus pada infrastruktur AI privat dan meminta pengguna memindahkan aset kripto mereka ke jaringan Ethereum. Perubahan strategi ini mengindikasikan pergeseran prioritas platform.",
+   "t": "Spark bersiap bakar 203,8 juta SPK, skema buyback kripto ini berubah",
+   "x": "Spark akan membakar 203,8 juta SPK sebagai bagian dari skema buyback baru. Alokasi dana buyback kini dibagi 30% untuk token burn dan 70% untuk imbalan staking.",
    "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/demi-ai-blockchain-scroll-akan-tinggalkan-defi-dan-minta-pengguna-pindahkan-aset-kripto",
+   "url": "https://blockchainmedia.id/spark-bersiap-bakar-2038-juta-spk-skema-buyback-kripto-ini-berubah",
    "img": null,
-   "a": "2 hari lalu",
+   "a": "5 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-18T13:00:13"
+   "published_at": "2026-12-21T12:30:53"
+  },
+  {
+   "id": 12272,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "CEO Coinbase: Kebanyakan Token Kripto Hanya 'Kebisingan dan Spekulasi'",
+   "x": "CEO Coinbase Brian Armstrong menyatakan fase spekulatif aset kripto telah berakhir. Ia menyoroti Bitcoin, stablecoin, tokenisasi saham, pinjaman DeFi, dan AI sebagai inovasi yang bertahan.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png",
+   "a": "7 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-21T10:37:09"
   },
   {
    "id": 12189,
@@ -60,18 +74,18 @@
    "published_at": "2026-12-19T21:47:34"
   },
   {
-   "id": 12179,
+   "id": 12275,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Flare hentikan dua rute pembayaran XRP akhir tahun ini",
-   "x": "Flare akan menghentikan dua rute pembayaran yang menggunakan XRP. Pengguna yang terdampak perlu beralih ke Core Vault dan memantau status transaksi mereka.",
+   "t": "Penyelesaian USDT Tether senilai $55 juta ungkap kesenjangan likuiditas",
+   "x": "Penyelesaian aset USDT senilai $55 juta oleh Tether menyoroti adanya perbedaan likuiditas yang signifikan pada aset kripto alternatif. Hal ini menunjukkan adanya perpecahan dalam pasar.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-vault-intake.webp",
-   "a": "kemarin",
+   "url": "https://cryptoslate.com/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-usdt-redemption-window.webp",
+   "a": "2 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-19T14:53:26"
+   "published_at": "2026-12-21T16:00:02"
   },
   {
    "id": 12182,
@@ -86,6 +100,34 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T18:32:21"
+  },
+  {
+   "id": 12179,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Flare hentikan dua rute pembayaran XRP akhir tahun ini",
+   "x": "Flare akan menghentikan dua rute pembayaran yang menggunakan XRP. Pengguna yang terdampak perlu beralih ke Core Vault dan memantau status transaksi mereka.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-vault-intake.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-19T14:53:26"
+  },
+  {
+   "id": 12263,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Bitmine Tom Lee capai target 5% pasokan Ethereum setelah 17 bulan beli",
+   "x": "Kampanye pembelian Ethereum oleh Bitmine telah mencapai targetnya setelah 17 bulan. Mayoritas kepemilikan ether mereka kini berasal dari operasi staking.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2265781260-scaled.jpg",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-21T14:40:32"
   }
  ]
 }
