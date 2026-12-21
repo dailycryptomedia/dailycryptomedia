@@ -1,22 +1,8 @@
 {
- "total": 16,
+ "total": 14,
  "limit": 60,
  "offset": 0,
  "articles": [
-  {
-   "id": 12092,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Fatwa Kripto Syariah DSN-MUI Jadi Pedoman OJK",
-   "x": "DSN-MUI menerbitkan fatwa aset kripto yang akan menjadi pedoman OJK. Ini menandai langkah maju dalam pengembangan aset kripto syariah di Indonesia.",
-   "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/kripto-syariah-makin-dekat-fatwa-dsn-mui-bakal-jadi-pedoman-ojk",
-   "img": null,
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T07:00:13"
-  },
   {
    "id": 12186,
    "k": "regulasi",
@@ -68,7 +54,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211986639-scaled.jpg",
-   "a": "11 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T14:53:50"
@@ -96,7 +82,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg",
-   "a": "11 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T14:00:00"
@@ -110,7 +96,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/france-bitcoin-tax-declaration.webp",
-   "a": "7 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T18:18:22"
@@ -166,7 +152,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-yield-diverter.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T03:30:01"
@@ -186,34 +172,6 @@
    "published_at": "2026-12-18T11:17:06"
   },
   {
-   "id": 12079,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Perusahaan Kripto Minta Fleksibilitas dalam Upgrade Kuantum Ethereum",
-   "x": "Perusahaan kripto menyuarakan kekhawatiran mengenai implikasi regulasi dan biaya dari pilihan skema tanda tangan tahan kuantum Ethereum. Mereka meminta adanya fleksibilitas dalam implementasi upgrade.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3PPZJCCNCNM7TMAQZM5GR8/hi-coinbase-wallet-users-can-back-keys-on-google-drive.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T04:43:46"
-  },
-  {
-   "id": 12165,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Tether musnahkan US$474 juta USDT terkait Iran setelah diizinkan pengadilan AS",
-   "x": "Tether memusnahkan USDT senilai US$474 juta yang terhubung dengan Iran setelah mendapat izin dari pengadilan Amerika Serikat. Tindakan ini menunjukkan upaya penegakan hukum terhadap aliran dana yang mencurigakan di pasar aset digital.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-emptied-evidence-tray.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T02:10:16"
-  },
-  {
    "id": 12132,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -226,6 +184,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-18T14:35:31"
+  },
+  {
+   "id": 12165,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Tether musnahkan US$474 juta USDT terkait Iran setelah diizinkan pengadilan AS",
+   "x": "Tether memusnahkan USDT senilai US$474 juta yang terhubung dengan Iran setelah mendapat izin dari pengadilan Amerika Serikat. Tindakan ini menunjukkan upaya penegakan hukum terhadap aliran dana yang mencurigakan di pasar aset digital.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-emptied-evidence-tray.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-19T02:10:16"
   }
  ]
 }

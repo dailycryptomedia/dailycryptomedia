@@ -1,5 +1,5 @@
 {
- "total": 8,
+ "total": 6,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-rfUl0Lfyays-unsplash-scaled.jpg",
-   "a": "4 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T21:13:10"
@@ -74,20 +74,6 @@
    "published_at": "2026-12-19T14:53:26"
   },
   {
-   "id": 12098,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Wallet likuiditas Pi Network simpan 4 miliar PI jelang peluncuran Mainnet",
-   "x": "Wallet likuiditas Pi Network menampung 4 miliar PI sebagai persiapan peluncuran DEX, AMM, dan Launchpad di Mainnet. Peluncuran dijadwalkan awal 2027.",
-   "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/wallet-likuiditas-pi-network-simpan-4-miliar-pi-apa-yang-sedang-dipersiapkan",
-   "img": null,
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T02:00:44"
-  },
-  {
    "id": 12182,
    "k": "defi",
    "cat": "DeFi",
@@ -100,20 +86,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T18:32:21"
-  },
-  {
-   "id": 12100,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Upgrade Januari Ethereum Bisa Buat Saldo stETH Sementara Tak Sinkron",
-   "x": "Upgrade Glamsterdam pada 26 Januari berpotensi membuat saldo stETH tidak sinkron sementara dengan imbal hasil staking. Lido memiliki waktu terbatas untuk memastikan pembaruan saldo dan konversi wstETH berjalan sesuai jadwal.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/lido-accounting-dispatch-gap.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T03:30:54"
   }
  ]
 }
