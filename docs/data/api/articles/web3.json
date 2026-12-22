@@ -1,5 +1,5 @@
 {
- "total": 10,
+ "total": 9,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,24 +12,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Canton-post-quantum-header-scaled.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T23:08:53"
-  },
-  {
-   "id": 12149,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Bittensor tingkatkan ke signature tahan kuantum dengan 'kill switch'",
-   "x": "Jaringan AI terdesentralisasi Bittensor mengamankan infrastruktur intinya terhadap ancaman kuantum tanpa migrasi dompet. Ini menunjukkan upaya inovasi keamanan dalam menghadapi perkembangan teknologi masa depan.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-18T21:31:21"
+   "published_at": "2026-12-19T23:08:53"
   },
   {
    "id": 12190,
@@ -44,6 +30,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T02:00:31"
+  },
+  {
+   "id": 12252,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Komunitas Aptos setujui signature pasca-kuantum dengan dukungan 100%",
+   "x": "Aptos akan mengimplementasikan skema signature berbasis hash untuk otentikasi akun yang aman dari serangan kuantum. Ini memungkinkan pengguna mempertahankan alamat wallet mereka yang sudah ada.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg",
+   "a": "11 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-21T13:51:00"
   },
   {
    "id": 12180,
@@ -68,24 +68,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/eth-getty.png",
-   "a": "9 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T08:26:17"
-  },
-  {
-   "id": 12252,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Komunitas Aptos setujui signature pasca-kuantum dengan dukungan 100%",
-   "x": "Aptos akan mengimplementasikan skema signature berbasis hash untuk otentikasi akun yang aman dari serangan kuantum. Ini memungkinkan pengguna mempertahankan alamat wallet mereka yang sudah ada.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg",
-   "a": "4 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-21T13:51:00"
   },
   {
    "id": 12174,
@@ -124,7 +110,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/harga-starknet-melesat-20-persen-jaringan-siapkan-perubahan-besar-jelang-2027",
    "img": null,
-   "a": "15 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T02:30:27"
@@ -138,7 +124,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/didukung-94-persen-validator-xrp-ledger-siapkan-upgrade-keamanan-jelang-tahun-baru-2027",
    "img": null,
-   "a": "16 jam lalu",
+   "a": "23 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T01:30:30"

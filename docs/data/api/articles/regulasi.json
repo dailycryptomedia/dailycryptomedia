@@ -1,5 +1,5 @@
 {
- "total": 18,
+ "total": 16,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,24 +12,10 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/anggaran-prancis-2027-aturan-pajak-kripto",
    "img": "https://assets.beincrypto.com/img/nbReYq1Q3zcqnOzUCN_YB2dv7Kk=/smart/ee9a2907be554a9e95b9f763dd4c2e7c",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-19T22:38:26"
-  },
-  {
-   "id": 12148,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Binance batasi transaksi KuCoin pasca sanksi Uni Eropa",
-   "x": "Bursa kripto Binance memperingatkan bahwa transaksi yang melibatkan entitas yang terkena sanksi dapat memicu peninjauan kepatuhan dan pembatasan dompet. Langkah ini menegaskan pengetatan regulasi global terhadap aset digital.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T22:05:48"
   },
   {
    "id": 12161,
@@ -40,10 +26,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/russia-could-reverse-months-of-usdt-tax-charges-under-new-legislation",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/usdt-receipt-return-slot.webp",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T00:50:58"
+  },
+  {
+   "id": 12203,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Perjuangan melawan kejahatan finansial justru bantu penjahat",
+   "x": "Informasi alamat dan saldo Bitcoin yang bocor dapat menjadikan seseorang target kejahatan kekerasan. Otoritas pajak Inggris perlu menjelaskan bagaimana mereka mengatasi risiko tersebut.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-20T14:00:00"
   },
   {
    "id": 12207,
@@ -68,7 +68,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/08/us-capitol-decrypt-style-01-gID_7.jpg",
-   "a": "5 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T12:48:18"
@@ -82,24 +82,10 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/bitget-lisensi-mica-eropa-austria",
    "img": "https://assets.beincrypto.com/img/meNu8siaCmA5veFr2IbOnPhXFd8=/smart/7a8e22811d40488f8ff890bd2a014883",
-   "a": "5 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-21T12:20:20"
-  },
-  {
-   "id": 12203,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Perjuangan melawan kejahatan finansial justru bantu penjahat",
-   "x": "Informasi alamat dan saldo Bitcoin yang bocor dapat menjadikan seseorang target kejahatan kekerasan. Otoritas pajak Inggris perlu menjelaskan bagaimana mereka mengatasi risiko tersebut.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-20T14:00:00"
   },
   {
    "id": 12220,
@@ -110,24 +96,38 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/france-bitcoin-tax-declaration.webp",
-   "a": "23 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T18:18:22"
   },
   {
-   "id": 12153,
+   "id": 12291,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Staf SEC beri surat 'no-action' izinkan Equiniti, Bullish konversi saham jadi token",
-   "x": "Komisi Sekuritas dan Bursa AS (SEC) tidak akan merekomendasikan tuntutan terhadap Equiniti dan Bullish dalam upaya mereka mengkonversi saham tradisional menjadi token. Ini membuka jalan bagi tokenisasi sekuritas di pasar AS.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-82880373-594x594-1.jpg",
-   "a": "2 hari lalu",
+   "t": "Kongres AS loloskan RUU larang taruhan pasar prediksi perang, kematian",
+   "x": "Dewan Perwakilan Rakyat Amerika Serikat meloloskan RUU yang melarang taruhan pasar prediksi terkait perang dan kematian. Langkah ini berpotensi memengaruhi industri taruhan olahraga.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.png",
+   "a": "3 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-18T22:09:09"
+   "published_at": "2026-12-21T21:40:33"
+  },
+  {
+   "id": 12298,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "DPR AS loloskan RUU larang taruhan pasar prediksi perang",
+   "x": "Dewan Perwakilan Rakyat AS meloloskan undang-undang yang melarang taruhan pada pasar prediksi terkait perang dan kematian. RUU ini akan dikirim ke Presiden untuk disahkan menjadi hukum.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2309898774-594x594-1.jpg",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-21T20:33:31"
   },
   {
    "id": 12249,
@@ -138,24 +138,10 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/ondo-co-founder-ibu-memenangkan-putusan-pengadilan",
    "img": "https://assets.beincrypto.com/img/QVoCU4WQ-ouklfNPmYG8rehoMSQ=/smart/58e43e6a121f4cf99537d3ad81892eee",
-   "a": "9 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-21T08:32:48"
-  },
-  {
-   "id": 12151,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Parlemen Prancis loloskan anggaran 2027 tanpa pajak swap stablecoin",
-   "x": "Undang-undang terpisah di Prancis akan mengenakan pajak atas keuntungan dari swap ke stablecoin tertentu dan mewajibkan pelaporan dompet jika kepemilikan mandiri melebihi 50.000 euro. Ini mengindikasikan upaya regulasi terhadap penggunaan stablecoin.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T20:49:01"
   },
   {
    "id": 12164,
@@ -180,7 +166,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg",
-   "a": "7 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T10:32:11"
@@ -194,7 +180,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/justin-suns-wlfi-fight-tests-who-can-restore-a-blocked-holders-access",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/justin-sun-wlfi-dispute.webp",
-   "a": "4 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T13:40:50"
@@ -208,7 +194,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg",
-   "a": "7 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T10:22:30"
@@ -228,20 +214,6 @@
    "published_at": "2026-12-19T02:10:16"
   },
   {
-   "id": 12132,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Bitget dapat lisensi Dubai untuk trading spot dan margin kripto",
-   "x": "Bursa kripto Bitget memperoleh lisensi dari Dubai untuk menyediakan layanan perdagangan spot dan margin. Perusahaan berencana menawarkan margin trading dengan leverage hingga 5x bagi nasabah yang memenuhi syarat.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-18T14:35:31"
-  },
-  {
    "id": 12259,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -250,7 +222,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg",
-   "a": "9 jam lalu",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T09:00:00"
