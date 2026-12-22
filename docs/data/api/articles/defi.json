@@ -1,5 +1,5 @@
 {
- "total": 12,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/why-withdrawing-from-morpho-could-require-buying-someone-elses-debt",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-withdrawal-claim.webp",
-   "a": "9 jam lalu",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T05:50:55"
@@ -40,7 +40,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg",
-   "a": "1 jam lalu",
+   "a": "7 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T13:32:19"
@@ -54,7 +54,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/arbitrum-melanggar-aturan-kripto-binance-hack-recovery",
    "img": "https://assets.beincrypto.com/img/cvTaITY3uTO8GUi-Y7hwRX_sVik=/smart/3f1301f25b0c4ebfb6b6d03282f4233b",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-21T18:04:42"
@@ -96,7 +96,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-usdt-redemption-window.webp",
-   "a": "23 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T16:00:02"
@@ -116,34 +116,6 @@
    "published_at": "2026-12-19T21:47:34"
   },
   {
-   "id": 12179,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Flare hentikan dua rute pembayaran XRP akhir tahun ini",
-   "x": "Flare akan menghentikan dua rute pembayaran yang menggunakan XRP. Pengguna yang terdampak perlu beralih ke Core Vault dan memantau status transaksi mereka.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-vault-intake.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T14:53:26"
-  },
-  {
-   "id": 12182,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Peretas Gala Games raup $4,5 juta dari eksploitasi, terkait serangan Fusionist",
-   "x": "Peretas berhasil mencuri aset senilai $4,5 juta dari Gala Games melalui eksploitasi jembatan Ethereum, yang diduga terkait dengan serangan sebelumnya pada Fusionist. Insiden ini menyoroti risiko keamanan pada protokol DeFi.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T18:32:21"
-  },
-  {
    "id": 12312,
    "k": "defi",
    "cat": "DeFi",
@@ -152,7 +124,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/dogecoin-bridge-terminal.webp",
-   "a": "14 jam lalu",
+   "a": "19 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T01:10:10"
@@ -170,6 +142,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T14:40:32"
+  },
+  {
+   "id": 12360,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "CFTC gugat California dan AG Rob Bonta, ancam krisis likuiditas",
+   "x": "Komisi Perdagangan Berjangka Komoditas AS (CFTC) menggugat otoritas California terkait gugatan terhadap Kalshi. Tindakan ini dikhawatirkan memicu krisis likuiditas di pasar derivatif.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2290505696-scaled.jpg",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T16:23:32"
   }
  ]
 }
