@@ -1,5 +1,5 @@
 {
- "total": 10,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -16,6 +16,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T23:08:53"
+  },
+  {
+   "id": 12342,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Wallet XRP Cetak Rekor Tertinggi, Jadi Kenapa Harganya Turun 60%?",
+   "x": "Wallet XRP telah mencapai rekor baru yaitu 8,44 juta, meskipun harga aset kripto ini turun sekitar 60% dalam setahun terakhir, yang mengungkapkan semakin lebarnya jurang antara pertumbuhan jaringan dengan performa…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/xrp-wallet-cetak-rekor-penurunan-harga",
+   "img": "https://assets.beincrypto.com/img/xqmCCbj4zbWIcjHd3Mh09dhn_ss=/smart/8b78543662db45cf9672a34fb2b154df",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-22T12:03:06"
   },
   {
    "id": 12190,
@@ -40,24 +54,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T13:51:00"
-  },
-  {
-   "id": 12317,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Eropa Imbau Warga Tetap Pegang Uang Tunai Karena Insiden Siber Bank Naik Dua Kali Lipat",
-   "x": "Orang Eropa yang sudah terbiasa pergi tanpa membawa dompet sebaiknya mulai mempertimbangkan lagi kebiasaan tersebut. Seorang pejabat senior European Central Bank (ECB) menyarankan masyarakat untuk menyimpan uang tunai…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/ecb-ai-serangan-siber-bank-eropa",
-   "img": "https://assets.beincrypto.com/img/Xw2CDVSl46ARJpEB9NJupWRtnQ8=/smart/3e0579d1dd024de6a310f800c1ea06b7",
-   "a": "6 jam lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-22T00:41:42"
   },
   {
    "id": 12180,
@@ -68,7 +68,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-19T15:01:03"
@@ -82,24 +82,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/eth-getty.png",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T08:26:17"
   },
   {
-   "id": 12174,
+   "id": 12344,
    "k": "web3",
    "cat": "Web3",
-   "t": "Cosmos pangkas penerbitan ATOM 22%, siapkan cara baru tekan inflasi",
-   "x": "Cosmos Hub memangkas penerbitan token ATOM baru sebesar 22,1%. Langkah ini diambil untuk menekan inflasi dan menstabilkan nilai aset kripto tersebut.",
-   "w": "Blockchainmedia.id",
-   "url": "https://blockchainmedia.id/cosmos-atom-pangkas-penerbitan-koin-baru-22-persen-siapkan-cara-baru-tekan-inflasi",
-   "img": null,
-   "a": "2 hari lalu",
+   "t": "Ethereum Kehilangan Satu Lagi Layer-2 karena Eclipse Menutup Jaringannya",
+   "x": "Jaringan layer-2 Ethereum, Eclipse, akan menutup operasinya sekitar dua tahun setelah peluncuran publik. Pengguna punya waktu hingga 15 Februari untuk mulai memindahkan ETH melalui bridge resminya. Eclipse Labs…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/eclipse-mainnet-shutdown-ethereum-layer-2",
+   "img": "https://assets.beincrypto.com/img/BjE20DfTYsPF279I75SJM89jIco=/smart/2465a0f2e5de42028637e2a702354e98",
+   "a": "5 jam lalu",
    "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T10:30:18"
+   "translated": false,
+   "published_at": "2026-12-22T10:01:10"
   },
   {
    "id": 12214,
@@ -110,10 +110,24 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/350-miliar-pepe-senilai-rp24-miliar-ditarik-dari-binance-whale-mulai-akumulasi",
    "img": null,
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T12:00:07"
+  },
+  {
+   "id": 12317,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Eropa Imbau Warga Tetap Pegang Uang Tunai Karena Insiden Siber Bank Naik Dua Kali Lipat",
+   "x": "Orang Eropa yang sudah terbiasa pergi tanpa membawa dompet sebaiknya mulai mempertimbangkan lagi kebiasaan tersebut. Seorang pejabat senior European Central Bank (ECB) menyarankan masyarakat untuk menyimpan uang tunai…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/ecb-ai-serangan-siber-bank-eropa",
+   "img": "https://assets.beincrypto.com/img/Xw2CDVSl46ARJpEB9NJupWRtnQ8=/smart/3e0579d1dd024de6a310f800c1ea06b7",
+   "a": "14 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-22T00:41:42"
   },
   {
    "id": 12240,
