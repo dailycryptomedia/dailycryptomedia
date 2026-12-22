@@ -1,8 +1,22 @@
 {
- "total": 9,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
+  {
+   "id": 12309,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Penarikan dari Morpho mungkin mewajibkan pembelian utang pihak lain",
+   "x": "Data terbaru menunjukkan adanya kesenjangan antara likuiditas aplikasi dan penarikan langsung di Morpho. Hal ini bisa memaksa pengguna membeli utang orang lain untuk menarik dana mereka.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/why-withdrawing-from-morpho-could-require-buying-someone-elses-debt",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-withdrawal-claim.webp",
+   "a": "1 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T05:50:55"
+  },
   {
    "id": 12224,
    "k": "defi",
@@ -18,20 +32,6 @@
    "published_at": "2026-12-20T21:13:10"
   },
   {
-   "id": 12275,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Penyelesaian USDT Tether senilai $55 juta ungkap kesenjangan likuiditas",
-   "x": "Penyelesaian aset USDT senilai $55 juta oleh Tether menyoroti adanya perbedaan likuiditas yang signifikan pada aset kripto alternatif. Hal ini menunjukkan adanya perpecahan dalam pasar.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-usdt-redemption-window.webp",
-   "a": "8 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-21T16:00:02"
-  },
-  {
    "id": 12287,
    "k": "defi",
    "cat": "DeFi",
@@ -40,7 +40,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/arbitrum-melanggar-aturan-kripto-binance-hack-recovery",
    "img": "https://assets.beincrypto.com/img/cvTaITY3uTO8GUi-Y7hwRX_sVik=/smart/3f1301f25b0c4ebfb6b6d03282f4233b",
-   "a": "6 jam lalu",
+   "a": "13 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-21T18:04:42"
@@ -54,7 +54,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/spark-bersiap-bakar-2038-juta-spk-skema-buyback-kripto-ini-berubah",
    "img": null,
-   "a": "12 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T12:30:53"
@@ -68,10 +68,24 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png",
-   "a": "14 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T10:37:09"
+  },
+  {
+   "id": 12275,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Penyelesaian USDT Tether senilai $55 juta ungkap kesenjangan likuiditas",
+   "x": "Penyelesaian aset USDT senilai $55 juta oleh Tether menyoroti adanya perbedaan likuiditas yang signifikan pada aset kripto alternatif. Hal ini menunjukkan adanya perpecahan dalam pasar.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-usdt-redemption-window.webp",
+   "a": "15 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-21T16:00:02"
   },
   {
    "id": 12189,
@@ -116,6 +130,20 @@
    "published_at": "2026-12-19T18:32:21"
   },
   {
+   "id": 12312,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Dua serangan bridge kripto rugikan hampir US$10 juta dalam dua hari",
+   "x": "Dua insiden peretasan pada protokol bridge kripto dalam dua hari terakhir menyebabkan kerugian hampir US$10 juta. Peristiwa ini kembali menyoroti risiko keamanan pada infrastruktur DeFi yang menghubungkan berbagai blockchain.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/dogecoin-bridge-terminal.webp",
+   "a": "6 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T01:10:10"
+  },
+  {
    "id": 12263,
    "k": "defi",
    "cat": "DeFi",
@@ -124,7 +152,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2265781260-scaled.jpg",
-   "a": "10 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T14:40:32"
