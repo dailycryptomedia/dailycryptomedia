@@ -1,22 +1,8 @@
 {
- "total": 10,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
-  {
-   "id": 12188,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Canton Network aktifkan tanda tangan pasca-kuantum 11 hari setelah percepat peluncuran",
-   "x": "Canton Network telah mengaktifkan fitur keamanan tanda tangan pasca-kuantum. Pemegang token perlu memindahkan aset ke dompet yang kompatibel untuk memanfaatkan fitur baru ini.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Canton-post-quantum-header-scaled.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T23:08:53"
-  },
   {
    "id": 12342,
    "k": "web3",
@@ -26,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/xrp-wallet-cetak-rekor-penurunan-harga",
    "img": "https://assets.beincrypto.com/img/xqmCCbj4zbWIcjHd3Mh09dhn_ss=/smart/8b78543662db45cf9672a34fb2b154df",
-   "a": "8 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-22T12:03:06"
@@ -44,6 +30,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T02:00:31"
+  },
+  {
+   "id": 12380,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Persaingan layer-2 Ethereum kian sengit, Eclipse tutup layanan",
+   "x": "Eclipse Labs, yang sebelumnya menggalang dana $65 juta, mengumumkan penutupan layanannya. Pengguna diwajibkan menarik aset ETH mereka melalui jembatan resmi sebelum 15 Februari.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/eclipse-ethereum-exit-bridge.webp",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T21:30:07"
   },
   {
    "id": 12252,
@@ -82,7 +82,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/eclipse-mainnet-shutdown-ethereum-layer-2",
    "img": "https://assets.beincrypto.com/img/BjE20DfTYsPF279I75SJM89jIco=/smart/2465a0f2e5de42028637e2a702354e98",
-   "a": "10 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-22T10:01:10"
@@ -102,6 +102,20 @@
    "published_at": "2026-12-20T12:00:07"
   },
   {
+   "id": 12376,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Bursa kripto Paribu hentikan penarikan dana pasca insiden hot wallet",
+   "x": "Bursa kripto Paribu menghentikan sementara layanan penarikan dana menyusul insiden pada hot wallet-nya. Pendiri menyatakan dana nasabah aman karena mayoritas aset disimpan di cold wallet.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg",
+   "a": "1 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T23:02:28"
+  },
+  {
    "id": 12317,
    "k": "web3",
    "cat": "Web3",
@@ -110,7 +124,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/ecb-ai-serangan-siber-bank-eropa",
    "img": "https://assets.beincrypto.com/img/Xw2CDVSl46ARJpEB9NJupWRtnQ8=/smart/3e0579d1dd024de6a310f800c1ea06b7",
-   "a": "20 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-22T00:41:42"

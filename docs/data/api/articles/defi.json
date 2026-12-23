@@ -12,7 +12,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/why-withdrawing-from-morpho-could-require-buying-someone-elses-debt",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/morpho-withdrawal-claim.webp",
-   "a": "15 jam lalu",
+   "a": "19 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T05:50:55"
@@ -26,7 +26,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-rfUl0Lfyays-unsplash-scaled.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-20T21:13:10"
@@ -40,7 +40,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg",
-   "a": "7 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T13:32:19"
@@ -102,34 +102,6 @@
    "published_at": "2026-12-21T16:00:02"
   },
   {
-   "id": 12189,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Protokol DeFi Panoptic dan EVAA rugikan lebih dari $1,5 juta akibat eksploitasi terpisah",
-   "x": "Dua protokol DeFi yang telah diaudit mengalami kerugian gabungan lebih dari $1,5 juta akibat serangan siber. Insiden ini menyoroti keterbatasan audit keamanan dalam mendeteksi kerentanan baru pada protokol keuangan terdesentralisasi.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sasun-bughdaryan-KdCJ1nIkgOU-unsplash-scaled.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-19T21:47:34"
-  },
-  {
-   "id": 12312,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Dua serangan bridge kripto rugikan hampir US$10 juta dalam dua hari",
-   "x": "Dua insiden peretasan pada protokol bridge kripto dalam dua hari terakhir menyebabkan kerugian hampir US$10 juta. Peristiwa ini kembali menyoroti risiko keamanan pada infrastruktur DeFi yang menghubungkan berbagai blockchain.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/dogecoin-bridge-terminal.webp",
-   "a": "19 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T01:10:10"
-  },
-  {
    "id": 12263,
    "k": "defi",
    "cat": "DeFi",
@@ -144,6 +116,20 @@
    "published_at": "2026-12-21T14:40:32"
   },
   {
+   "id": 12379,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Vault XRP Flare senilai 148 juta tunjukkan beda backing dan likuiditas",
+   "x": "Total aset XRP yang disimpan Flare dalam vault-nya terungkap, menyoroti perbedaan antara jaminan aset dan likuiditas. Dua jalur penarikan yang tersedia menetapkan syarat berbeda untuk pencairan dana.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-escrow-vault.webp",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T22:40:49"
+  },
+  {
    "id": 12360,
    "k": "defi",
    "cat": "DeFi",
@@ -152,10 +138,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2290505696-scaled.jpg",
-   "a": "4 jam lalu",
+   "a": "8 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T16:23:32"
+  },
+  {
+   "id": 12312,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Dua serangan bridge kripto rugikan hampir US$10 juta dalam dua hari",
+   "x": "Dua insiden peretasan pada protokol bridge kripto dalam dua hari terakhir menyebabkan kerugian hampir US$10 juta. Peristiwa ini kembali menyoroti risiko keamanan pada infrastruktur DeFi yang menghubungkan berbagai blockchain.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/dogecoin-bridge-terminal.webp",
+   "a": "23 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T01:10:10"
   }
  ]
 }
