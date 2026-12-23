@@ -1,5 +1,5 @@
 {
- "total": 13,
+ "total": 15,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -32,18 +32,18 @@
    "published_at": "2026-12-20T21:13:10"
   },
   {
-   "id": 12381,
+   "id": 12398,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Pemerintah batasi layanan online karena ancaman peretas AI",
-   "x": "Otoritas di Australia, Swiss, dan Jepang membatasi akses layanan digital karena kekhawatiran peretas AI. Pembatasan ini dilakukan untuk mengantisipasi potensi serangan siber saat staf berkurang selama liburan.",
+   "t": "Pengembang Ethereum dukung PQ Orbit untuk peningkatan konsensus pasca-kuantum",
+   "x": "Pengembang Ethereum mempertimbangkan PQ Orbit untuk meningkatkan keamanan terhadap serangan komputasi kuantum. Namun, validator kecil mungkin menghadapi fluktuasi imbal hasil staking yang lebih besar.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg",
+   "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg",
    "a": "2 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-23T04:07:23"
+   "published_at": "2026-12-23T12:30:44"
   },
   {
    "id": 12391,
@@ -54,7 +54,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/bittensor-perkenalkan-opsi-burn-token-tao-dari-pool-likuiditas-apa-dampaknya",
    "img": null,
-   "a": "3 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-23T03:30:09"
@@ -82,7 +82,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T10:37:09"
@@ -110,24 +110,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2265781260-scaled.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T14:40:32"
   },
   {
-   "id": 12325,
+   "id": 12381,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Stacks Targetkan Peningkatan Pasca-Kuantum pada Kuartal I 2027",
-   "x": "Stacks Labs menargetkan peluncuran mainnet pada Februari 2027 untuk fitur keamanan baru yang memerlukan tanda tangan kedua tahan kuantum untuk penarikan dana. Ini sebagai antisipasi ancaman komputasi kuantum.",
+   "t": "Pemerintah batasi layanan online karena ancaman peretas AI",
+   "x": "Otoritas di Australia, Swiss, dan Jepang membatasi akses layanan digital karena kekhawatiran peretas AI. Pembatasan ini dilakukan untuk mengantisipasi potensi serangan siber saat staf berkurang selama liburan.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg",
-   "a": "17 jam lalu",
+   "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg",
+   "a": "10 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-22T13:32:19"
+   "published_at": "2026-12-23T04:07:23"
   },
   {
    "id": 12284,
@@ -138,7 +138,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/spark-bersiap-bakar-2038-juta-spk-skema-buyback-kripto-ini-berubah",
    "img": null,
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-21T12:30:53"
@@ -152,7 +152,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-escrow-vault.webp",
-   "a": "8 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T22:40:49"
@@ -166,10 +166,38 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2290505696-scaled.jpg",
-   "a": "14 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T16:23:32"
+  },
+  {
+   "id": 12325,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Stacks Targetkan Peningkatan Pasca-Kuantum pada Kuartal I 2027",
+   "x": "Stacks Labs menargetkan peluncuran mainnet pada Februari 2027 untuk fitur keamanan baru yang memerlukan tanda tangan kedua tahan kuantum untuk penarikan dana. Ini sebagai antisipasi ancaman komputasi kuantum.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T13:32:19"
+  },
+  {
+   "id": 12417,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Taruhan derivatif Circle $300 juta hadapi uji likuiditas $200 juta",
+   "x": "Circle berinvestasi $300 juta pada perdagangan derivatif, kini menghadapi potensi uji likuiditas $200 juta. Proyeksi menunjukkan lebih dari $200 juta simpanan dan likuiditas USDC akan diselesaikan di Arc.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/circles-300-million-bet-on-derivatives-trading-faces-a-200-million-liquidity-test",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/arc-usdc-pending-connection.webp",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-23T11:30:42"
   },
   {
    "id": 12312,
