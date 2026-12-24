@@ -1,5 +1,5 @@
 {
- "total": 15,
+ "total": 16,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -18,20 +18,6 @@
    "published_at": "2026-12-22T05:50:55"
   },
   {
-   "id": 12224,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Penyerang cetak dua septiliun DOGE palsu di bridge doge.gay, curi $5 juta",
-   "x": "Peretas mengeksploitasi bridge doge.gay untuk mencetak aset digital tak terbatas dan menukarnya dengan kripto senilai $5 juta. Insiden ini menambah daftar panjang serangan terhadap bridge yang berujung pencetakan token tak didukung.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-rfUl0Lfyays-unsplash-scaled.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-20T21:13:10"
-  },
-  {
    "id": 12398,
    "k": "defi",
    "cat": "DeFi",
@@ -40,7 +26,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg",
-   "a": "7 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-23T12:30:44"
@@ -54,7 +40,7 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/bittensor-perkenalkan-opsi-burn-token-tao-dari-pool-likuiditas-apa-dampaknya",
    "img": null,
-   "a": "16 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-23T03:30:09"
@@ -74,18 +60,32 @@
    "published_at": "2026-12-21T18:04:42"
   },
   {
-   "id": 12272,
+   "id": 12263,
    "k": "defi",
    "cat": "DeFi",
-   "t": "CEO Coinbase: Kebanyakan Token Kripto Hanya 'Kebisingan dan Spekulasi'",
-   "x": "CEO Coinbase Brian Armstrong menyatakan fase spekulatif aset kripto telah berakhir. Ia menyoroti Bitcoin, stablecoin, tokenisasi saham, pinjaman DeFi, dan AI sebagai inovasi yang bertahan.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png",
+   "t": "Bitmine Tom Lee capai target 5% pasokan Ethereum setelah 17 bulan beli",
+   "x": "Kampanye pembelian Ethereum oleh Bitmine telah mencapai targetnya setelah 17 bulan. Mayoritas kepemilikan ether mereka kini berasal dari operasi staking.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2265781260-scaled.jpg",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-21T10:37:09"
+   "published_at": "2026-12-21T14:40:32"
+  },
+  {
+   "id": 12452,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Tahun Ethereum 2026: 'Ship of Theseus' yang lebih kecil hadapi ancaman Kuantum dan AI",
+   "x": "Pengembang Ethereum fokus pada perombakan besar protokol pada tahun 2026 di tengah ancaman yang berkembang dari komputasi kuantum dan kecerdasan buatan. Upaya ini krusial untuk menjaga keamanan dan fungsionalitas jaringan di masa depan.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Ethereum-decrypt-style-04-gID_7.jpg",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-23T21:01:03"
   },
   {
    "id": 12275,
@@ -102,20 +102,6 @@
    "published_at": "2026-12-21T16:00:02"
   },
   {
-   "id": 12263,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Bitmine Tom Lee capai target 5% pasokan Ethereum setelah 17 bulan beli",
-   "x": "Kampanye pembelian Ethereum oleh Bitmine telah mencapai targetnya setelah 17 bulan. Mayoritas kepemilikan ether mereka kini berasal dari operasi staking.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2265781260-scaled.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-21T14:40:32"
-  },
-  {
    "id": 12381,
    "k": "defi",
    "cat": "DeFi",
@@ -124,7 +110,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg",
-   "a": "16 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-23T04:07:23"
@@ -144,20 +130,6 @@
    "published_at": "2026-12-21T12:30:53"
   },
   {
-   "id": 12379,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Vault XRP Flare senilai 148 juta tunjukkan beda backing dan likuiditas",
-   "x": "Total aset XRP yang disimpan Flare dalam vault-nya terungkap, menyoroti perbedaan antara jaminan aset dan likuiditas. Dua jalur penarikan yang tersedia menetapkan syarat berbeda untuk pencairan dana.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-escrow-vault.webp",
-   "a": "21 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T22:40:49"
-  },
-  {
    "id": 12360,
    "k": "defi",
    "cat": "DeFi",
@@ -170,6 +142,34 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T16:23:32"
+  },
+  {
+   "id": 12272,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "CEO Coinbase: Kebanyakan Token Kripto Hanya 'Kebisingan dan Spekulasi'",
+   "x": "CEO Coinbase Brian Armstrong menyatakan fase spekulatif aset kripto telah berakhir. Ia menyoroti Bitcoin, stablecoin, tokenisasi saham, pinjaman DeFi, dan AI sebagai inovasi yang bertahan.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Brian-Armstrong-coinbase-wikimedia-decrypt-style-gID_7.png",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-21T10:37:09"
+  },
+  {
+   "id": 12379,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Vault XRP Flare senilai 148 juta tunjukkan beda backing dan likuiditas",
+   "x": "Total aset XRP yang disimpan Flare dalam vault-nya terungkap, menyoroti perbedaan antara jaminan aset dan likuiditas. Dua jalur penarikan yang tersedia menetapkan syarat berbeda untuk pencairan dana.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/flare-xrp-escrow-vault.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T22:40:49"
   },
   {
    "id": 12325,
@@ -194,10 +194,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/circles-300-million-bet-on-derivatives-trading-faces-a-200-million-liquidity-test",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/arc-usdc-pending-connection.webp",
-   "a": "8 jam lalu",
+   "a": "13 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-23T11:30:42"
+  },
+  {
+   "id": 12455,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Ethereum miliki 20% lebih banyak ETH siap pindah antar validator daripada keluar staking",
+   "x": "Jumlah ETH yang siap dipindahkan antar validator di jaringan Ethereum kini melebihi jumlah yang siap ditarik dari staking. Perbedaan ini dapat memengaruhi ketersediaan likuiditas ETH di pasar.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-validator-module-queue.webp",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-23T21:10:00"
   },
   {
    "id": 12312,
