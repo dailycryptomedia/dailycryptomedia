@@ -1,5 +1,5 @@
 {
- "total": 13,
+ "total": 12,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -18,6 +18,20 @@
    "published_at": "2026-12-23T04:24:30"
   },
   {
+   "id": 12494,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Ethereum tambah hampir 1 juta ETH, seberapa besar dilusi pemegang?",
+   "x": "Meskipun pasokan Ethereum bertambah, kepemilikan pemegang lama hanya berkurang tipis. Ini menunjukkan inflasi pasokan yang relatif terkendali dalam periode tersebut.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-inflation-falling-price.webp",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-24T18:00:31"
+  },
+  {
    "id": 12399,
    "k": "web3",
    "cat": "Web3",
@@ -30,34 +44,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-23T11:46:08"
-  },
-  {
-   "id": 12380,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Persaingan layer-2 Ethereum kian sengit, Eclipse tutup layanan",
-   "x": "Eclipse Labs, yang sebelumnya menggalang dana $65 juta, mengumumkan penutupan layanannya. Pengguna diwajibkan menarik aset ETH mereka melalui jembatan resmi sebelum 15 Februari.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/eclipse-ethereum-exit-bridge.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T21:30:07"
-  },
-  {
-   "id": 12266,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Dompet Ethereum lama pindahkan 100.000 ETH senilai $152 juta",
-   "x": "Sebuah dompet kripto yang tidak aktif selama enam tahun memindahkan 100.000 ETH senilai sekitar $151,7 juta ke 20 alamat baru. Pergerakan dana besar ini memicu perhatian pasar.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/eth-getty.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-21T08:26:17"
   },
   {
    "id": 12342,
@@ -74,6 +60,20 @@
    "published_at": "2026-12-22T12:03:06"
   },
   {
+   "id": 12380,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Persaingan layer-2 Ethereum kian sengit, Eclipse tutup layanan",
+   "x": "Eclipse Labs, yang sebelumnya menggalang dana $65 juta, mengumumkan penutupan layanannya. Pengguna diwajibkan menarik aset ETH mereka melalui jembatan resmi sebelum 15 Februari.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/eclipse-ethereum-exit-bridge.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T21:30:07"
+  },
+  {
    "id": 12429,
    "k": "web3",
    "cat": "Web3",
@@ -82,10 +82,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustrated-expression.png",
-   "a": "19 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-23T19:00:13"
+  },
+  {
+   "id": 12462,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Pelacak Crypto Wallet Cielo Masuk Daftar Penutupan yang Semakin Panjang di 2026",
+   "x": "Tracker wallet kripto Cielo akan menutup layanan, meskipun mereka menyatakan masih ada ribuan pengguna aktif setiap hari. Layanan pelacakan dan trading Cielo akan berakhir pada 31 Desember. Penutupan ini membuat batas…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/cielo-tutup-pelacak-dompet-kripto",
+   "img": "https://assets.beincrypto.com/img/Naesq9BuyHO4gNhF7GVyi3LgiFQ=/smart/fb2988199b3b4539b2969f45001172d6",
+   "a": "17 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-24T02:41:44"
   },
   {
    "id": 12419,
@@ -102,48 +116,6 @@
    "published_at": "2026-12-23T08:55:04"
   },
   {
-   "id": 12462,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Pelacak Crypto Wallet Cielo Masuk Daftar Penutupan yang Semakin Panjang di 2026",
-   "x": "Tracker wallet kripto Cielo akan menutup layanan, meskipun mereka menyatakan masih ada ribuan pengguna aktif setiap hari. Layanan pelacakan dan trading Cielo akan berakhir pada 31 Desember. Penutupan ini membuat batas…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/cielo-tutup-pelacak-dompet-kripto",
-   "img": "https://assets.beincrypto.com/img/Naesq9BuyHO4gNhF7GVyi3LgiFQ=/smart/fb2988199b3b4539b2969f45001172d6",
-   "a": "11 jam lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-24T02:41:44"
-  },
-  {
-   "id": 12252,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Komunitas Aptos setujui signature pasca-kuantum dengan dukungan 100%",
-   "x": "Aptos akan mengimplementasikan skema signature berbasis hash untuk otentikasi akun yang aman dari serangan kuantum. Ini memungkinkan pengguna mempertahankan alamat wallet mereka yang sudah ada.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-21T13:51:00"
-  },
-  {
-   "id": 12448,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Shiba Inu Selesaikan Pembayaran x402 Tanpa Gas Pertama di Jaringan Shibarium",
-   "x": "Shiba Inu (SHIB) telah berhasil menyelesaikan pembayaran x402 tanpa gas pertama di Shibarium, yang menjadi langkah maju untuk pembayaran blockchain yang dirancang bagi aplikasi dan AI agent. Transfer ini melibatkan…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/shiba-inu-shib-gasless-x402-payment",
-   "img": "https://assets.beincrypto.com/img/VCKE2hy7s4FhnlSqkzK30wGQOF8=/smart/821ad60527b94bf2927749f36b6469ff",
-   "a": "18 jam lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-23T20:17:42"
-  },
-  {
    "id": 12376,
    "k": "web3",
    "cat": "Web3",
@@ -156,6 +128,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T23:02:28"
+  },
+  {
+   "id": 12448,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Shiba Inu Selesaikan Pembayaran x402 Tanpa Gas Pertama di Jaringan Shibarium",
+   "x": "Shiba Inu (SHIB) telah berhasil menyelesaikan pembayaran x402 tanpa gas pertama di Shibarium, yang menjadi langkah maju untuk pembayaran blockchain yang dirancang bagi aplikasi dan AI agent. Transfer ini melibatkan…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/shiba-inu-shib-gasless-x402-payment",
+   "img": "https://assets.beincrypto.com/img/VCKE2hy7s4FhnlSqkzK30wGQOF8=/smart/821ad60527b94bf2927749f36b6469ff",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-23T20:17:42"
   },
   {
    "id": 12344,
