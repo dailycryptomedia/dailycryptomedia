@@ -1,8 +1,22 @@
 {
- "total": 12,
+ "total": 14,
  "limit": 60,
  "offset": 0,
  "articles": [
+  {
+   "id": 12510,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Coinbase konfirmasi eksploitasi saat Natal, dana nasabah aman",
+   "x": "Coinbase mengalami eksploitasi pada sistem pemrosesan deposit yang mencuri kas perusahaan. Namun, penyerang tidak berhasil mengakses sistem atau akun pelanggan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png",
+   "a": "1 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-25T13:31:41"
+  },
   {
    "id": 12501,
    "k": "defi",
@@ -12,24 +26,10 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/01-high-striker.webp",
-   "a": "8 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-24T22:40:48"
-  },
-  {
-   "id": 12398,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Pengembang Ethereum dukung PQ Orbit untuk peningkatan konsensus pasca-kuantum",
-   "x": "Pengembang Ethereum mempertimbangkan PQ Orbit untuk meningkatkan keamanan terhadap serangan komputasi kuantum. Namun, validator kecil mungkin menghadapi fluktuasi imbal hasil staking yang lebih besar.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-23T12:30:44"
   },
   {
    "id": 12391,
@@ -74,6 +74,20 @@
    "published_at": "2026-12-22T16:23:32"
   },
   {
+   "id": 12398,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Pengembang Ethereum dukung PQ Orbit untuk peningkatan konsensus pasca-kuantum",
+   "x": "Pengembang Ethereum mempertimbangkan PQ Orbit untuk meningkatkan keamanan terhadap serangan komputasi kuantum. Namun, validator kecil mungkin menghadapi fluktuasi imbal hasil staking yang lebih besar.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-23T12:30:44"
+  },
+  {
    "id": 12379,
    "k": "defi",
    "cat": "DeFi",
@@ -110,7 +124,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/circles-300-million-bet-on-derivatives-trading-faces-a-200-million-liquidity-test",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/arc-usdc-pending-connection.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-23T11:30:42"
@@ -124,7 +138,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T13:32:19"
@@ -152,7 +166,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg",
-   "a": "13 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-24T17:31:54"
@@ -170,6 +184,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-24T03:30:59"
+  },
+  {
+   "id": 12520,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Pemerintah AS kini jadi pesaing terberat DeFi",
+   "x": "Pemerintah AS melalui tindakan regulasi dan penegakan hukumnya kini menjadi kekuatan yang signifikan dalam lanskap keuangan terdesentralisasi (DeFi). Hal ini menimbulkan tantangan baru bagi proyek-proyek DeFi.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/defi-us-government-competition",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/treasury-capital-magnet.webp",
+   "a": "6 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-25T08:30:42"
   }
  ]
 }

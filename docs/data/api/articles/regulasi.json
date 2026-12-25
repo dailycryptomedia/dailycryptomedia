@@ -1,5 +1,5 @@
 {
- "total": 12,
+ "total": 13,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -54,7 +54,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAERTQ0ZMD1FWRMQTAWJK8B7/hi-crypto-mining-offers-russia-no-way-out-from-western-sanctions.jpg",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T12:21:50"
@@ -68,7 +68,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T12:56:57"
@@ -82,10 +82,52 @@
    "w": "Blockchainmedia.id",
    "url": "https://blockchainmedia.id/ojk-siapkan-denda-hingga-rp25-miliar-bagi-pelanggar-aturan-pelaporan-keuangan-kripto",
    "img": null,
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-23T08:00:03"
+  },
+  {
+   "id": 12519,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Regulator AS tinjau ulang aturan stablecoin yang bisa merugikan bisnis",
+   "x": "Regulator perbankan AS mempertimbangkan ulang aturan yang dapat membuat penerbitan stablecoin menjadi lebih mahal. Aturan baru mengharuskan penerbit menyisihkan dana cadangan yang cukup.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-hidden-buffer-iceberg.webp",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-25T12:30:46"
+  },
+  {
+   "id": 12481,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Regulasi aset kripto Asia masuk fase baru, stablecoin jadi pusat perhatian",
+   "x": "Regulasi aset kripto di pasar Asia menunjukkan kematangan baru, dengan fokus pada stablecoin. Perkembangan ini berpotensi mendorong adopsi institusional yang lebih luas di kawasan tersebut, termasuk Indonesia.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-ow-rGjlqJkM-unsplash-scaled.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-24T14:01:02"
+  },
+  {
+   "id": 12331,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Bitcoin rebound di atas $45 ribu seiring bursa Asia anjlok akibat RUU chip AS",
+   "x": "Bitcoin menunjukkan pemulihan di atas level $45.000 meskipun pasar saham Asia melemah. Pelemahan bursa Asia dipicu oleh undang-undang AS yang membatasi akses Tiongkok terhadap teknologi chip canggih.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg",
+   "a": "3 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T10:14:15"
   },
   {
    "id": 12443,
@@ -100,48 +142,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-23T17:00:31"
-  },
-  {
-   "id": 12481,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Regulasi aset kripto Asia masuk fase baru, stablecoin jadi pusat perhatian",
-   "x": "Regulasi aset kripto di pasar Asia menunjukkan kematangan baru, dengan fokus pada stablecoin. Perkembangan ini berpotensi mendorong adopsi institusional yang lebih luas di kawasan tersebut, termasuk Indonesia.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-ow-rGjlqJkM-unsplash-scaled.jpg",
-   "a": "17 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-24T14:01:02"
-  },
-  {
-   "id": 12331,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Bitcoin rebound di atas $45 ribu seiring bursa Asia anjlok akibat RUU chip AS",
-   "x": "Bitcoin menunjukkan pemulihan di atas level $45.000 meskipun pasar saham Asia melemah. Pelemahan bursa Asia dipicu oleh undang-undang AS yang membatasi akses Tiongkok terhadap teknologi chip canggih.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T10:14:15"
-  },
-  {
-   "id": 12467,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Gugatan Drift uji kewajiban Circle bekukan dana curian",
-   "x": "Sebuah gugatan hukum di Amerika Serikat menguji apakah perusahaan kripto memiliki kewajiban hukum untuk membekukan dana yang dicuri. Kasus ini dapat menetapkan preseden penting mengenai tanggung jawab platform aset digital.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/usdc-freeze-duty.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-24T01:00:50"
   },
   {
    "id": 12436,
@@ -166,10 +166,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAE7FC3DFBN36R2ESMNT0DFY/giving-off-office-badge.jpg",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T07:55:40"
+  },
+  {
+   "id": 12467,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Gugatan Drift uji kewajiban Circle bekukan dana curian",
+   "x": "Sebuah gugatan hukum di Amerika Serikat menguji apakah perusahaan kripto memiliki kewajiban hukum untuk membekukan dana yang dicuri. Kasus ini dapat menetapkan preseden penting mengenai tanggung jawab platform aset digital.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/usdc-freeze-duty.webp",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-24T01:00:50"
   }
  ]
 }
