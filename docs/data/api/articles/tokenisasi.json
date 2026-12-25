@@ -1,5 +1,5 @@
 {
- "total": 23,
+ "total": 20,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -60,20 +60,6 @@
    "published_at": "2026-12-23T13:00:43"
   },
   {
-   "id": 12328,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Bank vs Kripto: Mana yang Lebih Tahan Ancaman AI dan Kuantum?",
-   "x": "Bank memiliki opsi pemulihan akses akun dan potensi penggantian kerugian, sementara penyimpanan mandiri aset kripto menawarkan lebih sedikit opsi pemulihan pasca serangan kriptografi.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T12:01:57"
-  },
-  {
    "id": 12488,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -82,10 +68,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Energy-token-cover-lightning-bolt-over-oil-drums.jpg",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-24T17:00:00"
+  },
+  {
+   "id": 12469,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Departemen Keuangan AS finalisasi aturan pengawasan stablecoin negara bagian",
+   "x": "Pemerintah AS menetapkan aturan baru untuk pengawasan stablecoin oleh negara bagian. Aturan ini memberikan masa transisi bagi penerbit stablecoin yang berlisensi negara bagian sambil menunggu tinjauan regulator federal.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKQXQGRZ857JDM6TK6AQRMJ/hi-us-stablecoin-bills-compared-genius-act.jpg",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-24T10:56:22"
   },
   {
    "id": 12404,
@@ -130,20 +130,6 @@
    "published_at": "2026-12-23T01:30:56"
   },
   {
-   "id": 12469,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Departemen Keuangan AS finalisasi aturan pengawasan stablecoin negara bagian",
-   "x": "Pemerintah AS menetapkan aturan baru untuk pengawasan stablecoin oleh negara bagian. Aturan ini memberikan masa transisi bagi penerbit stablecoin yang berlisensi negara bagian sambil menunggu tinjauan regulator federal.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKQXQGRZ857JDM6TK6AQRMJ/hi-us-stablecoin-bills-compared-genius-act.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-24T10:56:22"
-  },
-  {
    "id": 12504,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -152,38 +138,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1919361199-scaled.jpg",
-   "a": "12 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-25T02:01:02"
-  },
-  {
-   "id": 12409,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Bagaimana Cregis Membantu DukPay Memindahkan Persetujuan Stablecoin Dari Grup Chat",
-   "x": "DukPay pernah mengonfirmasi transfer besar di grup chat. Inilah bagaimana Cregis membantu mengubah back office stablecoin mereka menjadi aturan sistem.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/cregis-dukpay-persetujuan-stablecoin",
-   "img": "https://assets.beincrypto.com/img/Pq9alaZrVQXUUmDUD3B-GmqExLc=/smart/27ffddc0fd5d4485b8bc94749277a5d2",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-23T09:37:02"
-  },
-  {
-   "id": 12350,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Coinbase bisa bawa stablecoin ke 43 juta pengguna tanpa yakinkan mereka punya kripto",
-   "x": "Coinbase berencana mengintegrasikan stablecoin ke platform pembayaran Kakao Pay. Langkah ini memungkinkan pengguna mengakses aset digital tanpa perlu membeli kripto terlebih dahulu, membuka potensi adopsi yang lebih luas.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-to-own-crypto",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/kakao-pay-checkout.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T11:00:27"
   },
   {
    "id": 12401,
@@ -200,6 +158,34 @@
    "published_at": "2026-12-23T10:44:56"
   },
   {
+   "id": 12409,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Bagaimana Cregis Membantu DukPay Memindahkan Persetujuan Stablecoin Dari Grup Chat",
+   "x": "DukPay pernah mengonfirmasi transfer besar di grup chat. Inilah bagaimana Cregis membantu mengubah back office stablecoin mereka menjadi aturan sistem.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/cregis-dukpay-persetujuan-stablecoin",
+   "img": "https://assets.beincrypto.com/img/Pq9alaZrVQXUUmDUD3B-GmqExLc=/smart/27ffddc0fd5d4485b8bc94749277a5d2",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-23T09:37:02"
+  },
+  {
+   "id": 12444,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Sepuluh dompet kuasai 97,2% treasury tokenisasi Solana",
+   "x": "Sepuluh dompet terbesar menguasai hampir seluruh treasury tokenisasi Solana yang nilainya melonjak tiga kali lipat. Dominasi ini menunjukkan konsentrasi kepemilikan aset digital yang tinggi di tangan segelintir pihak.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-treasury-vault-concentration.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-23T15:50:25"
+  },
+  {
    "id": 12482,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -214,6 +200,20 @@
    "published_at": "2026-12-24T08:25:11"
   },
   {
+   "id": 12358,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "VanEck ikut serta dalam perlombaan cadangan stablecoin jelang peluncuran GENIUS Act",
+   "x": "Dana pasar uang ini menargetkan penerbit stablecoin dan membatasi kepemilikannya pada aset yang memenuhi syarat berdasarkan persyaratan cadangan AS yang baru.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF61XXSSB80Y3PCJ272MCNP/hi-public-key-encryption-vs-digital-signatures-genius-act.png",
+   "a": "3 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-22T19:09:44"
+  },
+  {
    "id": 12412,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -226,34 +226,6 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-23T08:00:00"
-  },
-  {
-   "id": 12444,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Sepuluh dompet kuasai 97,2% treasury tokenisasi Solana",
-   "x": "Sepuluh dompet terbesar menguasai hampir seluruh treasury tokenisasi Solana yang nilainya melonjak tiga kali lipat. Dominasi ini menunjukkan konsentrasi kepemilikan aset digital yang tinggi di tangan segelintir pihak.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/solana-treasury-vault-concentration.webp",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-23T15:50:25"
-  },
-  {
-   "id": 12358,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "VanEck ikut serta dalam perlombaan cadangan stablecoin jelang peluncuran GENIUS Act",
-   "x": "Dana pasar uang ini menargetkan penerbit stablecoin dan membatasi kepemilikannya pada aset yang memenuhi syarat berdasarkan persyaratan cadangan AS yang baru.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF61XXSSB80Y3PCJ272MCNP/hi-public-key-encryption-vs-digital-signatures-genius-act.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T19:09:44"
   },
   {
    "id": 12479,
@@ -306,24 +278,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-23T17:14:51"
-  },
-  {
-   "id": 12329,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Perusahaan kas Bitcoin terbesar Korea Selatan berencana jual seluruh asetnya",
-   "x": "Bitmax, perusahaan yang mengelola kas Bitcoin terbesar di Korea Selatan, berencana mengkonversi seluruh kepemilikan Bitcoinnya ke USDt. Keputusan ini diambil karena ketidakpastian terhadap pemulihan harga Bitcoin dalam jangka pendek.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T11:40:44"
   }
  ]
 }

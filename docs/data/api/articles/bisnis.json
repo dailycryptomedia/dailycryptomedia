@@ -1,63 +1,35 @@
 {
- "total": 6,
+ "total": 3,
  "limit": 60,
  "offset": 0,
  "articles": [
   {
-   "id": 12334,
+   "id": 12357,
    "k": "bisnis",
    "cat": "Bisnis",
-   "t": "Circle Suntik Dana $300 Juta untuk Variational, Omni Pindah ke Arc",
-   "x": "Circle menginvestasikan $300 juta dalam kemitraan strategis dengan platform derivatif Variational. Investasi ini termasuk pendanaan Seri B senilai $100 juta.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211650203-scaled.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T15:07:29"
-  },
-  {
-   "id": 12347,
-   "k": "bisnis",
-   "cat": "Bisnis",
-   "t": "Jembatan Ethereum Metis Pulih, Namun Masih Ada Kekurangan Dana 12.025 Token",
-   "x": "Jembatan Ethereum Metis telah beroperasi kembali setelah insiden, namun masih terdapat kesenjangan dana sebesar 12.025 token. Hal ini menunjukkan tantangan dalam pemulihan pasca-insiden.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/metis-bridge-reserve-shortfall.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T14:40:38"
-  },
-  {
-   "id": 12324,
-   "k": "bisnis",
-   "cat": "Bisnis",
-   "t": "Penerbit USDC Circle Komitmen $300 Juta untuk Kesepakatan Derivatif Arc dengan Variational",
-   "x": "Circle akan berinvestasi $300 juta dalam kemitraan derivatif dengan Variational, termasuk pendanaan Seri B $100 juta. Keduanya berencana mengembangkan platform perdagangan institusional.",
+   "t": "Pembicaraan penjualan CoinDesk muncul 3 tahun pasca akuisisi Bullish",
+   "x": "Media berita kripto CoinDesk melakukan pemotongan karyawan dan menjajaki langganan berbayar. Langkah ini diambil seiring akuisisi Equiniti senilai $4,2 miliar oleh Bullish yang menambah utang lebih dari $1,8 miliar.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png",
+   "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png",
    "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-22T14:04:58"
+   "published_at": "2026-12-22T19:22:24"
   },
   {
-   "id": 12335,
+   "id": 12525,
    "k": "bisnis",
    "cat": "Bisnis",
-   "t": "Saham BitGo naik 8% setelah pengadilan perintahkan Galaxy bayar $100 juta",
-   "x": "Pengadilan memerintahkan Galaxy Digital membayar $100 juta kepada BitGo terkait kesepakatan merger yang gagal. Galaxy membatalkan akuisisi karena BitGo gagal menyerahkan laporan keuangan yang sesuai.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2277625166-scaled.jpg",
-   "a": "3 hari lalu",
+   "t": "Coinbase Diretas pada Hari Natal, Kerugian Bisa Melebihi Laba Q3",
+   "x": "Coinbase mengonfirmasi pada Hari Natal bahwa penyerang telah memanfaatkan bug perangkat lunak untuk mencuri dana perusahaan. Estimasi awal menunjukkan bahwa pencurian ini bisa melampaui seluruh pendapatan operasional…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/coinbase-hack-natal-laba-q3",
+   "img": "https://assets.beincrypto.com/img/8aJ__o91V8h7R2GzuYV1lYTOqns=/smart/cf1270c522de42a3b392a722f5088a99",
+   "a": "4 jam lalu",
    "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T07:43:19"
+   "translated": false,
+   "published_at": "2026-12-25T16:02:37"
   },
   {
    "id": 12370,
@@ -68,24 +40,10 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/cardano-founding-entity-exits-voting-role-putting-nearly-554-million-ada-in-voting-power-in-play",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/cardano-vacant-delegate-seats.webp",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-22T17:00:44"
-  },
-  {
-   "id": 12357,
-   "k": "bisnis",
-   "cat": "Bisnis",
-   "t": "Pembicaraan penjualan CoinDesk muncul 3 tahun pasca akuisisi Bullish",
-   "x": "Media berita kripto CoinDesk melakukan pemotongan karyawan dan menjajaki langganan berbayar. Langkah ini diambil seiring akuisisi Equiniti senilai $4,2 miliar oleh Bullish yang menambah utang lebih dari $1,8 miliar.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T19:22:24"
   }
  ]
 }
