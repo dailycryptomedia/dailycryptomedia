@@ -1,5 +1,5 @@
 {
- "total": 9,
+ "total": 7,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/tanda-peringatan-ethereum-akhir-2026",
    "img": "https://assets.beincrypto.com/img/82Ml5EH3yXrTlhHgGvs-JecFK50=/smart/85fad1eeec8c4090a06adcb73528ce2c",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-23T04:24:30"
@@ -54,24 +54,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/cielo-tutup-pelacak-dompet-kripto",
    "img": "https://assets.beincrypto.com/img/Naesq9BuyHO4gNhF7GVyi3LgiFQ=/smart/fb2988199b3b4539b2969f45001172d6",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-24T02:41:44"
   },
   {
-   "id": 12380,
+   "id": 12419,
    "k": "web3",
    "cat": "Web3",
-   "t": "Persaingan layer-2 Ethereum kian sengit, Eclipse tutup layanan",
-   "x": "Eclipse Labs, yang sebelumnya menggalang dana $65 juta, mengumumkan penutupan layanannya. Pengguna diwajibkan menarik aset ETH mereka melalui jembatan resmi sebelum 15 Februari.",
+   "t": "Infrastruktur USDC Circle beri Solana keunggulan pembayaran lintas-rantai",
+   "x": "Infrastruktur Circle menggunakan USDC untuk memfasilitasi pembayaran lintas-rantai di Solana. Hal ini menyederhanakan proses transfer aset digital antar blockchain yang berbeda.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/eclipse-ethereum-exit-bridge.webp",
-   "a": "3 hari lalu",
+   "url": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/usdc-standard-deposit-railway.webp",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-22T21:30:07"
+   "published_at": "2026-12-23T08:55:04"
   },
   {
    "id": 12429,
@@ -100,34 +100,6 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-23T20:17:42"
-  },
-  {
-   "id": 12419,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Infrastruktur USDC Circle beri Solana keunggulan pembayaran lintas-rantai",
-   "x": "Infrastruktur Circle menggunakan USDC untuk memfasilitasi pembayaran lintas-rantai di Solana. Hal ini menyederhanakan proses transfer aset digital antar blockchain yang berbeda.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/usdc-standard-deposit-railway.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-23T08:55:04"
-  },
-  {
-   "id": 12376,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Bursa kripto Paribu hentikan penarikan dana pasca insiden hot wallet",
-   "x": "Bursa kripto Paribu menghentikan sementara layanan penarikan dana menyusul insiden pada hot wallet-nya. Pendiri menyatakan dana nasabah aman karena mayoritas aset disimpan di cold wallet.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-22T23:02:28"
   }
  ]
 }
