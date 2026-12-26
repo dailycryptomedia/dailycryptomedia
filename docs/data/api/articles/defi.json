@@ -1,21 +1,21 @@
 {
- "total": 10,
+ "total": 9,
  "limit": 60,
  "offset": 0,
  "articles": [
   {
-   "id": 12530,
+   "id": 12550,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Coinbase rugi $85 juta pada Hari Natal akibat eksploitasi, pencurian kripto dekati $9 miliar di 2026",
-   "x": "Bursa kripto Coinbase mengalami kerugian besar akibat peretasan pada Hari Natal, meskipun dana nasabah diklaim aman. Kejadian ini menambah daftar panjang insiden keamanan yang merugikan industri aset digital hingga miliaran dolar sepanjang tahun 2026.",
+   "t": "Dua pool XRP Ledger raup 36,7% biaya mingguan AMM dengan kurang dari 1% likuiditas",
+   "x": "Meskipun dua pool XRP Ledger mendominasi perolehan biaya, penurunan nilai salah satu aset kripto secara drastis mengurangi imbal hasil bagi penyedia likuiditas. Ini menunjukkan volatilitas pasar yang dapat memengaruhi keuntungan.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-christmas-ornament.webp",
-   "a": "18 jam lalu",
+   "url": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-pool-weekly-fees.webp",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-25T19:00:16"
+   "published_at": "2026-12-26T17:30:27"
   },
   {
    "id": 12510,
@@ -46,6 +46,34 @@
    "published_at": "2026-12-23T21:01:03"
   },
   {
+   "id": 12530,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Coinbase rugi $85 juta pada Hari Natal akibat eksploitasi, pencurian kripto dekati $9 miliar di 2026",
+   "x": "Bursa kripto Coinbase mengalami kerugian besar akibat peretasan pada Hari Natal, meskipun dana nasabah diklaim aman. Kejadian ini menambah daftar panjang insiden keamanan yang merugikan industri aset digital hingga miliaran dolar sepanjang tahun 2026.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-christmas-ornament.webp",
+   "a": "23 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-25T19:00:16"
+  },
+  {
+   "id": 12484,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Butter Network minta pengguna cabut persetujuan token karena kerugian eksploitasi capai $3 juta",
+   "x": "Peretasan smart contract pada Butter Network telah menguras dana senilai sekitar $3,2 juta dari dompet kripto. Pengguna diimbau segera mencabut persetujuan token untuk mencegah kerugian lebih lanjut.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-24T17:31:54"
+  },
+  {
    "id": 12501,
    "k": "defi",
    "cat": "DeFi",
@@ -58,48 +86,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-24T22:40:48"
-  },
-  {
-   "id": 12398,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Pengembang Ethereum dukung PQ Orbit untuk peningkatan konsensus pasca-kuantum",
-   "x": "Pengembang Ethereum mempertimbangkan PQ Orbit untuk meningkatkan keamanan terhadap serangan komputasi kuantum. Namun, validator kecil mungkin menghadapi fluktuasi imbal hasil staking yang lebih besar.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-23T12:30:44"
-  },
-  {
-   "id": 12417,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Taruhan derivatif Circle $300 juta hadapi uji likuiditas $200 juta",
-   "x": "Circle berinvestasi $300 juta pada perdagangan derivatif, kini menghadapi potensi uji likuiditas $200 juta. Proyeksi menunjukkan lebih dari $200 juta simpanan dan likuiditas USDC akan diselesaikan di Arc.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/circles-300-million-bet-on-derivatives-trading-faces-a-200-million-liquidity-test",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/arc-usdc-pending-connection.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-23T11:30:42"
-  },
-  {
-   "id": 12484,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Butter Network minta pengguna cabut persetujuan token karena kerugian eksploitasi capai $3 juta",
-   "x": "Peretasan smart contract pada Butter Network telah menguras dana senilai sekitar $3,2 juta dari dompet kripto. Pengguna diimbau segera mencabut persetujuan token untuk mencegah kerugian lebih lanjut.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-24T17:31:54"
   },
   {
    "id": 12455,

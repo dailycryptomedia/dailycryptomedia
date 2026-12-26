@@ -1,5 +1,5 @@
 {
- "total": 6,
+ "total": 4,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-inflation-falling-price.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-24T18:00:31"
@@ -32,32 +32,18 @@
    "published_at": "2026-12-24T02:41:44"
   },
   {
-   "id": 12399,
+   "id": 12429,
    "k": "web3",
    "cat": "Web3",
-   "t": "Paribu perkirakan kerugian hot wallet $13,6 juta, penarikan dilanjutkan",
-   "x": "Peretasan hot wallet bursa kripto Paribu mengakibatkan kerugian $13,6 juta dalam 12 menit. CEO Paribu menyatakan penarikan dana nasabah kini telah dilanjutkan setelah sistem keamanan diblokir.",
+   "t": "Pelacak dompet kripto Cielo akan tutup lima bulan setelah akuisisi bot trading",
+   "x": "Platform pelacak dompet kripto Cielo akan menghentikan operasinya setelah lima bulan diakuisisi. Pengguna diberi batas waktu untuk menarik dana, menandakan tantangan dalam mempertahankan bisnis di industri aset digital yang kompetitif.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg",
-   "a": "3 hari lalu",
+   "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustrated-expression.png",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-23T11:46:08"
-  },
-  {
-   "id": 12419,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Infrastruktur USDC Circle beri Solana keunggulan pembayaran lintas-rantai",
-   "x": "Infrastruktur Circle menggunakan USDC untuk memfasilitasi pembayaran lintas-rantai di Solana. Hal ini menyederhanakan proses transfer aset digital antar blockchain yang berbeda.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/usdc-standard-deposit-railway.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-23T08:55:04"
+   "published_at": "2026-12-23T19:00:13"
   },
   {
    "id": 12448,
@@ -72,20 +58,6 @@
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-23T20:17:42"
-  },
-  {
-   "id": 12429,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Pelacak dompet kripto Cielo akan tutup lima bulan setelah akuisisi bot trading",
-   "x": "Platform pelacak dompet kripto Cielo akan menghentikan operasinya setelah lima bulan diakuisisi. Pengguna diberi batas waktu untuk menarik dana, menandakan tantangan dalam mempertahankan bisnis di industri aset digital yang kompetitif.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJ1EAV9XZDRVHSKFM1785MA/frustrated-expression.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-23T19:00:13"
   }
  ]
 }
