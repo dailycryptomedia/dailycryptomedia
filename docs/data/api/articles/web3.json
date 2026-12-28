@@ -1,5 +1,5 @@
 {
- "total": 2,
+ "total": 4,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,10 +12,38 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/xrp-escrow-burn-proposal-25-miliar-token",
    "img": "https://assets.beincrypto.com/img/moUr0xc2ss4TZSamdkdn1USitSk=/smart/ab62c610b01f48a3a6297f42b1aa7836",
-   "a": "47 menit lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-28T06:28:29"
+  },
+  {
+   "id": 12625,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Dompet Ethereum kosong masih bisa beri aplikasi lama akses ke deposit Dai Anda berikutnya",
+   "x": "Analisis keamanan menemukan celah pada aplikasi Ethereum yang memungkinkan akses ke dana pengguna meski dompet terlihat kosong. Hal ini menyoroti pentingnya meninjau izin aplikasi secara berkala.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-dai-app-permissions.webp",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-28T15:40:34"
+  },
+  {
+   "id": 12605,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "eCash peringatkan potensi kebocoran seed phrase pengguna Cashtab",
+   "x": "eCash mengimbau pengguna dompet web Cashtab untuk segera memindahkan dana ke dompet baru. Peringatan ini dikeluarkan menyusul potensi kebocoran seed phrase akibat insiden keamanan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg",
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-28T12:16:09"
   },
   {
    "id": 12591,
@@ -26,7 +54,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/kaia-pala-nft-approvals.webp",
-   "a": "9 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-27T22:00:34"
