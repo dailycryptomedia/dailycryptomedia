@@ -1,5 +1,5 @@
 {
- "total": 42,
+ "total": 44,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/verdict-gencatan-senjata-penyelidikan-perdagangan-cina-as",
    "img": "https://assets.beincrypto.com/img/SbVuHpjLHQKjU1G1jDoqz7TjVu0=/smart/3d09593cc4dc44aa8d8d12dafd6db428",
-   "a": "4 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-27T19:58:24"
@@ -26,7 +26,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tether-gold-pax-gold-binance.webp",
-   "a": "9 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-27T15:04:45"
@@ -46,6 +46,20 @@
    "published_at": "2026-12-26T18:12:39"
   },
   {
+   "id": 12593,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Peretasan kripto capai rekor tertinggi saat liburan Natal",
+   "x": "Sejumlah proyek dan platform aset kripto menjadi target peretasan selama periode liburan, menunjukkan kerentanan keamanan yang terus berlanjut. Insiden ini terjadi bersamaan dengan pembatasan layanan perbankan digital di Asia.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-28T04:50:19"
+  },
+  {
    "id": 12526,
    "k": "pasar",
    "cat": "Pasar",
@@ -60,20 +74,6 @@
    "published_at": "2026-12-25T18:01:02"
   },
   {
-   "id": 12535,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Operator Lido Launchnodes keluar dari validator Ethereum pasca pelanggaran keamanan",
-   "x": "Launchnodes, operator validator Lido, akan menghentikan operasinya di Ethereum menyusul insiden keamanan. Perkiraan menunjukkan validator dengan total $289 juta dalam Ether berhenti bertugas sebelum Lido mengumumkan pelanggaran tersebut.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-25T21:50:46"
-  },
-  {
    "id": 12506,
    "k": "pasar",
    "cat": "Pasar",
@@ -82,7 +82,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/saham-non-ai-yang-perlu-diperhatikan-2027",
    "img": "https://assets.beincrypto.com/img/G_1FjlxsxIBeYZYfKeGKCjEzDRw=/smart/0752d6db01d440e795d218156b4078e3",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-25T05:56:39"
@@ -96,7 +96,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/openai-agents-virtual-wedding.webp",
-   "a": "5 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-27T19:04:49"
@@ -116,6 +116,20 @@
    "published_at": "2026-12-26T21:23:08"
   },
   {
+   "id": 12535,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Operator Lido Launchnodes keluar dari validator Ethereum pasca pelanggaran keamanan",
+   "x": "Launchnodes, operator validator Lido, akan menghentikan operasinya di Ethereum menyusul insiden keamanan. Perkiraan menunjukkan validator dengan total $289 juta dalam Ether berhenti bertugas sebelum Lido mengumumkan pelanggaran tersebut.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-25T21:50:46"
+  },
+  {
    "id": 12521,
    "k": "pasar",
    "cat": "Pasar",
@@ -130,20 +144,6 @@
    "published_at": "2026-12-25T14:01:03"
   },
   {
-   "id": 12572,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Pertanyaan $10 miliar: Di mana aset kripto aman pasca-2026?",
-   "x": "Rekor pencurian aset kripto tahun ini mengungkap kerentanan bursa dan dompet perangkat keras. Kemajuan kecerdasan buatan (AI) turut mengubah taktik serangan maupun pertahanan.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png",
-   "a": "6 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-27T18:00:00"
-  },
-  {
    "id": 12583,
    "k": "pasar",
    "cat": "Pasar",
@@ -152,7 +152,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/sejarah-rebound-sp-500-2027-catch",
    "img": "https://assets.beincrypto.com/img/Dye_uizEm7anC2RfZMlhT7K4PZo=/smart/a378c1f29da6435e817779fa5356af0e",
-   "a": "1 jam lalu",
+   "a": "8 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-27T23:00:00"
@@ -186,6 +186,20 @@
    "published_at": "2026-12-26T19:09:56"
   },
   {
+   "id": 12572,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Pertanyaan $10 miliar: Di mana aset kripto aman pasca-2026?",
+   "x": "Rekor pencurian aset kripto tahun ini mengungkap kerentanan bursa dan dompet perangkat keras. Kemajuan kecerdasan buatan (AI) turut mengubah taktik serangan maupun pertahanan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png",
+   "a": "13 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-27T18:00:00"
+  },
+  {
    "id": 12555,
    "k": "pasar",
    "cat": "Pasar",
@@ -200,20 +214,6 @@
    "published_at": "2026-12-26T15:01:03"
   },
   {
-   "id": 12561,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Adopsi Bitcoin oleh pemerintah datang dengan harga mahal di 2026",
-   "x": "Kepemilikan Bitcoin oleh negara berubah dari simbol adopsi menjadi sumber kecemasan pasar. Ancaman penjualan oleh pemerintah menahan pergerakan harga aset digital, menunjukkan risiko yang terkait dengan keterlibatan negara.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png",
-   "a": "12 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-27T12:00:00"
-  },
-  {
    "id": 12584,
    "k": "pasar",
    "cat": "Pasar",
@@ -222,7 +222,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/cerebras-gugatan-ai-risiko-akuntansi",
    "img": "https://assets.beincrypto.com/img/IYULa4hU5xfbrC2sxbryHx_oMuk=/smart/2dcb42bf99444cbc8e0debfdfd30acc2",
-   "a": "2 jam lalu",
+   "a": "9 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-27T22:00:00"
@@ -242,6 +242,76 @@
    "published_at": "2026-12-26T23:00:08"
   },
   {
+   "id": 12600,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Taruhan Polymarket tentang serangan Yaman dipublikasikan 23 menit sebelum peringatan publik",
+   "x": "Platform taruhan Polymarket dilaporkan memfasilitasi taruhan mengenai serangan Yaman sebelum pengumuman resmi. Hal ini menimbulkan pertanyaan tentang potensi kebocoran informasi sensitif.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-452171240-scaled.jpg",
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-28T02:09:09"
+  },
+  {
+   "id": 12561,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Adopsi Bitcoin oleh pemerintah datang dengan harga mahal di 2026",
+   "x": "Kepemilikan Bitcoin oleh negara berubah dari simbol adopsi menjadi sumber kecemasan pasar. Ancaman penjualan oleh pemerintah menahan pergerakan harga aset digital, menunjukkan risiko yang terkait dengan keterlibatan negara.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png",
+   "a": "19 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-27T12:00:00"
+  },
+  {
+   "id": 12571,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "Pasar prediksi 2026: Perdagangan orang dalam guncang regulator dan anggota parlemen",
+   "x": "Pasar prediksi mencatat volume perdagangan rekor pada tahun ini, namun skandal perdagangan orang dalam meningkatkan tekanan regulasi. Hal ini mengindikasikan pengawasan yang lebih ketat terhadap aktivitas pasar derivatif kripto.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/01/decrypt_style_kalshi-02-gID_7.png",
+   "a": "16 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-27T15:01:03"
+  },
+  {
+   "id": 12585,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "S&P 500 Raup Seluruh Keuntungan 2026 saat Mayoritas Investor Tidur",
+   "x": "Membeli S&P 500 pada harga penutupan menghasilkan return 14,2% di 2026. Lihat apa yang mendorong perbedaannya dan mengapa sulit untuk mendapatkannya.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/sp500-keuntungan-overnight-pasar-saham-2026",
+   "img": "https://assets.beincrypto.com/img/EX94Dc3SfaFe-nzZLOxUrKLbVUM=/smart/1a6f019fa4494f51a958d30b6aae14c9",
+   "a": "9 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-27T21:53:18"
+  },
+  {
+   "id": 12592,
+   "k": "pasar",
+   "cat": "Pasar",
+   "t": "ChatGPT hadir setelah pekerja muda tergerus di pekerjaan berbasis AI",
+   "x": "Studi menunjukkan kesenjangan pekerjaan di sektor AI melebar bagi pekerja muda sebelum kehadiran ChatGPT. Hal ini mengindikasikan tantangan adaptasi teknologi yang terus berlanjut.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/office-chair-lower-ground.webp",
+   "a": "10 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-27T21:00:12"
+  },
+  {
    "id": 12529,
    "k": "pasar",
    "cat": "Pasar",
@@ -256,20 +326,6 @@
    "published_at": "2026-12-25T15:01:03"
   },
   {
-   "id": 12571,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "Pasar prediksi 2026: Perdagangan orang dalam guncang regulator dan anggota parlemen",
-   "x": "Pasar prediksi mencatat volume perdagangan rekor pada tahun ini, namun skandal perdagangan orang dalam meningkatkan tekanan regulasi. Hal ini mengindikasikan pengawasan yang lebih ketat terhadap aktivitas pasar derivatif kripto.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2026/01/decrypt_style_kalshi-02-gID_7.png",
-   "a": "9 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-27T15:01:03"
-  },
-  {
    "id": 12503,
    "k": "pasar",
    "cat": "Pasar",
@@ -278,38 +334,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W0QDTN1QHQPDM9HFNBKK8T/hi-quadrigacx-ceo-died-what-next.jpg",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-25T01:49:00"
-  },
-  {
-   "id": 12585,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "S&P 500 Raup Seluruh Keuntungan 2026 saat Mayoritas Investor Tidur",
-   "x": "Membeli S&P 500 pada harga penutupan menghasilkan return 14,2% di 2026. Lihat apa yang mendorong perbedaannya dan mengapa sulit untuk mendapatkannya.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/sp500-keuntungan-overnight-pasar-saham-2026",
-   "img": "https://assets.beincrypto.com/img/EX94Dc3SfaFe-nzZLOxUrKLbVUM=/smart/1a6f019fa4494f51a958d30b6aae14c9",
-   "a": "2 jam lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-27T21:53:18"
-  },
-  {
-   "id": 12592,
-   "k": "pasar",
-   "cat": "Pasar",
-   "t": "ChatGPT hadir setelah pekerja muda tergerus di pekerjaan berbasis AI",
-   "x": "Studi menunjukkan kesenjangan pekerjaan di sektor AI melebar bagi pekerja muda sebelum kehadiran ChatGPT. Hal ini mengindikasikan tantangan adaptasi teknologi yang terus berlanjut.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/office-chair-lower-ground.webp",
-   "a": "3 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-27T21:00:12"
   },
   {
    "id": 12554,
@@ -334,7 +362,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/ron-baron-saham-spacex-potensi-kenaikan-25x",
    "img": "https://assets.beincrypto.com/img/7mqm1EH3Pr6PL3lJNBuzSGlUY28=/smart/88d5edbae7aa4e69ae98d206a85c92cf",
-   "a": "10 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-27T13:46:52"
@@ -376,7 +404,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/serangan-cina-ke-taiwan-saham-as",
    "img": "https://assets.beincrypto.com/img/NqJ4nD6V4-siGY2Qpo-zUrPaZvA=/smart/2bff1eef081f4e689ae2b0c4a8d0fa6d",
-   "a": "2 jam lalu",
+   "a": "9 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-27T21:45:00"
@@ -390,7 +418,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/lido-ethereum-stake-migration.webp",
-   "a": "12 jam lalu",
+   "a": "19 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-27T12:04:40"
@@ -404,7 +432,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/saham-nvidia-2027-sk-hynix-memori",
    "img": "https://assets.beincrypto.com/img/7k70FKbsDX8kynU5zsfmGmq0xFo=/smart/8e6c0553f3684f669339d4221d0f52c1",
-   "a": "59 menit lalu",
+   "a": "7 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-27T23:30:00"
@@ -446,7 +474,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/saham-google-merah-tahun-pemulihan-2027",
    "img": "https://assets.beincrypto.com/img/Cd5zhP_oblOVIyC23Lw-FvJeiyo=/smart/8919b2f7ffdb423eae44f768a7cb24b9",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-25T03:45:03"
@@ -474,7 +502,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/saham-sk-hynix-memimpin-memori-ai",
    "img": "https://assets.beincrypto.com/img/4TXyQX9xehAFKAKApbwF2x6w4eM=/smart/26a8e6206b734deab749c4bd719503d9",
-   "a": "5 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-27T19:00:00"
@@ -488,7 +516,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/skenario-pasar-saham-schwab-2027",
    "img": "https://assets.beincrypto.com/img/eOQiwnY4MYzezHlJD4A5AZH0zK8=/smart/68ca7b6782944dc2b3bf3c4d2ff4423b",
-   "a": "7 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-27T16:36:58"
@@ -572,7 +600,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/serangan-as-ke-cuba-harga-minyak",
    "img": "https://assets.beincrypto.com/img/c0iddk3TAKWowAqmxxH2XSWxmxA=/smart/d396b8a52d0b44fe920c186bde0733a1",
-   "a": "11 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-27T13:01:00"
