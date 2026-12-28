@@ -1,5 +1,5 @@
 {
- "total": 6,
+ "total": 7,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -32,6 +32,20 @@
    "published_at": "2026-12-25T13:31:41"
   },
   {
+   "id": 12588,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Pengguna Ethereum Kehilangan Uang karena “Hi” yang Mereka Katakan Tidak Pernah Dikirim",
+   "x": "Ketakutan akan peretasan DeBank menyebar setelah bug pada fitur chat memengaruhi 1.511 wallet. Pengguna telah dikembalikan dananya, namun penyebabnya masih belum dijelaskan.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/debank-hack-hi-bug-wallet-dikembalikan",
+   "img": "https://assets.beincrypto.com/img/Naesq9BuyHO4gNhF7GVyi3LgiFQ=/smart/fb2988199b3b4539b2969f45001172d6",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-27T20:30:00"
+  },
+  {
    "id": 12530,
    "k": "defi",
    "cat": "DeFi",
@@ -54,7 +68,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/01-high-striker.webp",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-24T22:40:48"
@@ -68,7 +82,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/cardano-7-percent-proposal.webp",
-   "a": "6 jam lalu",
+   "a": "10 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-27T14:04:42"
