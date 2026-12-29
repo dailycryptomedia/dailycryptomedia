@@ -1,8 +1,22 @@
 {
- "total": 6,
+ "total": 9,
  "limit": 60,
  "offset": 0,
  "articles": [
+  {
+   "id": 12680,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Bitmine hentikan pembelian Ethereum, fokus pada buyback dan staking yield",
+   "x": "Perusahaan treasury Bitmine menghentikan pembelian Ethereum setelah mencapai batas pasokan 5%. Perusahaan kini beralih ke program pembelian kembali saham dan imbal hasil staking.",
+   "w": "Decrypt",
+   "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/08/tom-lee-decrypt-style-gID_7.jpg",
+   "a": "27 menit lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-29T16:34:37"
+  },
   {
    "id": 12550,
    "k": "defi",
@@ -40,7 +54,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/daniel-bernard-RbaGeW_LbGs-unsplash-scaled-e1798530711345.jpg",
-   "a": "47 menit lalu",
+   "a": "8 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T08:12:31"
@@ -54,7 +68,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg",
-   "a": "8 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T00:20:45"
@@ -68,7 +82,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/cardano-7-percent-proposal.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-27T14:04:42"
@@ -82,10 +96,38 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png",
-   "a": "12 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T20:56:12"
+  },
+  {
+   "id": 12694,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Pasar pinjaman kripto senilai $53 miliar ciptakan cara baru pendanaan proyek",
+   "x": "Pasar pinjaman aset kripto senilai $53 miliar menawarkan solusi pendanaan inovatif bagi proyek-proyek blockchain. Layanan ini memungkinkan pengumpulan bunga tunai dan imbal hasil staking.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/crypto-lendings-53-billion-market-is-creating-new-ways-for-projects-to-finance-development",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-token-backed-lending.webp",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-29T12:50:46"
+  },
+  {
+   "id": 12679,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Lido Rencanakan Pemungutan Suara Tata Kelola Januari untuk Transisi Staking Pasca-Kuantum",
+   "x": "Lido mengusulkan migrasi yang mengharuskan operator node mendaftarkan kunci tahan kuantum. Kegagalan mematuhi dapat menyebabkan kehilangan imbal hasil staking.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0E6Y5N8PN4VBTQF2CDPZ8C/hi-without-quantum-security-our-blockchain-future-is-uncertain2.jpg",
+   "a": "7 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-29T09:42:18"
   }
  ]
 }
