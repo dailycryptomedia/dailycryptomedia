@@ -1,8 +1,22 @@
 {
- "total": 39,
+ "total": 43,
  "limit": 60,
  "offset": 0,
  "articles": [
+  {
+   "id": 12665,
+   "k": "bitcoin",
+   "cat": "Bitcoin",
+   "t": "Strategi tingkatkan Bitcoin bersih per saham 77 sats tanpa beli BTC",
+   "x": "Sebuah strategi investasi diklaim mampu menambah kepemilikan Bitcoin bersih per saham tanpa perlu membeli aset digital tersebut. Hal ini menunjukkan adanya metode alternatif untuk meningkatkan eksposur terhadap Bitcoin.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/strategy-boosts-net-bitcoin-per-share-by-77-sats-without-buying-any-btc",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/01-strategy-vault-net-bps.webp",
+   "a": "9 menit lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-29T08:50:15"
+  },
   {
    "id": 12632,
    "k": "bitcoin",
@@ -12,24 +26,10 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Trump-decrypt-style-02-gID_7.png",
-   "a": "7 jam lalu",
+   "a": "15 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T17:50:47"
-  },
-  {
-   "id": 12623,
-   "k": "bitcoin",
-   "cat": "Bitcoin",
-   "t": "Mengapa IRS dapat menghitung keuntungan Bitcoin futures sebelum Anda menutup posisi",
-   "x": "Otoritas pajak AS (IRS) memiliki pandangan unik mengenai pengakuan keuntungan dari kontrak berjangka Bitcoin. Peraturan ini dapat memengaruhi kewajiban pajak investor kripto di Indonesia yang menggunakan produk derivatif.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-futures-tax-mark.webp",
-   "a": "8 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-28T17:40:36"
   },
   {
    "id": 12597,
@@ -40,24 +40,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/trump-sebut-amerika-musuh-berbahaya",
    "img": "https://assets.beincrypto.com/img/EaLByvsYq6jUo5T71ijYJ0jZg2o=/smart/07501917facb4af18ff6b3be88696281",
-   "a": "20 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-28T05:27:19"
   },
   {
-   "id": 12601,
+   "id": 12658,
    "k": "bitcoin",
    "cat": "Bitcoin",
-   "t": "Bitcoin bertahan dekat $48,5 ribu saat serangan AS ke Kuba membebani saham",
-   "x": "Ketidakpastian geopolitik global membebani pasar keuangan, termasuk aset kripto. Investor mengamati pergerakan dolar AS dan potensi likuidasi posisi spekulatif.",
+   "t": "ETF Bitcoin lanjutkan pemulihan pasca-Natal dengan aliran dana masuk $449 juta dalam 3 hari",
+   "x": "Aliran dana masuk ke ETF Bitcoin spot terus menunjukkan tren positif, mengindikasikan minat investor institusi yang kembali tumbuh. Pemulihan ini terjadi setelah periode penarikan dana sebelumnya.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp",
-   "a": "8 jam lalu",
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0AQE1Q3M3CHEP2VRQQW2RC/canada-skating-hokey-ice-winter-playing-bitcoin.jpg",
+   "a": "30 menit lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-28T16:43:29"
+   "published_at": "2026-12-29T08:29:09"
   },
   {
    "id": 12599,
@@ -68,10 +68,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/mt-gox-mark.png",
-   "a": "18 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T07:01:42"
+  },
+  {
+   "id": 12623,
+   "k": "bitcoin",
+   "cat": "Bitcoin",
+   "t": "Mengapa IRS dapat menghitung keuntungan Bitcoin futures sebelum Anda menutup posisi",
+   "x": "Otoritas pajak AS (IRS) memiliki pandangan unik mengenai pengakuan keuntungan dari kontrak berjangka Bitcoin. Peraturan ini dapat memengaruhi kewajiban pajak investor kripto di Indonesia yang menggunakan produk derivatif.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-futures-tax-mark.webp",
+   "a": "15 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-28T17:40:36"
   },
   {
    "id": 12633,
@@ -82,24 +96,10 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2026/10/mt-gox-bitcoin-decrypt-style-gID_7.jpg",
-   "a": "8 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T16:58:01"
-  },
-  {
-   "id": 12541,
-   "k": "bitcoin",
-   "cat": "Bitcoin",
-   "t": "Bitcoin mendekati $50.000, pemegang jangka panjang rugi bersih $212 juta",
-   "x": "Meskipun harga Bitcoin naik, investor lama mencatat kerugian signifikan. Hal ini menunjukkan adanya pergeseran kepemilikan aset digital yang perlu dicermati.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-wallet-underwater.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-26T13:06:15"
   },
   {
    "id": 12598,
@@ -110,24 +110,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/penemuan-pdf-whitepaper-satoshi-coinbase",
    "img": "https://assets.beincrypto.com/img/Uw3u6Ra2zi5ZsPw1N1vDuzGLNyU=/smart/a54e5db85b5b4ad1a65af88eca8bda96",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-28T04:06:01"
   },
   {
-   "id": 12560,
+   "id": 12601,
    "k": "bitcoin",
    "cat": "Bitcoin",
-   "t": "Barat membangun tembok. Bangun rencana B Anda terlebih dahulu",
-   "x": "Seorang individu menjual apartemennya dan memindahkan tabungan ke Bitcoin, namun menghadapi kesulitan dalam mencari tempat tinggal baru. Kisah ini menyoroti tantangan praktis dalam memindahkan aset digital ke kehidupan nyata.",
+   "t": "Bitcoin bertahan dekat $48,5 ribu saat serangan AS ke Kuba membebani saham",
+   "x": "Ketidakpastian geopolitik global membebani pasar keuangan, termasuk aset kripto. Investor mengamati pergerakan dolar AS dan potensi likuidasi posisi spekulatif.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg",
-   "a": "kemarin",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-27T14:00:00"
+   "published_at": "2026-12-28T16:43:29"
   },
   {
    "id": 12578,
@@ -144,6 +144,20 @@
    "published_at": "2026-12-27T18:59:19"
   },
   {
+   "id": 12541,
+   "k": "bitcoin",
+   "cat": "Bitcoin",
+   "t": "Bitcoin mendekati $50.000, pemegang jangka panjang rugi bersih $212 juta",
+   "x": "Meskipun harga Bitcoin naik, investor lama mencatat kerugian signifikan. Hal ini menunjukkan adanya pergeseran kepemilikan aset digital yang perlu dicermati.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-wallet-underwater.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-26T13:06:15"
+  },
+  {
    "id": 12634,
    "k": "bitcoin",
    "cat": "Bitcoin",
@@ -152,24 +166,10 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/09/michael-saylor-bitcoin-nashville-decrypt-style-gID_7.jpg",
-   "a": "9 jam lalu",
+   "a": "16 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T16:22:15"
-  },
-  {
-   "id": 12647,
-   "k": "bitcoin",
-   "cat": "Bitcoin",
-   "t": "Bitcoin menguat 6% saat alamat aktif capai level terendah sejak 2020",
-   "x": "Bitcoin mengalami kenaikan harga didorong oleh pembelian di pasar spot dan futures. Namun, jumlah alamat aktifnya tercatat paling rendah sejak 2020, menunjukkan potensi penurunan minat jangka panjang.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/01-bitcoin-switchboard.webp",
-   "a": "42 menit lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-29T01:00:01"
   },
   {
    "id": 12540,
@@ -186,18 +186,18 @@
    "published_at": "2026-12-26T09:23:01"
   },
   {
-   "id": 12602,
+   "id": 12560,
    "k": "bitcoin",
    "cat": "Bitcoin",
-   "t": "Strategi hentikan pembelian Bitcoin, beli kembali saham STRC senilai $243 juta",
-   "x": "Perusahaan Michael Saylor mengalihkan fokus dari penambahan cadangan Bitcoin. Dana hasil penjualan saham kini digunakan untuk pembelian kembali saham perusahaan dan memperkuat posisi kas.",
+   "t": "Barat membangun tembok. Bangun rencana B Anda terlebih dahulu",
+   "x": "Seorang individu menjual apartemennya dan memindahkan tabungan ke Bitcoin, namun menghadapi kesulitan dalam mencari tempat tinggal baru. Kisah ini menyoroti tantangan praktis dalam memindahkan aset digital ke kehidupan nyata.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20FPT8H132TZGKAJWQX1YBC/hi-michael-saylors-bitcoin-obsession-how-it-all-started-1.jpg",
-   "a": "11 jam lalu",
+   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-28T14:17:03"
+   "published_at": "2026-12-27T14:00:00"
   },
   {
    "id": 12620,
@@ -208,24 +208,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321733343.jpg",
-   "a": "9 jam lalu",
+   "a": "17 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T15:58:28"
   },
   {
-   "id": 12579,
+   "id": 12647,
    "k": "bitcoin",
    "cat": "Bitcoin",
-   "t": "Sembilan altcoin utama reli pekan Natal, Bitcoin kalahkan tujuh di antaranya",
-   "x": "Sembilan dari sepuluh altcoin utama mengalami kenaikan nilai dolar selama pekan Natal. Kinerja tujuh di antaranya bahkan melampaui Bitcoin dalam periode dua minggu yang berakhir 25 Desember.",
+   "t": "Bitcoin menguat 6% saat alamat aktif capai level terendah sejak 2020",
+   "x": "Bitcoin mengalami kenaikan harga didorong oleh pembelian di pasar spot dan futures. Namun, jumlah alamat aktifnya tercatat paling rendah sejak 2020, menunjukkan potensi penurunan minat jangka panjang.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-monero-christmas-sleds.webp",
-   "a": "kemarin",
+   "url": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/01-bitcoin-switchboard.webp",
+   "a": "7 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-27T20:04:16"
+   "published_at": "2026-12-29T01:00:01"
   },
   {
    "id": 12617,
@@ -236,24 +236,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/bitcoin-miner-gandrungi-reli-starknet",
    "img": "https://assets.beincrypto.com/img/aXSnLIigVZxUau3tW29IZJkdGeA=/smart/4613e287f82c4d2c9a1cd89a29f5f309",
-   "a": "15 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-28T10:14:15"
   },
   {
-   "id": 12595,
+   "id": 12602,
    "k": "bitcoin",
    "cat": "Bitcoin",
-   "t": "Peretasan Coinbase saat Natal, reli Bitcoin: Hodler's Digest",
-   "x": "Perusahaan aset kripto seperti Coinbase mengalami peretasan selama libur Natal, menyoroti risiko keamanan di industri ini. Sementara itu, Bitcoin sempat menyentuh $50.000 dan pengembang Ethereum membahas ancaman komputasi kuantum.",
+   "t": "Strategi hentikan pembelian Bitcoin, beli kembali saham STRC senilai $243 juta",
+   "x": "Perusahaan Michael Saylor mengalihkan fokus dari penambahan cadangan Bitcoin. Dana hasil penjualan saham kini digunakan untuk pembelian kembali saham perusahaan dan memperkuat posisi kas.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png",
-   "a": "kemarin",
+   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20FPT8H132TZGKAJWQX1YBC/hi-michael-saylors-bitcoin-obsession-how-it-all-started-1.jpg",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-28T01:41:23"
+   "published_at": "2026-12-28T14:17:03"
   },
   {
    "id": 12589,
@@ -270,18 +270,18 @@
    "published_at": "2026-12-27T21:20:35"
   },
   {
-   "id": 12648,
+   "id": 12579,
    "k": "bitcoin",
    "cat": "Bitcoin",
-   "t": "Pemegang Bitcoin bisa bayar dua kali untuk selesaikan masalah yang tak pernah dihadapi",
-   "x": "Biaya transaksi Bitcoin berpotensi meningkat dua kali lipat untuk menyelesaikan masalah yang jarang terjadi. Hal ini menimbulkan pertanyaan efisiensi biaya bagi pengguna.",
+   "t": "Sembilan altcoin utama reli pekan Natal, Bitcoin kalahkan tujuh di antaranya",
+   "x": "Sembilan dari sepuluh altcoin utama mengalami kenaikan nilai dolar selama pekan Natal. Kinerja tujuh di antaranya bahkan melampaui Bitcoin dalam periode dua minggu yang berakhir 25 Desember.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-payment-consolidation.webp",
-   "a": "1 jam lalu",
+   "url": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-monero-christmas-sleds.webp",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-29T00:30:31"
+   "published_at": "2026-12-27T20:04:16"
   },
   {
    "id": 12565,
@@ -298,6 +298,62 @@
    "published_at": "2026-12-27T11:09:17"
   },
   {
+   "id": 12595,
+   "k": "bitcoin",
+   "cat": "Bitcoin",
+   "t": "Peretasan Coinbase saat Natal, reli Bitcoin: Hodler's Digest",
+   "x": "Perusahaan aset kripto seperti Coinbase mengalami peretasan selama libur Natal, menyoroti risiko keamanan di industri ini. Sementara itu, Bitcoin sempat menyentuh $50.000 dan pengembang Ethereum membahas ancaman komputasi kuantum.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png",
+   "a": "kemarin",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-28T01:41:23"
+  },
+  {
+   "id": 12664,
+   "k": "bitcoin",
+   "cat": "Bitcoin",
+   "t": "Putin tandatangani UU ancaman hukuman lima tahun penjara untuk penambangan kripto ilegal",
+   "x": "Rusia memberlakukan hukuman penjara hingga lima tahun bagi pelaku penambangan aset kripto ilegal. Regulasi ini bertujuan untuk mengendalikan aktivitas penambangan yang tidak terdaftar dan berpotensi merugikan.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1368575092-scaled.jpg",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-29T04:36:52"
+  },
+  {
+   "id": 12648,
+   "k": "bitcoin",
+   "cat": "Bitcoin",
+   "t": "Pemegang Bitcoin bisa bayar dua kali untuk selesaikan masalah yang tak pernah dihadapi",
+   "x": "Biaya transaksi Bitcoin berpotensi meningkat dua kali lipat untuk menyelesaikan masalah yang jarang terjadi. Hal ini menimbulkan pertanyaan efisiensi biaya bagi pengguna.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-payment-consolidation.webp",
+   "a": "8 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-29T00:30:31"
+  },
+  {
+   "id": 12618,
+   "k": "bitcoin",
+   "cat": "Bitcoin",
+   "t": "Apakah Mt. Gox Akan Dump Bitcoin-nya? Ke Mana 34.358 BTC Tersebut Pergi",
+   "x": "Selama dua tahun, kekayaan Bitcoin (BTC) diam tak bergerak di wallet exchange yang sudah mati. Pada Senin pagi, dana itu berpindah. Dalam hitungan jam, Mt. Gox memindahkan 34.358 BTC, hampir semua sisa yang mereka…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/transfer-bitcoin-mt-gox-ke-wallet-baru",
+   "img": "https://assets.beincrypto.com/img/z1gA0pdQcLOWonXFxfmrF37cTcA=/smart/1263e37357fd4d11bb8321aff80ab4c0",
+   "a": "23 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-28T09:04:46"
+  },
+  {
    "id": 12594,
    "k": "bitcoin",
    "cat": "Bitcoin",
@@ -306,7 +362,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T03:28:24"
@@ -326,18 +382,18 @@
    "published_at": "2026-12-26T12:00:31"
   },
   {
-   "id": 12618,
+   "id": 12644,
    "k": "bitcoin",
    "cat": "Bitcoin",
-   "t": "Apakah Mt. Gox Akan Dump Bitcoin-nya? Ke Mana 34.358 BTC Tersebut Pergi",
-   "x": "Selama dua tahun, kekayaan Bitcoin (BTC) diam tak bergerak di wallet exchange yang sudah mati. Pada Senin pagi, dana itu berpindah. Dalam hitungan jam, Mt. Gox memindahkan 34.358 BTC, hampir semua sisa yang mereka…",
+   "t": "Peter Schiff Melihat Bencana Sedang Mengintai di MicroStrategy setelah Langkah Bitcoin Terbaru",
+   "x": "Peter Schiff memperingatkan bahwa buyback STRC MicroStrategy dapat menyebabkan pemegang saham MSTR kehilangan 37% Bitcoin per saham mereka.",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/transfer-bitcoin-mt-gox-ke-wallet-baru",
-   "img": "https://assets.beincrypto.com/img/z1gA0pdQcLOWonXFxfmrF37cTcA=/smart/1263e37357fd4d11bb8321aff80ab4c0",
-   "a": "16 jam lalu",
+   "url": "https://id.beincrypto.com/peter-schiff-microstrategy-strc-peringatan-bitcoin",
+   "img": "https://assets.beincrypto.com/img/Pcwy0yR_ME0iVinA-dmFkQu7jpg=/smart/c426996c5a2047b9932e545bc9d62cab",
+   "a": "13 jam lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-28T09:04:46"
+   "published_at": "2026-12-28T19:51:53"
   },
   {
    "id": 12609,
@@ -348,7 +404,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY1GBTG57Q5PJ0PV79Q7XZ8/coin-bitcoin-scream-price-960x640.webp",
-   "a": "15 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T10:36:35"
@@ -362,24 +418,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/zcash-etf-christmas-inflows.webp",
-   "a": "2 jam lalu",
+   "a": "9 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T23:00:15"
   },
   {
-   "id": 12644,
+   "id": 12615,
    "k": "bitcoin",
    "cat": "Bitcoin",
-   "t": "Peter Schiff Melihat Bencana Sedang Mengintai di MicroStrategy setelah Langkah Bitcoin Terbaru",
-   "x": "Peter Schiff memperingatkan bahwa buyback STRC MicroStrategy dapat menyebabkan pemegang saham MSTR kehilangan 37% Bitcoin per saham mereka.",
+   "t": "Bitcoin Turun Hampir 4% Saat Terakhir Amerika Selamatkan Yen, dan Level Itu Sudah Dekat",
+   "x": "Bitcoin turun hampir 4% ketika Amerika membantu menyelamatkan yen pada bulan Juli. Mata uang Jepang kini kembali mendekati level tersebut.",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/peter-schiff-microstrategy-strc-peringatan-bitcoin",
-   "img": "https://assets.beincrypto.com/img/Pcwy0yR_ME0iVinA-dmFkQu7jpg=/smart/c426996c5a2047b9932e545bc9d62cab",
-   "a": "5 jam lalu",
+   "url": "https://id.beincrypto.com/bitcoin-turun-america-menyelamatkan-yen",
+   "img": "https://assets.beincrypto.com/img/INDD-NeS3qzbut_ivMeB8NM49Nc=/smart/d2ff76f5d22e4d21bc136ecfb2dab83d",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-28T19:51:53"
+   "published_at": "2026-12-28T11:21:08"
   },
   {
    "id": 12611,
@@ -390,7 +446,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXSA20Z7EBYVCZHVSQMKE0D/hi-mining-malware.jpg",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T08:33:45"
@@ -408,20 +464,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-26T10:45:38"
-  },
-  {
-   "id": 12615,
-   "k": "bitcoin",
-   "cat": "Bitcoin",
-   "t": "Bitcoin Turun Hampir 4% Saat Terakhir Amerika Selamatkan Yen, dan Level Itu Sudah Dekat",
-   "x": "Bitcoin turun hampir 4% ketika Amerika membantu menyelamatkan yen pada bulan Juli. Mata uang Jepang kini kembali mendekati level tersebut.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/bitcoin-turun-america-menyelamatkan-yen",
-   "img": "https://assets.beincrypto.com/img/INDD-NeS3qzbut_ivMeB8NM49Nc=/smart/d2ff76f5d22e4d21bc136ecfb2dab83d",
-   "a": "14 jam lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-28T11:21:08"
   },
   {
    "id": 12581,
@@ -488,7 +530,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/how-losses-on-less-than-half-of-bitcoin-can-erase-gains-across-the-rest",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-losses-outweigh-gains.webp",
-   "a": "5 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T20:30:22"
@@ -516,7 +558,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/strategy-strc-buyback-switch.webp",
-   "a": "5 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T20:04:22"
@@ -530,10 +572,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/bitcoins-53-billion-mystery-deepens-as-hidden-whitepaper-fingerprints-reveal-no-trace-of-satoshi-nakamoto",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-whitepaper-pdf-trail.webp",
-   "a": "13 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T12:20:02"
+  },
+  {
+   "id": 12669,
+   "k": "bitcoin",
+   "cat": "Bitcoin",
+   "t": "Pemegang Bitcoin bisa picu dua kolom pelaporan pajak UE tanpa jual satu satoshi pun",
+   "x": "Aturan pajak Uni Eropa memungkinkan pemegang Bitcoin menghadapi pelaporan ganda meskipun tidak melakukan penjualan aset. Hal ini menunjukkan kompleksitas regulasi pajak aset kripto di berbagai yurisdiksi.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/eu-bitcoin-tax-reporting.webp",
+   "a": "5 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-29T03:10:43"
   },
   {
    "id": 12654,
@@ -544,7 +600,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-s21-power-line.webp",
-   "a": "6 jam lalu",
+   "a": "13 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T19:00:49"
