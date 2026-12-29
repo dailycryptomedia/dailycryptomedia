@@ -1,5 +1,5 @@
 {
- "total": 4,
+ "total": 5,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,24 +26,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/debank-hack-hi-bug-wallet-dikembalikan",
    "img": "https://assets.beincrypto.com/img/Naesq9BuyHO4gNhF7GVyi3LgiFQ=/smart/fb2988199b3b4539b2969f45001172d6",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-27T20:30:00"
   },
   {
-   "id": 12530,
+   "id": 12637,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Coinbase rugi $85 juta pada Hari Natal akibat eksploitasi, pencurian kripto dekati $9 miliar di 2026",
-   "x": "Bursa kripto Coinbase mengalami kerugian besar akibat peretasan pada Hari Natal, meskipun dana nasabah diklaim aman. Kejadian ini menambah daftar panjang insiden keamanan yang merugikan industri aset digital hingga miliaran dolar sepanjang tahun 2026.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-christmas-ornament.webp",
-   "a": "2 hari lalu",
+   "t": "Proposal Aave percepat pelunasan leveraged ETH senilai $477 juta",
+   "x": "Aave mengusulkan percepatan pelunasan pinjaman ETH berleverage senilai $477 juta. Sebagian besar pinjaman tersebut menggunakan token yang menjadi pusat eksploitasi sebelumnya.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-25T19:00:16"
+   "published_at": "2026-12-29T00:20:45"
   },
   {
    "id": 12567,
@@ -58,6 +58,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-27T14:04:42"
+  },
+  {
+   "id": 12639,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Aave setujui hingga $63 juta untuk selesaikan utang eksploitasi Kelp",
+   "x": "Aave menyetujui dana hingga $63 juta untuk menyelesaikan utang akibat eksploitasi Kelp di Ethereum. Keputusan ini dapat mempengaruhi cadangan kas Aave dan pendanaan masa depan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-28T20:56:12"
   }
  ]
 }
