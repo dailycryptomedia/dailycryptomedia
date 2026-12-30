@@ -1,5 +1,5 @@
 {
- "total": 13,
+ "total": 14,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,7 +26,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png",
-   "a": "14 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T20:08:10"
@@ -54,24 +54,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0XRG3KEWKM0VR10ZGAHT4H/hi-how-the-eus-crypto-tax-rules-are-expected-to-work-for-users-and-platforms.jpeg",
-   "a": "2 jam lalu",
+   "a": "10 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T08:09:35"
   },
   {
-   "id": 12724,
+   "id": 12761,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Hakim Massachusetts tolak upaya Kalshi gugurkan gugatan taruhan olahraga",
-   "x": "Seorang hakim menolak mosi Kalshi untuk membatalkan gugatan negara bagian yang menuduh platform tersebut secara ilegal menawarkan taruhan olahraga. Keputusan ini melanjutkan proses hukum terhadap Kalshi terkait penawaran produknya.",
+   "t": "Regulator New York samakan aturan stablecoin dengan GENIUS Act",
+   "x": "Regulator keuangan utama New York menyelaraskan regulasi stablecoin dengan GENIUS Act yang berlaku tahun lalu. Langkah ini penting untuk menciptakan kepastian hukum bagi penerbit stablecoin di wilayah tersebut.",
    "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2302253506-594x594-1.jpg",
-   "a": "9 jam lalu",
+   "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1333624652-594x594-1.jpg",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-30T01:07:39"
+   "published_at": "2026-12-30T17:22:18"
   },
   {
    "id": 12686,
@@ -82,7 +82,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/nasdaq-jual-saham-gemini-winklevoss-twins",
    "img": "https://assets.beincrypto.com/img/vnJyRMl7-xgIhJ37RoE95GGjxnU=/smart/21f764b34810465d8d72f136105dd54c",
-   "a": "20 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-29T14:12:18"
@@ -110,7 +110,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/how-a-bitcoin-etf-dividend-could-delay-part-of-your-tax-deduction-without-you-placing-an-order",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-wash-sale.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T14:40:10"
@@ -124,10 +124,24 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg",
-   "a": "13 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T21:25:13"
+  },
+  {
+   "id": 12724,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Hakim Massachusetts tolak upaya Kalshi gugurkan gugatan taruhan olahraga",
+   "x": "Seorang hakim menolak mosi Kalshi untuk membatalkan gugatan negara bagian yang menuduh platform tersebut secara ilegal menawarkan taruhan olahraga. Keputusan ini melanjutkan proses hukum terhadap Kalshi terkait penawaran produknya.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2302253506-594x594-1.jpg",
+   "a": "17 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-30T01:07:39"
   },
   {
    "id": 12575,
@@ -138,7 +152,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/binance-okx-laporan-pajak-kripto-carf-2027",
    "img": "https://assets.beincrypto.com/img/brrSqKLc99gtnQmUmTC_crku_bo=/smart/4295cfd795d047ee81cbcdfe8e68f8ee",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-27T17:24:15"
@@ -152,7 +166,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/08/us-capitol-decrypt-style-02-gID_7.jpg",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T12:01:46"
@@ -166,7 +180,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY2GCERNXRVFSCSED3Q245G/hi-how-you-could-save-money-when-reporting-crypto-taxes.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T11:56:31"
