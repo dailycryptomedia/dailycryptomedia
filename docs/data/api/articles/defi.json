@@ -1,5 +1,5 @@
 {
- "total": 12,
+ "total": 14,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/08/tom-lee-decrypt-style-gID_7.jpg",
-   "a": "10 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T16:34:37"
@@ -54,7 +54,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png",
-   "a": "5 jam lalu",
+   "a": "13 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T21:59:45"
@@ -68,7 +68,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/daniel-bernard-RbaGeW_LbGs-unsplash-scaled-e1798530711345.jpg",
-   "a": "18 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T08:12:31"
@@ -82,7 +82,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
-   "a": "5 jam lalu",
+   "a": "13 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T21:36:03"
@@ -96,10 +96,38 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/boost-safeguard-staircase.webp",
-   "a": "3 jam lalu",
+   "a": "10 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T00:10:12"
+  },
+  {
+   "id": 12730,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Bittensor hentikan produksi blok karena dugaan eksploitasi kripto",
+   "x": "Produksi blok Bittensor terhenti akibat dugaan eksploitasi yang mengakibatkan hilangnya aset senilai jutaan dolar. Peristiwa ini menyebabkan token TAO mengalami penurunan nilai yang signifikan.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg",
+   "a": "1 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-30T10:01:06"
+  },
+  {
+   "id": 12694,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Pasar pinjaman kripto senilai $53 miliar ciptakan cara baru pendanaan proyek",
+   "x": "Pasar pinjaman aset kripto senilai $53 miliar menawarkan solusi pendanaan inovatif bagi proyek-proyek blockchain. Layanan ini memungkinkan pengumpulan bunga tunai dan imbal hasil staking.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/crypto-lendings-53-billion-market-is-creating-new-ways-for-projects-to-finance-development",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-token-backed-lending.webp",
+   "a": "22 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-29T12:50:46"
   },
   {
    "id": 12637,
@@ -116,20 +144,6 @@
    "published_at": "2026-12-29T00:20:45"
   },
   {
-   "id": 12694,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Pasar pinjaman kripto senilai $53 miliar ciptakan cara baru pendanaan proyek",
-   "x": "Pasar pinjaman aset kripto senilai $53 miliar menawarkan solusi pendanaan inovatif bagi proyek-proyek blockchain. Layanan ini memungkinkan pengumpulan bunga tunai dan imbal hasil staking.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/crypto-lendings-53-billion-market-is-creating-new-ways-for-projects-to-finance-development",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-token-backed-lending.webp",
-   "a": "14 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-29T12:50:46"
-  },
-  {
    "id": 12721,
    "k": "defi",
    "cat": "DeFi",
@@ -138,7 +152,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
-   "a": "4 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T23:02:40"
@@ -158,6 +172,20 @@
    "published_at": "2026-12-28T20:56:12"
   },
   {
+   "id": 12733,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Coinbase konfirmasi rugi $87,5 juta akibat eksploitasi Hari Natal",
+   "x": "Coinbase melaporkan kerugian sebesar $87,5 juta akibat eksploitasi pada Hari Natal. Bursa kripto ini telah menerapkan pengamanan otomatis untuk mencegah insiden serupa pada pemrosesan Solana.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg",
+   "a": "7 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-30T03:58:16"
+  },
+  {
    "id": 12679,
    "k": "defi",
    "cat": "DeFi",
@@ -166,7 +194,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0E6Y5N8PN4VBTQF2CDPZ8C/hi-without-quantum-security-our-blockchain-future-is-uncertain2.jpg",
-   "a": "17 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T09:42:18"

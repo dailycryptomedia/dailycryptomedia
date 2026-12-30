@@ -1,5 +1,5 @@
 {
- "total": 7,
+ "total": 10,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,24 +12,38 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/xrp-escrow-burn-proposal-25-miliar-token",
    "img": "https://assets.beincrypto.com/img/moUr0xc2ss4TZSamdkdn1USitSk=/smart/ab62c610b01f48a3a6297f42b1aa7836",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-28T06:28:29"
   },
   {
-   "id": 12625,
+   "id": 12743,
    "k": "web3",
    "cat": "Web3",
-   "t": "Dompet Ethereum kosong masih bisa beri aplikasi lama akses ke deposit Dai Anda berikutnya",
-   "x": "Analisis keamanan menemukan celah pada aplikasi Ethereum yang memungkinkan akses ke dana pengguna meski dompet terlihat kosong. Hal ini menyoroti pentingnya meninjau izin aplikasi secara berkala.",
+   "t": "Validator Ethereum bisa tetap online meski kehilangan imbalan blok mulai 7 Jan",
+   "x": "Node Ethereum yang tidak diperbarui berisiko kehilangan imbalan blok jika proposalnya ditolak validator lain. Perubahan ini penting bagi validator untuk memastikan perangkat lunak mereka mutakhir demi menjaga partisipasi dalam jaringan.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-dai-app-permissions.webp",
-   "a": "kemarin",
+   "url": "https://cryptoslate.com/ethereum-validators-can-stay-online-and-still-miss-a-block-reward-starting-jan-7",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-missed-block.webp",
+   "a": "1 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-28T15:40:34"
+   "published_at": "2026-12-30T09:31:59"
+  },
+  {
+   "id": 12741,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Kerugian peretasan kripto capai rekor $9 miliar pada 2026",
+   "x": "Kerugian akibat peretasan aset digital mencapai rekor $9 miliar, meningkat tiga kali lipat dari tahun sebelumnya. Kegagalan manajemen kunci dan infrastruktur menjadi penyebab utama, bukan hanya bug smart contract.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/wesley-tingey-iR-Han1OJ7c-unsplash-scaled-e1796987113636.jpg",
+   "a": "2 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-30T09:01:02"
   },
   {
    "id": 12638,
@@ -54,24 +68,24 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/tron-tambah-200000-akun-ada-perangkapnya",
    "img": "https://assets.beincrypto.com/img/Rd5juhArUlEr_-Vrm6LDMVW46UQ=/smart/d56eb60dd5d84803aa2e243057889053",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-29T06:00:00"
   },
   {
-   "id": 12591,
+   "id": 12625,
    "k": "web3",
    "cat": "Web3",
-   "t": "NFT Anda berisiko meski wallet sudah terputus dari Pala",
-   "x": "Pengguna lama marketplace Pala yang sudah mencabut koneksi wallet masih berpotensi menghadapi risiko keamanan. Izin aktif di blockchain dapat disalahgunakan oleh pihak tak bertanggung jawab.",
+   "t": "Dompet Ethereum kosong masih bisa beri aplikasi lama akses ke deposit Dai Anda berikutnya",
+   "x": "Analisis keamanan menemukan celah pada aplikasi Ethereum yang memungkinkan akses ke dana pengguna meski dompet terlihat kosong. Hal ini menyoroti pentingnya meninjau izin aplikasi secara berkala.",
    "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/kaia-pala-nft-approvals.webp",
-   "a": "2 hari lalu",
+   "url": "https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-dai-app-permissions.webp",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-27T22:00:34"
+   "published_at": "2026-12-28T15:40:34"
   },
   {
    "id": 12605,
@@ -86,6 +100,34 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T12:16:09"
+  },
+  {
+   "id": 12737,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "Apakah Bittensor Diretas? Transfer On-Chain Menunjukkan Dump Token Senilai US$12 Juta",
+   "x": "Diduga, seorang hacker telah melakukan dump jutaan Dollar dalam bentuk token Bittensor (TAO), dan jaringan Bittensor telah berhenti memproduksi blok. Harga Bittensor turun saat aksi penjualan berlangsung, namun holder…",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/bittensor-exploit-12-juta-token-dump",
+   "img": "https://assets.beincrypto.com/img/tEJq1oExhffpRAMZKAWx8OXcz1c=/smart/d62bfa60d9cf4ec9aeb89ffdef249ee8",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-30T07:25:22"
+  },
+  {
+   "id": 12591,
+   "k": "web3",
+   "cat": "Web3",
+   "t": "NFT Anda berisiko meski wallet sudah terputus dari Pala",
+   "x": "Pengguna lama marketplace Pala yang sudah mencabut koneksi wallet masih berpotensi menghadapi risiko keamanan. Izin aktif di blockchain dapat disalahgunakan oleh pihak tak bertanggung jawab.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/kaia-pala-nft-approvals.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-27T22:00:34"
   },
   {
    "id": 12640,
