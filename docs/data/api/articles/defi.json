@@ -1,5 +1,5 @@
 {
- "total": 14,
+ "total": 15,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/08/tom-lee-decrypt-style-gID_7.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T16:34:37"
@@ -110,7 +110,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T17:01:02"
@@ -138,7 +138,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/aave-syrupusdc-reservoir.webp",
-   "a": "8 jam lalu",
+   "a": "14 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T07:10:27"
@@ -158,6 +158,20 @@
    "published_at": "2026-12-29T23:02:40"
   },
   {
+   "id": 12826,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Peneliti Ethereum minta protokol privasi tarik dana, ancam $500 juta",
+   "x": "Seorang peneliti Ethereum memperingatkan potensi kerugian dana besar pada protokol privasi yang menggunakan kurva eliptik BN254. Ancaman ini muncul meski belum ada bukti yang dapat diverifikasi secara publik.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
+   "a": "4 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-31T16:59:29"
+  },
+  {
    "id": 12639,
    "k": "defi",
    "cat": "DeFi",
@@ -166,7 +180,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png",
-   "a": "2 hari lalu",
+   "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-28T20:56:12"
