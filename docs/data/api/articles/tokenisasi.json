@@ -1,5 +1,5 @@
 {
- "total": 16,
+ "total": 14,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -32,20 +32,6 @@
    "published_at": "2026-12-29T22:09:54"
   },
   {
-   "id": 12590,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Transfer stablecoin capai $88,5 triliun dalam 11 bulan meski suplai menyusut?",
-   "x": "Volume transfer stablecoin melonjak drastis, menunjukkan pergerakan aset yang lebih sering. Fenomena ini menarik dicermati dampaknya terhadap adopsi aset kripto untuk pembayaran sehari-hari.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-swap-transfers.webp",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-27T23:00:18"
-  },
-  {
    "id": 12781,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -54,10 +40,24 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2297382972-scaled.jpg",
-   "a": "1 jam lalu",
+   "a": "8 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T22:31:02"
+  },
+  {
+   "id": 12627,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Ayah Justin Sun kurangi saham Tron Inc. senilai $223 juta",
+   "x": "Ayah Justin Sun mengurangi kepemilikan sahamnya di Tron Inc. senilai $223 juta. Langkah ini terjadi di tengah penurunan saham kas rival, yang dapat memengaruhi valuasi aset digital.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/justin-suns-father-trims-tron-inc-stake-by-223-million-as-rival-treasury-stocks-tumble",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tron-boardroom-control.webp",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-28T13:40:27"
   },
   {
    "id": 12636,
@@ -82,7 +82,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/prospek-harga-emas-januari-2027",
    "img": "https://assets.beincrypto.com/img/PGtYFpevs-9Ugn75gUHLY7OQuBg=/smart/7c401f43fd534657b37e3487bcdfe84a",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2026-12-30T01:28:06"
@@ -102,48 +102,6 @@
    "published_at": "2026-12-29T16:52:31"
   },
   {
-   "id": 12627,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Ayah Justin Sun kurangi saham Tron Inc. senilai $223 juta",
-   "x": "Ayah Justin Sun mengurangi kepemilikan sahamnya di Tron Inc. senilai $223 juta. Langkah ini terjadi di tengah penurunan saham kas rival, yang dapat memengaruhi valuasi aset digital.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/justin-suns-father-trims-tron-inc-stake-by-223-million-as-rival-treasury-stocks-tumble",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/tron-boardroom-control.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-28T13:40:27"
-  },
-  {
-   "id": 12738,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Apakah Reli US Dollar Akan Segera Berakhir? Petunjuk di Daftar Trade Terpadat Wall Street",
-   "x": "Dolar AS telah naik ke level tertinggi sejak Maret 2025, menutup tahun yang mengejutkan banyak investor. Saat ini, dolar menempati posisi teratas dalam daftar transaksi paling ramai versi Bank of America, posisi yang…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/indeks-dolar-as-2026-trade-ramai",
-   "img": "https://assets.beincrypto.com/img/_ZUGx6scsGWgnZnXNuhOV-y_YME=/smart/e3692924b5e9447f9a35d14e832d1de8",
-   "a": "17 jam lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-30T06:35:05"
-  },
-  {
-   "id": 12732,
-   "k": "tokenisasi",
-   "cat": "Tokenisasi",
-   "t": "Korea Selatan tolak upaya Naver Financial akuisisi operator Upbit",
-   "x": "Regulator Korea Selatan menghentikan rencana akuisisi operator bursa kripto Upbit oleh Naver Financial. Kekhawatiran akan potensi pembatasan persaingan di pasar aset digital dan pembayaran menjadi alasan utama penolakan tersebut.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB2XCPCS0JR0WSYTRG1AGMF8/hi-what-crypto-industry-should-expect-from-regulators-in-2022-experts-answer-part-3.jpg",
-   "a": "16 jam lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-30T07:44:17"
-  },
-  {
    "id": 12630,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
@@ -158,18 +116,32 @@
    "published_at": "2026-12-28T09:40:44"
   },
   {
-   "id": 12587,
+   "id": 12738,
    "k": "tokenisasi",
    "cat": "Tokenisasi",
-   "t": "5 Peristiwa yang Bisa Menggerakkan Bitcoin, Emas, dan Saham di Pekan Terakhir 2026",
-   "x": "Risalah The Fed, data minyak dan ketenagakerjaan bisa menggerakkan Bitcoin, emas, dan saham saat perdagangan tipis liburan menutup 2026.",
+   "t": "Apakah Reli US Dollar Akan Segera Berakhir? Petunjuk di Daftar Trade Terpadat Wall Street",
+   "x": "Dolar AS telah naik ke level tertinggi sejak Maret 2025, menutup tahun yang mengejutkan banyak investor. Saat ini, dolar menempati posisi teratas dalam daftar transaksi paling ramai versi Bank of America, posisi yang…",
    "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/bitcoin-emas-saham-peristiwa-pekan-terakhir",
-   "img": "https://assets.beincrypto.com/img/OrB3pq9sEFAhr-MJ7_ic1XUqrig=/smart/083d6ce71f7847acb89f121c7d82cb2a",
-   "a": "3 hari lalu",
+   "url": "https://id.beincrypto.com/indeks-dolar-as-2026-trade-ramai",
+   "img": "https://assets.beincrypto.com/img/_ZUGx6scsGWgnZnXNuhOV-y_YME=/smart/e3692924b5e9447f9a35d14e832d1de8",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
-   "published_at": "2026-12-27T21:00:00"
+   "published_at": "2026-12-30T06:35:05"
+  },
+  {
+   "id": 12732,
+   "k": "tokenisasi",
+   "cat": "Tokenisasi",
+   "t": "Korea Selatan tolak upaya Naver Financial akuisisi operator Upbit",
+   "x": "Regulator Korea Selatan menghentikan rencana akuisisi operator bursa kripto Upbit oleh Naver Financial. Kekhawatiran akan potensi pembatasan persaingan di pasar aset digital dan pembayaran menjadi alasan utama penolakan tersebut.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB2XCPCS0JR0WSYTRG1AGMF8/hi-what-crypto-industry-should-expect-from-regulators-in-2022-experts-answer-part-3.jpg",
+   "a": "23 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-30T07:44:17"
   },
   {
    "id": 12606,
@@ -194,7 +166,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream.jpg",
-   "a": "13 jam lalu",
+   "a": "20 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T11:00:00"
@@ -208,7 +180,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB42T3PJ9BH36EEQKZFSBAQ5/hi-how-to-buy-usd-coin-usdc-in-united-states-2.png",
-   "a": "4 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T19:38:27"
