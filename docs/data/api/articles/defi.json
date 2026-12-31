@@ -1,5 +1,5 @@
 {
- "total": 13,
+ "total": 14,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -40,7 +40,7 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/daniel-bernard-RbaGeW_LbGs-unsplash-scaled-e1798530711345.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T08:12:31"
@@ -82,7 +82,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg",
-   "a": "20 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T10:01:06"
@@ -96,7 +96,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/crypto-lendings-53-billion-market-is-creating-new-ways-for-projects-to-finance-development",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-token-backed-lending.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T12:50:46"
@@ -110,7 +110,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png",
-   "a": "13 jam lalu",
+   "a": "22 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T17:01:02"
@@ -128,6 +128,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T00:20:45"
+  },
+  {
+   "id": 12822,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Aave perluas pasar pinjaman dengan 20 pemasok terbesar punya utang",
+   "x": "Aave memperluas pasar pinjaman di mana 20 pemasok terbesarnya ternyata memiliki utang. Hal ini menimbulkan pertanyaan tentang manajemen risiko dalam platform DeFi tersebut.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/aave-syrupusdc-reservoir.webp",
+   "a": "8 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-31T07:10:27"
   },
   {
    "id": 12721,
@@ -180,7 +194,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0E6Y5N8PN4VBTQF2CDPZ8C/hi-without-quantum-security-our-blockchain-future-is-uncertain2.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T09:42:18"
