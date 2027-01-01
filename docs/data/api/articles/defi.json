@@ -1,5 +1,5 @@
 {
- "total": 15,
+ "total": 13,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,7 +26,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T21:59:45"
@@ -54,7 +54,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/boost-safeguard-staircase.webp",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T00:10:12"
@@ -68,7 +68,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T21:36:03"
@@ -116,18 +116,18 @@
    "published_at": "2026-12-30T17:01:02"
   },
   {
-   "id": 12637,
+   "id": 12721,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Proposal Aave percepat pelunasan leveraged ETH senilai $477 juta",
-   "x": "Aave mengusulkan percepatan pelunasan pinjaman ETH berleverage senilai $477 juta. Sebagian besar pinjaman tersebut menggunakan token yang menjadi pusat eksploitasi sebelumnya.",
+   "t": "21Shares akan tutup 9 ETF kripto AS pada Januari",
+   "x": "Manajer aset 21Shares akan menutup sembilan ETF aset digital di Amerika Serikat, termasuk ETF staking Ethereum, Solana, dan Dogecoin. Keputusan ini merupakan bagian dari tinjauan rutin produk dan menandakan konsolidasi di pasar ETF kripto AS.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg",
+   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-29T00:20:45"
+   "published_at": "2026-12-29T23:02:40"
   },
   {
    "id": 12822,
@@ -138,24 +138,10 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/aave-syrupusdc-reservoir.webp",
-   "a": "14 jam lalu",
+   "a": "18 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T07:10:27"
-  },
-  {
-   "id": 12721,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "21Shares akan tutup 9 ETF kripto AS pada Januari",
-   "x": "Manajer aset 21Shares akan menutup sembilan ETF aset digital di Amerika Serikat, termasuk ETF staking Ethereum, Solana, dan Dogecoin. Keputusan ini merupakan bagian dari tinjauan rutin produk dan menandakan konsolidasi di pasar ETF kripto AS.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-29T23:02:40"
   },
   {
    "id": 12826,
@@ -166,24 +152,10 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
-   "a": "4 jam lalu",
+   "a": "9 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T16:59:29"
-  },
-  {
-   "id": 12639,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Aave setujui hingga $63 juta untuk selesaikan utang eksploitasi Kelp",
-   "x": "Aave menyetujui dana hingga $63 juta untuk menyelesaikan utang akibat eksploitasi Kelp di Ethereum. Keputusan ini dapat mempengaruhi cadangan kas Aave dan pendanaan masa depan.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-28T20:56:12"
   },
   {
    "id": 12733,

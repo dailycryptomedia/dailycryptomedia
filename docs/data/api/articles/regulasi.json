@@ -1,5 +1,5 @@
 {
- "total": 14,
+ "total": 13,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -26,7 +26,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-bitcoin-carbon-copy.webp",
-   "a": "38 menit lalu",
+   "a": "5 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T20:50:03"
@@ -54,7 +54,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3HKT9R7TBFZATB2WWRT2AW/license-approved.jpg",
-   "a": "8 jam lalu",
+   "a": "13 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T12:30:00"
@@ -110,7 +110,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-02-gID_7.png",
-   "a": "7 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T14:01:02"
@@ -138,38 +138,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2302253506-594x594-1.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-30T01:07:39"
-  },
-  {
-   "id": 12656,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Tiongkok ambil langkah awal aturan AI, fokus pada keselamatan dan tanggung jawab",
-   "x": "Tiongkok merilis rancangan undang-undang AI yang mengatur keselamatan dari pengembangan hingga penerapan. Aturan ini berpotensi memengaruhi bagaimana pengembang bertanggung jawab atas model AI mereka setelah diunduh dan dimodifikasi pengguna global.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/ai-decrypt-style-15-gID_7.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-28T20:29:52"
-  },
-  {
-   "id": 12700,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Likuidator BitMart dan pendiri berselisih soal transfer kripto tak sah",
-   "x": "Penarikan dana nasabah BitMart ditangguhkan sejak Agustus, menimbulkan ketidakpastian aset yang tersisa menjelang sidang pengadilan Januari. Perselisihan ini menyoroti masalah likuiditas dan pengelolaan aset di bursa kripto yang menghadapi tantangan operasional.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-29T21:25:13"
+   "published_at": "2026-12-30T01:07:39"
   },
   {
    "id": 12681,
@@ -184,6 +156,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-29T12:01:46"
+  },
+  {
+   "id": 12700,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Likuidator BitMart dan pendiri berselisih soal transfer kripto tak sah",
+   "x": "Penarikan dana nasabah BitMart ditangguhkan sejak Agustus, menimbulkan ketidakpastian aset yang tersisa menjelang sidang pengadilan Januari. Perselisihan ini menyoroti masalah likuiditas dan pengelolaan aset di bursa kripto yang menghadapi tantangan operasional.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-29T21:25:13"
   },
   {
    "id": 12678,

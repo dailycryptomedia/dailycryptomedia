@@ -1,5 +1,5 @@
 {
- "total": 13,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,7 +12,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/597158-5bf30-ethereum-block-letterbox.webp",
-   "a": "6 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T14:45:42"
@@ -46,18 +46,18 @@
    "published_at": "2026-12-30T09:01:02"
   },
   {
-   "id": 12638,
+   "id": 12780,
    "k": "web3",
    "cat": "Web3",
-   "t": "Dompet Bitget bantah peretasan setelah temukan alat agen AI palsu",
-   "x": "Alat agen AI palsu yang menargetkan kunci pribadi pengguna beredar di hari Natal. Bitget Wallet membantah adanya peretasan, namun insiden ini menyoroti risiko keamanan baru.",
+   "t": "Peneliti Ethereum klaim AI bisa lemahkan keamanan dompet kripto",
+   "x": "Kemajuan AI diklaim dapat menyerang kurva eliptik yang digunakan dalam kriptografi. Namun, ancaman terhadap Bitcoin dan Ethereum saat ini masih minimal.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZ5JS0HKNFAFYF7ZADZPX2N/hi-can-ai-bots-verify-you.png",
-   "a": "3 hari lalu",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3VAPX3HA5BQFN72SC8YN9E/hi-what-is-brain-chip.png",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-28T21:14:45"
+   "published_at": "2026-12-30T19:09:45"
   },
   {
    "id": 12743,
@@ -96,24 +96,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2024/07/20240710_Cypherpunks_News_1.jpg",
-   "a": "6 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T14:54:45"
-  },
-  {
-   "id": 12780,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Peneliti Ethereum klaim AI bisa lemahkan keamanan dompet kripto",
-   "x": "Kemajuan AI diklaim dapat menyerang kurva eliptik yang digunakan dalam kriptografi. Namun, ancaman terhadap Bitcoin dan Ethereum saat ini masih minimal.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3VAPX3HA5BQFN72SC8YN9E/hi-what-is-brain-chip.png",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-30T19:09:45"
   },
   {
    "id": 12800,
@@ -124,7 +110,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/01-wallet-separate-keys.webp",
-   "a": "16 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T04:50:47"
@@ -152,24 +138,10 @@
    "w": "The Block",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
    "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2025/07/bittensor-tao-decentralized-ai.jpg",
-   "a": "6 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T14:37:52"
-  },
-  {
-   "id": 12640,
-   "k": "web3",
-   "cat": "Web3",
-   "t": "Ethereum L2 HPP akan tutup mainnet dan migrasi ke Base",
-   "x": "Proyek HPP di jaringan Layer 2 Ethereum akan menghentikan operasional mainnet pada Februari. Langkah ini sejalan dengan tren proyek kripto yang mengalihkan fokus dari infrastruktur jaringan ke pengembangan aplikasi.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-28T19:40:06"
   },
   {
    "id": 12769,
