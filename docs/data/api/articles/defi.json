@@ -1,21 +1,21 @@
 {
- "total": 12,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
   {
-   "id": 12680,
+   "id": 12709,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Bitmine hentikan pembelian Ethereum, fokus pada buyback dan staking yield",
-   "x": "Perusahaan treasury Bitmine menghentikan pembelian Ethereum setelah mencapai batas pasokan 5%. Perusahaan kini beralih ke program pembelian kembali saham dan imbal hasil staking.",
+   "t": "Peretas Coinbase siapkan 19 bulan, curi $87 juta",
+   "x": "Peretas melakukan 340 operasi uji coba dan menyasar 57 akun Coinbase sebelum mencuri dana. Analis melacak aktivitas tersebut selama 19 bulan.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/08/tom-lee-decrypt-style-gID_7.jpg",
+   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-29T16:34:37"
+   "published_at": "2026-12-29T21:36:03"
   },
   {
    "id": 12699,
@@ -46,46 +46,18 @@
    "published_at": "2026-12-30T00:10:12"
   },
   {
-   "id": 12709,
+   "id": 12866,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Peretas Coinbase siapkan 19 bulan, curi $87 juta",
-   "x": "Peretas melakukan 340 operasi uji coba dan menyasar 57 akun Coinbase sebelum mencuri dana. Analis melacak aktivitas tersebut selama 19 bulan.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
-   "a": "2 hari lalu",
+   "t": "Binance Wallet dan Relay Tidak Sepakat soal Langkah Pengguna setelah Peretasan US$10,9 Juta",
+   "x": "Binance Wallet dan Relay tidak sepakat mengenai pencabutan persetujuan setelah dugaan peretasan Relay sebesar $10,9 juta. Berikut ini adalah jejak yang terlihat.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/binance-wallet-relay-hack-revoke-approvals",
+   "img": "https://assets.beincrypto.com/img/OG6wLGmgTFfRIW9V7FmmRmiTlFk=/smart/232a9885335c44c8b20263ab8ac81b0e",
+   "a": "5 jam lalu",
    "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-29T21:36:03"
-  },
-  {
-   "id": 12730,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Bittensor hentikan produksi blok karena dugaan eksploitasi kripto",
-   "x": "Produksi blok Bittensor terhenti akibat dugaan eksploitasi yang mengakibatkan hilangnya aset senilai jutaan dolar. Peristiwa ini menyebabkan token TAO mengalami penurunan nilai yang signifikan.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg",
-   "a": "kemarin",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-30T10:01:06"
-  },
-  {
-   "id": 12694,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Pasar pinjaman kripto senilai $53 miliar ciptakan cara baru pendanaan proyek",
-   "x": "Pasar pinjaman aset kripto senilai $53 miliar menawarkan solusi pendanaan inovatif bagi proyek-proyek blockchain. Layanan ini memungkinkan pengumpulan bunga tunai dan imbal hasil staking.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/crypto-lendings-53-billion-market-is-creating-new-ways-for-projects-to-finance-development",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/crypto-token-backed-lending.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-29T12:50:46"
+   "translated": false,
+   "published_at": "2027-01-01T12:23:16"
   },
   {
    "id": 12772,
@@ -96,24 +68,24 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T17:01:02"
   },
   {
-   "id": 12721,
+   "id": 12730,
    "k": "defi",
    "cat": "DeFi",
-   "t": "21Shares akan tutup 9 ETF kripto AS pada Januari",
-   "x": "Manajer aset 21Shares akan menutup sembilan ETF aset digital di Amerika Serikat, termasuk ETF staking Ethereum, Solana, dan Dogecoin. Keputusan ini merupakan bagian dari tinjauan rutin produk dan menandakan konsolidasi di pasar ETF kripto AS.",
+   "t": "Bittensor hentikan produksi blok karena dugaan eksploitasi kripto",
+   "x": "Produksi blok Bittensor terhenti akibat dugaan eksploitasi yang mengakibatkan hilangnya aset senilai jutaan dolar. Peristiwa ini menyebabkan token TAO mengalami penurunan nilai yang signifikan.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
+   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-29T23:02:40"
+   "published_at": "2026-12-30T10:01:06"
   },
   {
    "id": 12822,
@@ -130,6 +102,20 @@
    "published_at": "2026-12-31T07:10:27"
   },
   {
+   "id": 12721,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "21Shares akan tutup 9 ETF kripto AS pada Januari",
+   "x": "Manajer aset 21Shares akan menutup sembilan ETF aset digital di Amerika Serikat, termasuk ETF staking Ethereum, Solana, dan Dogecoin. Keputusan ini merupakan bagian dari tinjauan rutin produk dan menandakan konsolidasi di pasar ETF kripto AS.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-29T23:02:40"
+  },
+  {
    "id": 12826,
    "k": "defi",
    "cat": "DeFi",
@@ -138,7 +124,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
-   "a": "16 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T16:59:29"
@@ -158,18 +144,18 @@
    "published_at": "2026-12-30T03:58:16"
   },
   {
-   "id": 12679,
+   "id": 12864,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Lido Rencanakan Pemungutan Suara Tata Kelola Januari untuk Transisi Staking Pasca-Kuantum",
-   "x": "Lido mengusulkan migrasi yang mengharuskan operator node mendaftarkan kunci tahan kuantum. Kegagalan mematuhi dapat menyebabkan kehilangan imbal hasil staking.",
+   "t": "Relay Hentikan Layanan Akibat Dugaan Eksploitasi Senilai $11 Juta",
+   "x": "Platform Relay menghentikan layanan karena dugaan eksploitasi senilai $11 juta di awal 2027. Perusahaan mengklaim dana pengguna aman dan sedang memperbaiki masalah tersebut.",
    "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0E6Y5N8PN4VBTQF2CDPZ8C/hi-without-quantum-security-our-blockchain-future-is-uncertain2.jpg",
-   "a": "2 hari lalu",
+   "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg",
+   "a": "6 jam lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-29T09:42:18"
+   "published_at": "2027-01-01T11:43:13"
   }
  ]
 }
