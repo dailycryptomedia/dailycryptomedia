@@ -1,22 +1,8 @@
 {
- "total": 13,
+ "total": 11,
  "limit": 60,
  "offset": 0,
  "articles": [
-  {
-   "id": 12660,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Undang-Undang Mining Kripto Rusia Mengancam 5 Tahun Penjara, namun Hanya Sedikit Miner yang Akan Mengalaminya",
-   "x": "Presiden Rusia Vladimir Putin telah menandatangani undang-undang yang menjadikan aktivitas mining aset kripto tanpa registrasi resmi sebagai tindak pidana. Hukuman penjara bisa sampai lima tahun pada kasus yang paling…",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/rusia-undang-undang-penambangan-kripto-5-tahun-penjara",
-   "img": "https://assets.beincrypto.com/img/iN2ifOnsjQxQfDkgzGZ6JGRC2Zg=/smart/dac978c0443b4a5eb1fea48ee33d421f",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-29T07:53:38"
-  },
   {
    "id": 12830,
    "k": "regulasi",
@@ -26,10 +12,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-bitcoin-carbon-copy.webp",
-   "a": "5 jam lalu",
+   "a": "12 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T20:50:03"
+  },
+  {
+   "id": 12686,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Nasdaq Jual Saham Gemini ke Winklevoss Twins dengan Rugi 95%",
+   "x": "Nasdaq menjual saham Gemini di harga $1,25 setelah membelinya seharga $26,25. Dokumen SEC menunjukkan apa yang telah disepakati saat si kembar Winklevoss melakukan pembelian.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/nasdaq-jual-saham-gemini-winklevoss-twins",
+   "img": "https://assets.beincrypto.com/img/vnJyRMl7-xgIhJ37RoE95GGjxnU=/smart/21f764b34810465d8d72f136105dd54c",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2026-12-29T14:12:18"
   },
   {
    "id": 12711,
@@ -54,7 +54,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3HKT9R7TBFZATB2WWRT2AW/license-approved.jpg",
-   "a": "13 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T12:30:00"
@@ -74,34 +74,6 @@
    "published_at": "2026-12-30T17:22:18"
   },
   {
-   "id": 12686,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Nasdaq Jual Saham Gemini ke Winklevoss Twins dengan Rugi 95%",
-   "x": "Nasdaq menjual saham Gemini di harga $1,25 setelah membelinya seharga $26,25. Dokumen SEC menunjukkan apa yang telah disepakati saat si kembar Winklevoss melakukan pembelian.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/nasdaq-jual-saham-gemini-winklevoss-twins",
-   "img": "https://assets.beincrypto.com/img/vnJyRMl7-xgIhJ37RoE95GGjxnU=/smart/21f764b34810465d8d72f136105dd54c",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2026-12-29T14:12:18"
-  },
-  {
-   "id": 12667,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Penjualan stablecoin $11.000 bisa memicu dua atau nol formulir pajak IRS",
-   "x": "IRS memiliki aturan opsional terkait pelaporan penjualan stablecoin, yang dapat menyederhanakan atau justru menambah kompleksitas pelaporan pajak bagi investor. Investor perlu memahami aturan ini untuk kepatuhan.",
-   "w": "CryptoSlate",
-   "url": "https://cryptoslate.com/selling-11000-in-stablecoins-could-trigger-two-irs-tax-forms-or-none-at-all",
-   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/stablecoin-irs-reporting-threshold.webp",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-29T06:10:25"
-  },
-  {
    "id": 12823,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -110,7 +82,7 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/US-Capitol-decrypt-style-02-gID_7.png",
-   "a": "11 jam lalu",
+   "a": "19 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T14:01:02"
@@ -124,7 +96,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0XRG3KEWKM0VR10ZGAHT4H/hi-how-the-eus-crypto-tax-rules-are-expected-to-work-for-users-and-platforms.jpeg",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T08:09:35"
