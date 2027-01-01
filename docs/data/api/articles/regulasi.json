@@ -1,5 +1,5 @@
 {
- "total": 8,
+ "total": 7,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,24 +12,24 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/coinbase-bitcoin-carbon-copy.webp",
-   "a": "21 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T20:50:03"
   },
   {
-   "id": 12711,
+   "id": 12879,
    "k": "regulasi",
    "cat": "Regulasi",
-   "t": "Hakim batalkan persetujuan CFTC atas futures saham, hentikan taruhan Kalshi dan Coinbase",
-   "x": "Hakim memutuskan Komisi Perdagangan Berjangka Komoditas AS (CFTC) melampaui kewenangannya dalam menyetujui futures saham tanpa jatuh tempo. Produk tersebut kemungkinan masuk regulasi SEC.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png",
-   "a": "2 hari lalu",
+   "t": "Rancangan UU Kripto Korsel Terhambat Dua Poin Utama",
+   "x": "Rancangan undang-undang aset digital Korea Selatan menghadapi hambatan signifikan yang membuat implementasinya pada 2027 diragukan. Hal ini menimbulkan ketidakpastian bagi pelaku industri aset kripto di negara tersebut.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sean-marsh-HveD5Ya0yPY-unsplash-scaled-e1797596692299.jpg",
+   "a": "6 menit lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-29T20:08:10"
+   "published_at": "2027-01-01T23:01:02"
   },
   {
    "id": 12810,
@@ -46,20 +46,6 @@
    "published_at": "2026-12-31T12:30:00"
   },
   {
-   "id": 12761,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Regulator New York samakan aturan stablecoin dengan GENIUS Act",
-   "x": "Regulator keuangan utama New York menyelaraskan regulasi stablecoin dengan GENIUS Act yang berlaku tahun lalu. Langkah ini penting untuk menciptakan kepastian hukum bagi penerbit stablecoin di wilayah tersebut.",
-   "w": "The Block",
-   "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
-   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1333624652-594x594-1.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-30T17:22:18"
-  },
-  {
    "id": 12823,
    "k": "regulasi",
    "cat": "Regulasi",
@@ -72,6 +58,20 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T14:01:02"
+  },
+  {
+   "id": 12761,
+   "k": "regulasi",
+   "cat": "Regulasi",
+   "t": "Regulator New York samakan aturan stablecoin dengan GENIUS Act",
+   "x": "Regulator keuangan utama New York menyelaraskan regulasi stablecoin dengan GENIUS Act yang berlaku tahun lalu. Langkah ini penting untuk menciptakan kepastian hukum bagi penerbit stablecoin di wilayah tersebut.",
+   "w": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+   "img": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1333624652-594x594-1.jpg",
+   "a": "2 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-30T17:22:18"
   },
   {
    "id": 12731,
@@ -100,20 +100,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-30T01:07:39"
-  },
-  {
-   "id": 12700,
-   "k": "regulasi",
-   "cat": "Regulasi",
-   "t": "Likuidator BitMart dan pendiri berselisih soal transfer kripto tak sah",
-   "x": "Penarikan dana nasabah BitMart ditangguhkan sejak Agustus, menimbulkan ketidakpastian aset yang tersisa menjelang sidang pengadilan Januari. Perselisihan ini menyoroti masalah likuiditas dan pengelolaan aset di bursa kripto yang menghadapi tantangan operasional.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-29T21:25:13"
   }
  ]
 }

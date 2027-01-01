@@ -1,35 +1,21 @@
 {
- "total": 11,
+ "total": 10,
  "limit": 60,
  "offset": 0,
  "articles": [
   {
-   "id": 12709,
+   "id": 12772,
    "k": "defi",
    "cat": "DeFi",
-   "t": "Peretas Coinbase siapkan 19 bulan, curi $87 juta",
-   "x": "Peretas melakukan 340 operasi uji coba dan menyasar 57 akun Coinbase sebelum mencuri dana. Analis melacak aktivitas tersebut selama 19 bulan.",
+   "t": "21Shares tutup ETF Dogecoin, Ethereum, dan Solana",
+   "x": "Penerbit asal Swiss akan melikuidasi tiga dana ETF-nya kurang dari setahun setelah diluncurkan karena permintaan yang minim. Ini menunjukkan tantangan dalam menarik minat investor institusi terhadap produk ETF kripto yang lebih baru.",
    "w": "Decrypt",
-   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
+   "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png",
    "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-29T21:36:03"
-  },
-  {
-   "id": 12699,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Lender Solana Save tutup setelah peretasan, sebut risiko keamanan AI",
-   "x": "Lender Solana, Save, akan menghentikan operasi setelah lima tahun karena peretasan senilai $10.000. Perusahaan menyebutkan adanya risiko keamanan terkait kecerdasan buatan.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-29T21:59:45"
+   "published_at": "2026-12-30T17:01:02"
   },
   {
    "id": 12727,
@@ -46,34 +32,6 @@
    "published_at": "2026-12-30T00:10:12"
   },
   {
-   "id": 12866,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Binance Wallet dan Relay Tidak Sepakat soal Langkah Pengguna setelah Peretasan US$10,9 Juta",
-   "x": "Binance Wallet dan Relay tidak sepakat mengenai pencabutan persetujuan setelah dugaan peretasan Relay sebesar $10,9 juta. Berikut ini adalah jejak yang terlihat.",
-   "w": "BeInCrypto Indonesia",
-   "url": "https://id.beincrypto.com/binance-wallet-relay-hack-revoke-approvals",
-   "img": "https://assets.beincrypto.com/img/OG6wLGmgTFfRIW9V7FmmRmiTlFk=/smart/232a9885335c44c8b20263ab8ac81b0e",
-   "a": "5 jam lalu",
-   "r": "2 menit",
-   "translated": false,
-   "published_at": "2027-01-01T12:23:16"
-  },
-  {
-   "id": 12772,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "21Shares tutup ETF Dogecoin, Ethereum, dan Solana",
-   "x": "Penerbit asal Swiss akan melikuidasi tiga dana ETF-nya kurang dari setahun setelah diluncurkan karena permintaan yang minim. Ini menunjukkan tantangan dalam menarik minat investor institusi terhadap produk ETF kripto yang lebih baru.",
-   "w": "Decrypt",
-   "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-   "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-30T17:01:02"
-  },
-  {
    "id": 12730,
    "k": "defi",
    "cat": "DeFi",
@@ -88,6 +46,48 @@
    "published_at": "2026-12-30T10:01:06"
   },
   {
+   "id": 12866,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Binance Wallet dan Relay Tidak Sepakat soal Langkah Pengguna setelah Peretasan US$10,9 Juta",
+   "x": "Binance Wallet dan Relay tidak sepakat mengenai pencabutan persetujuan setelah dugaan peretasan Relay sebesar $10,9 juta. Berikut ini adalah jejak yang terlihat.",
+   "w": "BeInCrypto Indonesia",
+   "url": "https://id.beincrypto.com/binance-wallet-relay-hack-revoke-approvals",
+   "img": "https://assets.beincrypto.com/img/OG6wLGmgTFfRIW9V7FmmRmiTlFk=/smart/232a9885335c44c8b20263ab8ac81b0e",
+   "a": "10 jam lalu",
+   "r": "2 menit",
+   "translated": false,
+   "published_at": "2027-01-01T12:23:16"
+  },
+  {
+   "id": 12883,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "Relief Pajak AS Mungkin Tetap Kenakan Pajak Staking ETF Ethereum Luar Negeri",
+   "x": "Investor ETF Ethereum di luar AS mungkin tetap dikenakan pajak atas imbal hasil staking meskipun ada kelonggaran dari IRS. Hal ini bergantung pada kebijakan pemotongan yang diterapkan oleh pialang mereka sebelumnya.",
+   "w": "CryptoSlate",
+   "url": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout",
+   "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-uncut-staking-payout.webp",
+   "a": "3 jam lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2027-01-01T19:30:09"
+  },
+  {
+   "id": 12721,
+   "k": "defi",
+   "cat": "DeFi",
+   "t": "21Shares akan tutup 9 ETF kripto AS pada Januari",
+   "x": "Manajer aset 21Shares akan menutup sembilan ETF aset digital di Amerika Serikat, termasuk ETF staking Ethereum, Solana, dan Dogecoin. Keputusan ini merupakan bagian dari tinjauan rutin produk dan menandakan konsolidasi di pasar ETF kripto AS.",
+   "w": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
+   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
+   "a": "3 hari lalu",
+   "r": "2 menit",
+   "translated": true,
+   "published_at": "2026-12-29T23:02:40"
+  },
+  {
    "id": 12822,
    "k": "defi",
    "cat": "DeFi",
@@ -100,20 +100,6 @@
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T07:10:27"
-  },
-  {
-   "id": 12721,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "21Shares akan tutup 9 ETF kripto AS pada Januari",
-   "x": "Manajer aset 21Shares akan menutup sembilan ETF aset digital di Amerika Serikat, termasuk ETF staking Ethereum, Solana, dan Dogecoin. Keputusan ini merupakan bagian dari tinjauan rutin produk dan menandakan konsolidasi di pasar ETF kripto AS.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-29T23:02:40"
   },
   {
    "id": 12826,
@@ -152,7 +138,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg",
-   "a": "6 jam lalu",
+   "a": "11 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2027-01-01T11:43:13"
