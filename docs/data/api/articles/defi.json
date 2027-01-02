@@ -1,5 +1,5 @@
 {
- "total": 8,
+ "total": 6,
  "limit": 60,
  "offset": 0,
  "articles": [
@@ -12,24 +12,10 @@
    "w": "Decrypt",
    "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
    "img": "https://cdn.decrypt.co/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png",
-   "a": "2 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-30T17:01:02"
-  },
-  {
-   "id": 12730,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Bittensor hentikan produksi blok karena dugaan eksploitasi kripto",
-   "x": "Produksi blok Bittensor terhenti akibat dugaan eksploitasi yang mengakibatkan hilangnya aset senilai jutaan dolar. Peristiwa ini menyebabkan token TAO mengalami penurunan nilai yang signifikan.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg",
    "a": "3 hari lalu",
    "r": "2 menit",
    "translated": true,
-   "published_at": "2026-12-30T10:01:06"
+   "published_at": "2026-12-30T17:01:02"
   },
   {
    "id": 12866,
@@ -40,7 +26,7 @@
    "w": "BeInCrypto Indonesia",
    "url": "https://id.beincrypto.com/binance-wallet-relay-hack-revoke-approvals",
    "img": "https://assets.beincrypto.com/img/OG6wLGmgTFfRIW9V7FmmRmiTlFk=/smart/232a9885335c44c8b20263ab8ac81b0e",
-   "a": "22 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": false,
    "published_at": "2027-01-01T12:23:16"
@@ -54,7 +40,7 @@
    "w": "CryptoSlate",
    "url": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout",
    "img": "https://cryptoslate.com/wp-content/uploads/2026/12/ethereum-uncut-staking-payout.webp",
-   "a": "15 jam lalu",
+   "a": "21 jam lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2027-01-01T19:30:09"
@@ -68,7 +54,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
-   "a": "kemarin",
+   "a": "2 hari lalu",
    "r": "2 menit",
    "translated": true,
    "published_at": "2026-12-31T16:59:29"
@@ -88,20 +74,6 @@
    "published_at": "2026-12-31T07:10:27"
   },
   {
-   "id": 12733,
-   "k": "defi",
-   "cat": "DeFi",
-   "t": "Coinbase konfirmasi rugi $87,5 juta akibat eksploitasi Hari Natal",
-   "x": "Coinbase melaporkan kerugian sebesar $87,5 juta akibat eksploitasi pada Hari Natal. Bursa kripto ini telah menerapkan pengamanan otomatis untuk mencegah insiden serupa pada pemrosesan Solana.",
-   "w": "Cointelegraph",
-   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
-   "img": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg",
-   "a": "3 hari lalu",
-   "r": "2 menit",
-   "translated": true,
-   "published_at": "2026-12-30T03:58:16"
-  },
-  {
    "id": 12864,
    "k": "defi",
    "cat": "DeFi",
@@ -110,7 +82,7 @@
    "w": "Cointelegraph",
    "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
    "img": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg",
-   "a": "23 jam lalu",
+   "a": "kemarin",
    "r": "2 menit",
    "translated": true,
    "published_at": "2027-01-01T11:43:13"
